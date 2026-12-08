@@ -291,8 +291,6 @@
       (state.section === "all" ? " برومبت في كل الأقسام" : " برومبت في " + label) +
       (q ? ' · بحث: "' + q + '"' : "");
 
-    updateRequestLinks();
-
     if (state.section !== "all" && secById[state.section] && secById[state.section].desc) {
       sectionDesc.textContent = secById[state.section].desc;
       sectionDesc.hidden = false;
@@ -338,20 +336,6 @@
     state.q = "";
     setSection("all");
   });
-
-  /* ---------- اطلب برومبت على واتساب ---------- */
-  var WA_BASE = "https://wa.me/?text=";
-  var WA_MSG = "السلام عليكم، عايز برومبت مش موجود في المكتبة";
-  var requestBtns = [document.getElementById("requestBtn"), document.getElementById("requestBtnEmpty")];
-
-  function updateRequestLinks() {
-    var q = state.q.trim();
-    var section = state.section !== "all" && secById[state.section] ? secById[state.section].ar : "";
-    var detail = q || section;
-    var text = WA_MSG + (detail ? ": " + detail : "");
-    var href = WA_BASE + encodeURIComponent(text);
-    requestBtns.forEach(function (el) { if (el) el.setAttribute("href", href); });
-  }
 
   /* ---------- عدّاد الزيارات ---------- */
   (function () {
