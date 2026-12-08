@@ -1,5 +1,5 @@
 /* ============================================================
-   برومبتي — منطق الصفحة: عرض، بحث، تصفية، نسخ
+   برومبتي — منطق الصفحة: عرض على دفعات، بحث، تصفية، نسخ
    ============================================================ */
 (function () {
   "use strict";
@@ -7,6 +7,7 @@
   var cfg = window.SITE_CONFIG || { name: "مكتبة برومبتات", tagline: "", description: "", version: "" };
   var sections = window.SECTIONS || [];
   var prompts = window.PROMPTS || [];
+  var CHUNK = 24;
 
   /* ---------- حقن الاسم من الإعدادات ---------- */
   document.title = cfg.name + " · " + cfg.tagline;
@@ -38,22 +39,42 @@
       .trim();
   }
 
+  function esc(s) {
+    return (s == null ? "" : String(s))
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
   var secById = {};
   sections.forEach(function (s) { secById[s.id] = s; });
 
-  /* ---------- بناء أزرار الأقسام ---------- */
+  /* ---------- فهرس البحث ---------- */
+  var index = prompts.map(function (p) {
+    return norm([p.title_ar, p.title_en, p.desc_ar, p.desc_en,
+      (p.tags_ar || []).join(" "), (p.tags_en || []).join(" "), p.ar, p.en].join(" "));
+  });
+
+  /* ---------- عناصر ---------- */
   var navChips = document.getElementById("navChips");
   var filterRow = document.getElementById("filterRow");
   var grid = document.getElementById("grid");
   var meta = document.getElementById("resultsMeta");
+  var sectionDesc = document.getElementById("sectionDesc");
   var emptyEl = document.getElementById("empty");
   var searchInput = document.getElementById("searchInput");
   var toast = document.getElementById("toast");
+  var loadWrap = document.getElementById("loadWrap");
+  var loadBtn = document.getElementById("loadBtn");
 
-  var state = { q: "", section: "all" };
+  var state = { q: "", section: "all", shown: CHUNK };
+  var matches = [];
 
   function countIn(id) {
-    return prompts.filter(function (p) { return p.section === id; }).length;
+    var n = 0;
+    for (var i = 0; i < prompts.length; i++) if (prompts[i].section === id) n++;
+    return n;
   }
 
   /* شرائح الهيدر */
@@ -76,25 +97,18 @@
   });
 
   /* فلاتر المكتبة */
-  var allBtn = document.createElement("button");
-  allBtn.type = "button";
-  allBtn.className = "filter";
-  allBtn.dataset.section = "all";
-  allBtn.innerHTML = '<span class="swatch" style="--sec:#FFC15E"></span><span>كل الأقسام</span><span class="count">' + prompts.length + "</span>";
-  allBtn.addEventListener("click", function () { setSection("all"); });
-  filterRow.appendChild(allBtn);
-
-  sections.forEach(function (s) {
+  function addFilter(id, label, color, count) {
     var b = document.createElement("button");
     b.type = "button";
     b.className = "filter";
-    b.dataset.section = s.id;
-    b.style.setProperty("--sec", s.color);
-    b.innerHTML =
-      '<span class="swatch"></span><span>' + s.ar + '</span><span class="count">' + countIn(s.id) + "</span>";
-    b.addEventListener("click", function () { setSection(s.id); });
+    b.dataset.section = id;
+    if (color) b.style.setProperty("--sec", color);
+    b.innerHTML = '<span class="swatch"></span><span>' + esc(label) + '</span><span class="count">' + count + "</span>";
+    b.addEventListener("click", function () { setSection(id); });
     filterRow.appendChild(b);
-  });
+  }
+  addFilter("all", "كل الأقسام", "#FFC15E", prompts.length);
+  sections.forEach(function (s) { addFilter(s.id, s.ar, s.color, countIn(s.id)); });
 
   function setSection(id) {
     state.section = id;
@@ -117,10 +131,8 @@
     });
   }
 
-  /* ---------- بناء الكروت ---------- */
-  var cards = [];
-
-  prompts.forEach(function (p, i) {
+  /* ---------- بناء كارت ---------- */
+  function createCard(p) {
     var sec = secById[p.section] || { ar: p.section, color: "#FFC15E" };
     var art = document.createElement("article");
     art.className = "card";
@@ -128,19 +140,12 @@
     art.dataset.section = p.section;
     art.dataset.lang = "ar";
 
-    var searchBlob = norm(
-      [p.title_ar, p.title_en, p.desc_ar, p.desc_en, (p.tags_ar || []).join(" "), (p.tags_en || []).join(" "), p.ar, p.en].join(" ")
-    );
-    art.dataset.blob = searchBlob;
-
-    var tagsHtml = (p.tags_ar || [])
-      .map(function (t) { return "<li>" + esc(t) + "</li>"; })
-      .join("");
+    var tagsHtml = (p.tags_ar || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("");
 
     art.innerHTML =
       '<div class="card-top">' +
         '<span class="pill"><span class="dot"></span>' + esc(sec.ar) + "</span>" +
-        '<span class="idx">' + String(i + 1).padStart(2, "0") + "</span>" +
+        '<span class="idx">' + String(p._n).padStart(2, "0") + "</span>" +
       "</div>" +
       "<h3>" + esc(p.title_ar) + "</h3>" +
       '<p class="desc">' + esc(p.desc_ar) + "</p>" +
@@ -158,12 +163,10 @@
       "</div>" +
       '<ul class="tags">' + tagsHtml + "</ul>";
 
-    /* نسخ */
     var copyBtn = art.querySelector(".btn-copy");
     copyBtn.addEventListener("click", function () {
       var lang = art.dataset.lang;
-      var text = lang === "en" ? p.en : p.ar;
-      copyText(text).then(function (ok) {
+      copyText(lang === "en" ? p.en : p.ar).then(function (ok) {
         if (!ok) { showToast("مقدرتش أنسخ، حدد النص وانسخه يدوياً"); return; }
         copyBtn.classList.add("copied");
         copyBtn.querySelector("span").textContent = "تم النسخ";
@@ -175,7 +178,6 @@
       });
     });
 
-    /* تبديل اللغة */
     var langBtn = art.querySelector(".btn-lang");
     langBtn.addEventListener("click", function () {
       var toEn = art.dataset.lang !== "en";
@@ -186,7 +188,6 @@
       langBtn.setAttribute("aria-pressed", toEn ? "true" : "false");
       var moreBtn = art.querySelector(".btn-more");
       if (art.classList.contains("expanded")) {
-        // أعد قياس الطول في اللغة الجديدة
         art.classList.remove("expanded");
         moreBtn.setAttribute("aria-expanded", "false");
         moreBtn.textContent = "عرض البرومبت كامل";
@@ -194,7 +195,6 @@
       queueOverflowCheck(art);
     });
 
-    /* عرض الكامل */
     var moreBtn = art.querySelector(".btn-more");
     moreBtn.addEventListener("click", function () {
       var open = !art.classList.contains("expanded");
@@ -203,16 +203,7 @@
       moreBtn.textContent = open ? "تصغير" : "عرض البرومبت كامل";
     });
 
-    grid.appendChild(art);
-    cards.push(art);
-  });
-
-  function esc(s) {
-    return (s == null ? "" : String(s))
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
+    return art;
   }
 
   function queueOverflowCheck(card) {
@@ -256,35 +247,76 @@
     toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 2000);
   }
 
-  /* ---------- تصفية ---------- */
+  /* ---------- العرض ---------- */
+  function appendCards(list) {
+    var frag = document.createDocumentFragment();
+    var created = [];
+    for (var i = 0; i < list.length; i++) {
+      var card = createCard(list[i]);
+      frag.appendChild(card);
+      created.push(card);
+    }
+    grid.appendChild(frag);
+    requestAnimationFrame(function () {
+      for (var j = 0; j < created.length; j++) queueOverflowCheck(created[j]);
+    });
+  }
+
   function render() {
     var q = norm(state.q);
-    var visible = 0;
-    cards.forEach(function (card) {
-      var okSection = state.section === "all" || card.dataset.section === state.section;
-      var okQuery = !q || card.dataset.blob.indexOf(q) !== -1;
-      var show = okSection && okQuery;
-      card.hidden = !show;
-      if (show) visible++;
-    });
+    matches = [];
+    for (var i = 0; i < prompts.length; i++) {
+      if (state.section !== "all" && prompts[i].section !== state.section) continue;
+      if (q && index[i].indexOf(q) === -1) continue;
+      matches.push(prompts[i]);
+    }
 
-    emptyEl.hidden = visible !== 0;
+    state.shown = CHUNK;
+    grid.innerHTML = "";
+    appendCards(matches.slice(0, state.shown));
+    updateChrome();
+  }
+
+  function updateChrome() {
+    var remaining = matches.length - state.shown;
+    emptyEl.hidden = matches.length !== 0;
+    loadWrap.hidden = remaining <= 0;
+    if (remaining > 0) {
+      loadBtn.textContent = "اعرض " + Math.min(CHUNK, remaining) + " برومبت كمان";
+    }
 
     var label = state.section === "all" ? "كل الأقسام" : (secById[state.section] ? secById[state.section].ar : "");
-    meta.textContent = visible === prompts.length && !q
-      ? "بتشوف كل البرومبتات (" + prompts.length + ") في " + label
-      : "بتشوف " + visible + " من " + prompts.length + (q ? ' · بحث: "' + state.q.trim() + '"' : "");
+    var q = state.q.trim();
+    meta.textContent = "بتشوف " + Math.min(state.shown, matches.length) + " من " + matches.length +
+      (state.section === "all" ? " برومبت في كل الأقسام" : " برومبت في " + label) +
+      (q ? ' · بحث: "' + q + '"' : "");
 
-    if (visible) {
-      requestAnimationFrame(function () {
-        cards.forEach(function (c) { if (!c.hidden) queueOverflowCheck(c); });
-      });
+    updateRequestLinks();
+
+    if (state.section !== "all" && secById[state.section] && secById[state.section].desc) {
+      sectionDesc.textContent = secById[state.section].desc;
+      sectionDesc.hidden = false;
+    } else {
+      sectionDesc.hidden = true;
     }
   }
 
+  loadBtn.addEventListener("click", function () {
+    var from = state.shown;
+    var to = Math.min(from + CHUNK, matches.length);
+    appendCards(matches.slice(from, to));
+    state.shown = to;
+    updateChrome();
+  });
+
+  /* ---------- تفاعل البحث ---------- */
+  var searchTimer;
   searchInput.addEventListener("input", function () {
-    state.q = searchInput.value;
-    render();
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function () {
+      state.q = searchInput.value;
+      render();
+    }, 140);
   });
 
   document.addEventListener("keydown", function (e) {
@@ -307,6 +339,37 @@
     setSection("all");
   });
 
+  /* ---------- اطلب برومبت على واتساب ---------- */
+  var WA_BASE = "https://wa.me/?text=";
+  var WA_MSG = "السلام عليكم، عايز برومبت مش موجود في المكتبة";
+  var requestBtns = [document.getElementById("requestBtn"), document.getElementById("requestBtnEmpty")];
+
+  function updateRequestLinks() {
+    var q = state.q.trim();
+    var section = state.section !== "all" && secById[state.section] ? secById[state.section].ar : "";
+    var detail = q || section;
+    var text = WA_MSG + (detail ? ": " + detail : "");
+    var href = WA_BASE + encodeURIComponent(text);
+    requestBtns.forEach(function (el) { if (el) el.setAttribute("href", href); });
+  }
+
+  /* ---------- عدّاد الزيارات ---------- */
+  (function () {
+    var wrap = document.getElementById("visits");
+    var num = document.getElementById("visitCount");
+    if (!wrap || !num) return;
+    var readOnly = location.search.indexOf("nocount") !== -1;
+    var url = "https://abacus.jasoncameron.dev/" + (readOnly ? "get" : "hit") + "/prompti-ahmad/visits";
+    fetch(url, { cache: "no-store" })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d && typeof d.value === "number") {
+          num.textContent = d.value;
+        }
+      })
+      .catch(function () {});
+  })();
+
   /* ---------- أرقام الهيرو ---------- */
   var statCount = document.getElementById("statCount");
   var statSections = document.getElementById("statSections");
@@ -314,14 +377,21 @@
   if (statSections) statSections.textContent = sections.length;
 
   /* ---------- تشغيل ---------- */
+  prompts.forEach(function (p, i) { p._n = i + 1; });
   syncControls();
   render();
+
+  var resizeTimer;
   window.addEventListener("resize", function () {
-    cards.forEach(function (c) { if (!c.hidden) queueOverflowCheck(c); });
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function () {
+      Array.prototype.forEach.call(grid.children, queueOverflowCheck);
+    }, 150);
   });
+
   if (document.fonts && document.fonts.ready) {
     document.fonts.ready.then(function () {
-      cards.forEach(function (c) { if (!c.hidden) queueOverflowCheck(c); });
+      Array.prototype.forEach.call(grid.children, queueOverflowCheck);
     });
   }
 })();

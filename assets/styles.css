@@ -65,7 +65,9 @@ body{
   border:1px solid rgba(255,193,94,.35);color:var(--accent)}
 .brand-mark svg{width:19px;height:19px}
 .brand-name{font-size:19px;font-weight:600;letter-spacing:-.2px}
-.nav-chips{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1 1 auto}
+/* شريط أقسام الهيدر مخفي: الأقسام كلها في صف الفلاتر تحت الهيرو مباشرة.
+   لو رجّعت الأقسام للهيدر خلي القيمة display:flex (وبس لو الأقسام بتتسع في سطر واحد). */
+.nav-chips{display:none;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1 1 auto}
 .nav-chips::-webkit-scrollbar{display:none}
 .nav-chip{
   appearance:none;border:0;background:transparent;color:var(--muted);
@@ -75,6 +77,19 @@ body{
 .nav-chip:hover{color:var(--text);background:rgba(255,255,255,.05)}
 .nav-chip[aria-selected="true"]{color:#12161d;background:var(--accent);font-weight:600}
 .header-note{font-size:12.5px;color:var(--dim);flex:0 0 auto}
+.btn-request{
+  display:inline-flex;align-items:center;gap:7px;flex:0 0 auto;margin-inline-start:auto;
+  font-size:13px;font-weight:500;color:var(--text);text-decoration:none;
+  background:rgba(37,211,102,.09);border:1px solid rgba(37,211,102,.28);
+  border-radius:10px;padding:7px 12px;transition:all .15s ease;
+}
+.btn-request:hover{background:rgba(37,211,102,.16);border-color:rgba(37,211,102,.5)}
+.btn-request svg{width:15px;height:15px;color:#4ADE80}
+.empty-cta{margin:18px 0 0;font-size:13.5px;color:var(--muted)}
+.link-wa{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(255,193,94,.35)}
+.link-wa:hover{border-bottom-color:var(--accent)}
+.visits{font-size:12.5px;color:var(--dim);font-variant-numeric:tabular-nums}
+.visits b{color:var(--muted);font-weight:600}
 
 /* ---------- هيرو ---------- */
 .hero{padding-top:64px;padding-bottom:34px}
@@ -128,9 +143,20 @@ body{
 .filter[aria-pressed="true"] .count{color:rgba(13,17,22,.6)}
 .filter[aria-pressed="true"] .swatch{background:#0d1116;opacity:.45}
 
-.results-meta{margin:18px 0 20px;font-size:13px;color:var(--dim);min-height:1.4em}
+.results-meta{margin:18px 0 0;font-size:13px;color:var(--dim);min-height:1.4em}
+.section-desc{margin:4px 0 0;font-size:13.5px;color:var(--muted);line-height:1.7;max-width:70ch}
+.section-desc[hidden]{display:none}
 
 /* ---------- الشبكة ---------- */
+.load-wrap{display:flex;justify-content:center;margin-top:28px}
+.load-wrap[hidden]{display:none}
+.btn-load{
+  appearance:none;cursor:pointer;font:inherit;font-size:14px;font-weight:600;color:var(--text);
+  background:rgba(255,255,255,.05);border:1px solid var(--line-strong);border-radius:100px;
+  padding:12px 28px;transition:all .15s ease;
+}
+.btn-load:hover{background:rgba(255,255,255,.09);border-color:rgba(255,193,94,.45)}
+
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(352px,1fr));gap:18px;align-items:stretch}
 
 .card{
@@ -239,7 +265,7 @@ body{
 /* ---------- موبايل ---------- */
 @media (max-width:900px){
   .header-note{display:none}
-  .header-inner{height:60px;gap:14px}
+  .header-inner{height:60px;gap:12px}
   .hero{padding-top:38px}
   .stats{gap:24px;margin-top:26px}
   .grid{grid-template-columns:1fr;gap:14px}
@@ -249,6 +275,8 @@ body{
   .wrap{padding-inline:18px}
   .brand-name{font-size:17px}
   .nav-chips{display:none}
+  .btn-request{font-size:12px;padding:7px 10px;gap:6px}
+  .btn-request svg{width:14px;height:14px}
   .hero h1{font-size:29px;letter-spacing:-.4px}
   .lede{font-size:14.5px;line-height:1.8;margin-bottom:24px}
   .search{padding:11px 14px;border-radius:14px}
