@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080B10">
+<title>مكتبة برومبتات</title>
+<meta name="description" content="مكتبة برومبتات عربية جاهزة للنسخ.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <span class="bg-glow bg-glow-a"></span>
+  <span class="bg-glow bg-glow-b"></span>
+  <span class="bg-grid"></span>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/>
+          <path d="M8.5 13.5h7M8.5 16h4"/>
+        </svg>
+      </span>
+      <span class="brand-name" data-site-name>برومبتي</span>
+    </a>
+    <nav class="nav-chips" id="navChips" aria-label="الأقسام"></nav>
+    <span class="header-note" data-site-tagline>مكتبة برومبتات جاهزة</span>
+    <a class="btn-request" id="requestBtn" href="#" target="_blank" rel="noopener" aria-label="اطلب برومبت على واتساب">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.8 14.1c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.03.24-3.47-.72-2.94-1.16-4.8-4.2-4.94-4.4-.14-.2-1.17-1.56-1.17-2.98 0-1.42.74-2.11 1-2.4.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.42-.07.65.5.24.58.8 1.99.87 2.13.07.14.12.31.02.5-.1.2-.15.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.29-.12.58.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.14.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.38-.24.64-.14.26.1 1.65.78 1.94.92.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg>
+      <span>اطلب برومبت</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <p class="eyebrow"><span class="dot" aria-hidden="true"></span> مكتبة برومبتات جاهزة</p>
+    <h1>برومبتات مكتوبة بجد،<br><span class="grad">جاهزة للنسخ بضغطة.</span></h1>
+    <p class="lede" data-site-desc></p>
+
+    <div class="search" role="search">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>
+      </svg>
+      <input id="searchInput" type="search" autocomplete="off" placeholder="ابحث: لوجو، إعلان، ريل، إيميل…" aria-label="ابحث في البرومبتات">
+      <kbd class="search-kbd" aria-hidden="true">/</kbd>
+    </div>
+
+    <dl class="stats">
+      <div><dt>برومبت</dt><dd id="statCount">20</dd></div>
+      <div><dt>أقسام</dt><dd id="statSections">5</dd></div>
+      <div><dt>اللغة</dt><dd>عربي + إنجليزي</dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap library" id="library">
+    <div class="filter-row" id="filterRow" role="tablist" aria-label="تصفية بالأقسام"></div>
+    <p class="results-meta" id="resultsMeta" aria-live="polite"></p>
+    <p class="section-desc" id="sectionDesc" hidden></p>
+    <div class="grid" id="grid"></div>
+    <div class="load-wrap" id="loadWrap" hidden>
+      <button class="btn-load" id="loadBtn" type="button">اعرض المزيد</button>
+    </div>
+    <div class="empty" id="empty" hidden>
+      <p class="empty-title">مفيش نتائج للبحث ده.</p>
+      <p class="empty-sub">جرّب كلمة أبسط، أو اختار قسم من فوق.</p>
+      <button class="btn-ghost" id="resetBtn" type="button">إظهار كل البرومبتات</button>
+      <p class="empty-cta">مش لاقي اللي بتدور عليه؟ <a class="link-wa" id="requestBtnEmpty" href="#" target="_blank" rel="noopener">اطلبه من واتساب</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand" data-site-name>برومبتي</span>
+    <span class="footer-note"><span data-site-tagline></span> · <span data-site-version></span></span>
+    <span class="visits" id="visits" hidden>زيارات الصفحة <b id="visitCount">0</b></span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript><p class="wrap noscript">الصفحة محتاجة JavaScript عشان تعرض البرومبتات وتنسخها.</p></noscript>
+
+<script src="config.js"></script>
+<script src="data/sections.js"></script>
+  <script src="data/s-photo.js"></script>
+  <script src="data/s-video.js"></script>
+  <script src="data/s-writing.js"></script>
+  <script src="data/s-social.js"></script>
+  <script src="data/s-marketing.js"></script>
+  <script src="data/s-design.js"></script>
+  <script src="data/s-code.js"></script>
+  <script src="data/s-work.js"></script>
+  <script src="data/s-study.js"></script>
+  <script src="data/s-agents.js"></script>
+  <script src="data/s-commerce.js"></script>
+  <script src="data/s-career.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
