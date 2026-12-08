@@ -1,0 +1,385 @@
+/* قسم: work */
+window.PROMPTS = window.PROMPTS || [];
+window.PROMPTS.push(
+{
+  "id": "work-meeting-plan",
+  "section": "work",
+  "title_ar": "اجتماع يتحول لخطة تنفيذ",
+  "title_en": "Turn a meeting into a plan",
+  "desc_ar": "قرارات ومهام ومسؤولين ومواعيد، ورسالة متابعة جاهزة.",
+  "desc_en": "Decisions, tasks, owners, dates, and a ready follow-up message.",
+  "tags_ar": [
+    "اجتماع",
+    "مهام",
+    "متابعة",
+    "قرارات"
+  ],
+  "tags_en": [
+    "meeting",
+    "tasks",
+    "follow-up",
+    "decisions"
+  ],
+  "ar": "هسلّقلك ملاحظات اجتماع. حوّلها لـ:\n1. القرارات المتخذة، كل قرار في سطر.\n2. المهام: المهمة، المسؤول، الموعد، والمهمة اللي بتعتمد عليها.\n3. النقاط المفتوحة اللي محتاجة قرار من [صاحب القرار].\n4. المخاطر أو الافتراضات اللي اتبنى عليها النقاش.\n5. رسالة متابعة قصيرة (5 أسطر) تتبعت للمشاركين.\nالقواعد: ممنوع تخترع مسؤول أو موعد مش موجود في الملاحظات. لو ناقص اكتب \"غير محدد\" واقترح مين نسأله.\nالملاحظات: [الصق الملاحظات]",
+  "en": "I will paste meeting notes. Turn them into:\n1. Decisions made, one per line.\n2. Tasks: task, owner, due date, and what each depends on.\n3. Open points that need a decision from [DECISION MAKER].\n4. Risks or assumptions the discussion rested on.\n5. A short follow-up message (5 lines) to send to attendees.\nRules: never invent an owner or a date that is not in the notes. If missing, write \"not set\" and suggest who to ask.\nNotes: [PASTE]"
+},
+{
+  "id": "work-week-plan",
+  "section": "work",
+  "title_ar": "خطة أسبوع واقعية",
+  "title_en": "A week that actually fits",
+  "desc_ar": "ترتيب المهام على وقت متاح حقيقي، مع قول صريح لمش هيتعمل.",
+  "desc_en": "Tasks mapped to real available hours, with a straight answer on what won't fit.",
+  "tags_ar": [
+    "تخطيط",
+    "أسبوع",
+    "أولويات",
+    "وقت"
+  ],
+  "tags_en": [
+    "planning",
+    "week",
+    "priorities",
+    "time"
+  ],
+  "ar": "دي مهامي الأسبوع ده: [قائمة المهام].\nوقتي المتاح: [عدد الساعات] موزعة على [أيام العمل]، وعندي [ارتباطات ثابتة].\nرتّب الأسبوع بحيث:\n- كل يوم فيه 3 مهام كبرى كحد أقصى.\n- الأهم أولاً، والمهام السريعة مجمعة في نافذة واحدة.\n- وقت احتياطي 15% للحاجات الطارئة.\n- مهمة واحدة على الأقل تخدم هدف بعيد المدى.\nقولي بصراحة إيه اللي مش هينفع يتعمل الأسبوع ده وإيه اللي أقترح تأجيله، وبعدها اكتب جدول بسيط: اليوم، المهام، الوقت التقديري.\nلو الوقت المتاح مش كافي، قولي كده من الأول قبل الجدول.",
+  "en": "These are my tasks this week: [TASK LIST].\nAvailable time: [HOURS] across [WORKING DAYS], with these fixed commitments: [COMMITMENTS].\nPlan the week so that:\n- each day has at most 3 major tasks.\n- the most important come first, and quick tasks are batched into one window.\n- 15% is held back as buffer for the unexpected.\n- at least one task serves a long-term goal.\nTell me plainly what will not fit this week and what I should postpone, then give a simple table: day, tasks, estimated time.\nIf the available time is not enough, say so before the table."
+},
+{
+  "id": "work-decision-memo",
+  "section": "work",
+  "title_ar": "قرار بمقايضات واضحة",
+  "title_en": "A decision with the tradeoffs shown",
+  "desc_ar": "مذكرة قرار تقارن الخيارات، تقول أسوأ نتيجة، وتوصي بواحد.",
+  "desc_en": "A decision memo that compares options, names the downside, and recommends one.",
+  "tags_ar": [
+    "قرار",
+    "مقارنة",
+    "توصية",
+    "مخاطر"
+  ],
+  "tags_en": [
+    "decision",
+    "comparison",
+    "recommendation",
+    "risk"
+  ],
+  "ar": "محتاج قرار في: [وصف القرار].\nالخيارات المطروحة: [الخيارات].\nالقيود: [ميزانية، وقت، أشخاص، التزامات].\nاكتب مذكرة قرار قصيرة فيها:\n- المشكلة في ثلاث جمل.\n- جدول مقارنة للخيارات على 4 معايير تختارها أنت وتشرح ليه اخترتها.\n- أسوأ نتيجة لكل خيار، وهل هي مقبولة.\n- توصية واحدة مع سببها في ثلاث جمل.\n- أرخص اختبار سريع نعمله قبل الالتزام الكامل.\nممنوع المجاملة: لو خيار ضعيف بوضوح قول ده مباشرة.",
+  "en": "I need a decision on: [DECISION].\nOptions on the table: [OPTIONS].\nConstraints: [BUDGET, TIME, PEOPLE, COMMITMENTS].\nWrite a short decision memo with:\n- the problem in three sentences.\n- a comparison table across 4 criteria you choose and explain why.\n- the worst outcome for each option and whether it is acceptable.\n- one recommendation with its reasoning in three sentences.\n- the cheapest quick test we can run before committing fully.\nNo flattery: if an option is clearly weak, say it plainly."
+},
+{
+  "id": "work-proposal-review",
+  "section": "work",
+  "title_ar": "مراجعة عرض قبل الإرسال",
+  "title_en": "Review a proposal before sending",
+  "desc_ar": "قايمة فحص تكشف الثغرات اللي تخلي العميل يتأخر في الرد.",
+  "desc_en": "A checklist that catches what makes a client stall or push back.",
+  "tags_ar": [
+    "عرض",
+    "بروبوزال",
+    "عميل",
+    "مراجعة"
+  ],
+  "tags_en": [
+    "proposal",
+    "pitch",
+    "client",
+    "review"
+  ],
+  "ar": "هبعت عرض لعميل. راجعه زي ما العميل هيعمله قبل ما يوافق.\nقولي إيه اللي ممكن يخليه يرفض أو يتأخر في الرد، وإيه الغامض في النطاق أو السعر أو المواعيد.\nوبعدها اعطني:\n1. خمسة أسئلة هيسألها العميل، مع إجابة قصيرة لكل سؤال.\n2. الثغرات في النطاق أو الاستثناءات اللي لازم تتكتب صريح.\n3. ثلاثة تعديلات تخلي العرض أوضح وأسهل في الموافقة.\n4. جملة افتتاحية أقوى للعرض.\nالنص: [الصق العرض]",
+  "en": "I am sending a proposal to a client. Review it the way the client will before approving.\nTell me what could make them decline or go quiet, and what is vague about scope, price, or timeline.\nThen give me:\n1. Five questions the client will ask, with a short answer to each.\n2. Gaps in scope or exclusions that must be stated explicitly.\n3. Three edits that make the proposal clearer and easier to approve.\n4. A stronger opening line.\nText: [PASTE]"
+}
+);
+
+window.PROMPTS.push(
+{
+  id: "work-weekly-review",
+  section: "work",
+  title_ar: "مراجعة أسبوعية",
+  title_en: "A weekly review",
+  desc_ar: "20 دقيقة تراجع بيها الأسبوع وتحدد اللي بعده.",
+  desc_en: "A 20-minute review that sets up next week.",
+  tags_ar: ["مراجعة", "أسبوع", "إنتاجية", "تخطيط"],
+  tags_en: ["review", "weekly", "productivity", "planning"],
+  ar: `دي مهامي الأسبوع ده ونتايجها:
+[الصق المهام: اتعمل، لسه، اتأجل، وليه].
+اعمل مراجعة أسبوعية:
+1. إيه اللي خلص فعلاً، وإيه اللي خلص بس مكنش مهم.
+2. إيه اللي اتأجل تلات مرات أو أكتر، وإيه السبب الحقيقي (مش العذر).
+3. إيه اللي أخد وقت أكتر من المتوقع، والفرق كام.
+4. قرار واحد: إيه اللي هيتشال نهائياً الأسبوع الجاي.
+5. أهم ثلاث مهام للأسبوع الجاي، وكل واحدة بوقت محدد في التقويم.
+6. سؤال واحد لازم أجاوبه قبل ما أبدأ الأسبوع.
+القواعد: متجاملنيش، ولو فيه نمط تسويف واضح قوله صريح في سطر.`,
+  en: `Here are this week's tasks and their outcomes:
+[PASTE: done, pending, postponed, and why].
+Run a weekly review:
+1. What actually finished, and what finished but did not matter.
+2. What got postponed three times or more, and the real reason (not the excuse).
+3. What took longer than expected, and by how much.
+4. One decision: what gets dropped entirely next week.
+5. The top three tasks for next week, each with a fixed slot on the calendar.
+6. One question I must answer before starting the week.
+Rules: no flattery; if there is a clear pattern of avoidance, say it plainly in one line.`
+},
+{
+  id: "work-sop",
+  section: "work",
+  title_ar: "من ملاحظات لإجراء تشغيلي",
+  title_en: "Turn notes into an SOP",
+  desc_ar: "خطوات يعملها أي حد غيرك بنفس النتيجة.",
+  desc_en: "Steps anyone else can follow to the same result.",
+  tags_ar: ["إجراء", "SOP", "تشغيل", "تدريب"],
+  tags_en: ["sop", "process", "operations", "training"],
+  ar: `دي طريقة شغل بنعملها دلوقتي: [اشرح الخطوات أو الصق ملاحظاتك].
+حوّلها لإجراء تشغيلي مكتوب:
+1. الغرض من الإجراء ومتى يتنفذ.
+2. الأدوات والصلاحيات المطلوبة.
+3. الخطوات مرقمة، كل خطوة فعل واحد يبدأ بفعل، ومكانها في النظام.
+4. نقاط الفحص: إيه اللي لازم يتأكد منه قبل الانتقال للخطوة اللي بعدها.
+5. الأخطاء الشائعة وكيف نتفاداها.
+6. الحالات الاستثنائية: إمتى يتوقف ويصعّد المشكلة ولمين.
+7. معيار الإنجاز: إزاي نعرف إن الشغل خلص صح.
+اكتبه لمتدرب جديد أول يوم، مش لخبير.`,
+  en: `Here is how we do this today: [DESCRIBE STEPS OR PASTE NOTES].
+Turn it into a written SOP:
+1. Purpose and when it runs.
+2. Required tools and permissions.
+3. Numbered steps, each starting with a verb, and where in the system it happens.
+4. Checkpoints: what must be confirmed before moving on.
+5. Common mistakes and how to avoid them.
+6. Exceptions: when to stop, escalate, and to whom.
+7. Definition of done: how we know it was completed correctly.
+Write it for a new trainee on day one, not for an expert.`
+},
+{
+  id: "work-excel-formula",
+  section: "work",
+  title_ar: "معادلة إكسل من وصف",
+  title_en: "An Excel formula from a description",
+  desc_ar: "معادلة جاهزة مع شرح وبدائل للإصدارات القديمة.",
+  desc_en: "A ready formula with explanation and older-version fallbacks.",
+  tags_ar: ["إكسل", "معادلة", "جداول", "بيانات"],
+  tags_en: ["excel", "formula", "sheets", "data"],
+  ar: `محتاج معادلة إكسل تعمل [المطلوب بالظبط].
+بياناتي: العمود [أ] فيه [وصف المحتوى]، العمود [ب] فيه [وصف]، والبيانات تبدأ من الصف [رقم].
+اعطني:
+1. المعادلة جاهزة للصق في الخلية [المرجع].
+2. شرح كل جزء منها في سطر.
+3. نسخة بديلة تشتغل على إصدارات إكسل القديمة (بدون الدوال الحديثة).
+4. الحالات اللي المعادلة هتطلع فيها خطأ أو نتيجة غلط، وإزاي نتفاداها.
+5. طريقة أسرع بدالة أو جدول محوري لو البيانات كبيرة.
+القواعد: اكتب المعادلة بفاصلة الأرقام اللي تناسب نسختي ([فاصلة عادية أو منقوطة])، ومتستخدمش دوال مش متأكد إنها موجودة عندي.`,
+  en: `I need an Excel formula that does exactly this: [GOAL].
+My data: column [A] holds [DESCRIBE], column [B] holds [DESCRIBE], and data starts at row [N].
+Give me:
+1. The formula ready to paste into cell [REF].
+2. A line-by-line explanation of each part.
+3. A fallback version for older Excel (no modern functions).
+4. The cases where it errors or returns a wrong result, and how to avoid them.
+5. A faster approach with a function or pivot table if the data is large.
+Rules: use the separator that matches my version ([comma or semicolon]), and no functions you are not sure I have.`
+},
+{
+  id: "work-data-analysis",
+  section: "work",
+  title_ar: "تحليل جدول بيانات",
+  title_en: "Analyze a data table",
+  desc_ar: "يقرأ جدولك ويطلع الأرقام اللي تهم القرار.",
+  desc_en: "Reads your table and pulls the numbers that matter.",
+  tags_ar: ["بيانات", "تحليل", "جدول", "قرار"],
+  tags_en: ["data", "analysis", "table", "decision"],
+  ar: `ده جدول بيانات عن [الموضوع]:
+[الصق الجدول أو أول 20 صف ووصف الأعمدة].
+المطلوب: قرار بشأن [القرار].
+حلّل:
+1. وصف سريع للبيانات: عدد الصفوف، الفترة، أي عمود فيه قيم ناقصة.
+2. خمسة أرقام تهم القرار فعلاً، وليس كل ما يمكن حسابه.
+3. نمط أو شذوذ واحد يستحق الانتباه، مع الأرقام.
+4. إجابتين محتملتين لسؤال القرار، وسبب اختلافهما.
+5. ما لا يمكن استنتاجه من البيانات دي، وقول "البيانات لا تكفي" لو ده صحيح.
+ممنوع حساب أرقام على بيانات ناقصة من غير ما تقول، وممنوع تخترع سبباً.`,
+  en: `This is a data table about [TOPIC]:
+[PASTE THE TABLE OR FIRST 20 ROWS AND COLUMN DESCRIPTIONS].
+The decision at stake: [DECISION].
+Analyze:
+1. A quick profile: row count, period, which column has missing values.
+2. Five numbers that actually matter for the decision, not everything computable.
+3. One pattern or outlier worth attention, with the numbers.
+4. Two plausible answers to the decision question and why they differ.
+5. What cannot be concluded from this data, and say "not enough data" if that is the case.
+Do not compute on incomplete data without flagging it, and do not invent a cause.`
+},
+{
+  id: "work-monthly-report",
+  section: "work",
+  title_ar: "تقرير شهري لمديرك",
+  title_en: "A monthly report for your manager",
+  desc_ar: "تقرير قصير يقول النتايج والمخاطر والطلب.",
+  desc_en: "A short report with results, risks, and the ask.",
+  tags_ar: ["تقرير", "مدير", "نتايج", "تواصل"],
+  tags_en: ["report", "manager", "results", "communication"],
+  ar: `اكتب تقرير شهري لمديري عن شغلي في [المجال].
+المعطيات: [اللي اتعمل، الأرقام، اللي اتأخر، اللي محتاج قرار].
+البنية:
+1. ملخص في 3 أسطر: أهم نتيجة، أهم خطر، وأهم طلب.
+2. النتايج بالأرقام، مع مقارنة بالشهر اللي فات.
+3. اللي اتعلمته أو غيّرته في طريقة الشغل.
+4. اللي اتأخر وليه، بدون تبرير.
+5. قرارات أو موارد محتاجها، بمواعيد.
+6. نظرة سريعة على الشهر الجاي.
+القواعد: صفحة واحدة كحد أقصى، وكل رقم جنبه مصدره، وممنوع كلام تحفيزي عن المجهود بدون نتيجة.`,
+  en: `Write a monthly report to my manager about my work in [AREA].
+Inputs: [WHAT WAS DONE, NUMBERS, WHAT SLIPPED, WHAT NEEDS A DECISION].
+Structure:
+1. Three-line summary: the top result, the top risk, and the top ask.
+2. Results with numbers, compared to last month.
+3. What I learned or changed in how I work.
+4. What slipped and why, with no excuses.
+5. Decisions or resources I need, with dates.
+6. A quick look at next month.
+Rules: one page max, every number has its source next to it, and no motivational talk about effort without results.`
+},
+{
+  id: "work-delegation",
+  section: "work",
+  title_ar: "تفويض مهمة بشكل واضح",
+  title_en: "Delegate a task clearly",
+  desc_ar: "تفويض فيه المطلوب والحدود وإمتى يرجع لك.",
+  desc_en: "A handoff with the ask, the limits, and when to check in.",
+  tags_ar: ["تفويض", "فريق", "مهمة", "إدارة"],
+  tags_en: ["delegation", "team", "task", "management"],
+  ar: `عايز أفوض مهمة [اسم المهمة] لـ[الشخص ودوره].
+اكتب رسالة تفويض تشمل:
+1. النتيجة المطلوبة في جملة، مش قائمة خطوات.
+2. ليه المهمة دي مهمة دلوقتي.
+3. الحدود: إيه اللي يقدر يقرره لوحده، وإيه اللي لازم يرجع لي فيه.
+4. الموعد، ومعالم في النص (نقطتين على الأقل) نراجع فيهم.
+5. الموارد والأشخاص اللي يحتاجهم.
+6. إزاي نعرف إن الشغل صح (معيار القبول).
+7. لو حصل تعارض في الأولويات، يرجع لمين.
+الطول: 150 كلمة. النبرة: واضحة وواثقة، وبدون تفاصيل زيادة تمنع المبادرة.`,
+  en: `I want to delegate [TASK] to [PERSON AND ROLE].
+Write a delegation message covering:
+1. The required outcome in one sentence, not a list of steps.
+2. Why it matters now.
+3. Boundaries: what they can decide alone and what must come back to me.
+4. The deadline, and at least two checkpoints along the way.
+5. Resources and people they will need.
+6. How we know it is right (acceptance criteria).
+7. Who to escalate to if priorities conflict.
+Length: 150 words. Tone: clear and confident, without so much detail that initiative dies.`
+},
+{
+  id: "work-meeting-agenda",
+  section: "work",
+  title_ar: "تحضير اجتماع",
+  title_en: "Prepare a meeting",
+  desc_ar: "أجندة بقرار مطلوب ومدة لكل بند.",
+  desc_en: "An agenda with a decision and a time per item.",
+  tags_ar: ["اجتماع", "أجندة", "قرار", "تحضير"],
+  tags_en: ["meeting", "agenda", "decision", "prep"],
+  ar: `محتاج أجهز اجتماع مدته [المدة] مع [المشاركين وأدوارهم] بخصوص [الموضوع].
+اعطني:
+1. الهدف من الاجتماع في جملة، والقرار المطلوب في آخره.
+2. أجندة بالبنود، لكل بند: المدة، مين بيقود، والمخرج المطلوب (معلومة، قرار، أو مهمة).
+3. ما يجب تحضيره قبل الاجتماع من كل مشارك.
+4. الأسئلة الثلاثة اللي لازم تتجاوب عشان الاجتماع ميبقاش بلا نتيجة.
+5. خطة لو الوقت خلص قبل نهاية الأجندة: إيه اللي يتأجل.
+6. مسودة ملخص الاجتماع اللي هبعته بعده (5 أسطر).
+القواعد: متحطش بند "أي حاجة تانية" أطول من 5 دقايق.`,
+  en: `I need to prepare a [DURATION] meeting with [ATTENDEES AND ROLES] about [TOPIC].
+Give me:
+1. The meeting goal in one sentence, and the decision required by the end.
+2. An agenda with items, each with duration, who leads, and the required output (info, decision, or task).
+3. What each attendee must prepare beforehand.
+4. The three questions that must be answered for the meeting not to be pointless.
+5. A plan if time runs out: what gets deferred.
+6. A draft follow-up summary I can send after (5 lines).
+Rules: no "any other business" item longer than 5 minutes.`
+},
+{
+  id: "work-obligations",
+  section: "work",
+  title_ar: "مراجعة التزامات في عقد",
+  title_en: "Read the obligations in a contract",
+  desc_ar: "يطلع الالتزامات والمواعيد والمخاطر بلغة واضحة.",
+  desc_en: "Surfaces obligations, dates, and risks in plain language.",
+  tags_ar: ["عقد", "التزامات", "مخاطر", "مراجعة"],
+  tags_en: ["contract", "obligations", "risk", "review"],
+  ar: `اقرأ النص ده واستخرج الالتزامات:
+[الصق نص العقد أو البند].
+اعطني:
+1. جدول الالتزامات: الطرف، الالتزام، الموعد، والجزاء لو اتأخر.
+2. البنود الغامضة اللي ممكن تتفسر أكتر من تفسير، ومعنى كل تفسير.
+3. المخاطر اللي على الطرف الأضعف في العقد.
+4. البنود الناقصة اللي لازم تتضاف.
+5. خمسة أسئلة أسألها للمحامي قبل التوقيع.
+القواعد: اقتبس نص البند اللي بتتكلم عنه، وممنوع تعطيني رأياً قانونياً نهائياً. في النهاية اكتب سطر واضح: "ده تلخيص للقراءة السريعة ومش بديل عن مراجعة محامي".`,
+  en: `Read this text and extract the obligations:
+[PASTE THE CONTRACT OR CLAUSE].
+Give me:
+1. An obligations table: party, obligation, due date, and the penalty for delay.
+2. Ambiguous clauses that could be read more than one way, and what each reading means.
+3. The risks that fall on the weaker party.
+4. Missing clauses that should be added.
+5. Five questions to ask a lawyer before signing.
+Rules: quote the clause you are discussing, and give no definitive legal opinion. End with a clear line: "this is a quick-read summary, not a substitute for a lawyer's review".`
+},
+{
+  id: "work-hard-message",
+  section: "work",
+  title_ar: "رسالة صعبة باحترام",
+  title_en: "A hard message, said well",
+  desc_ar: "رفض أو تأجيل بدون لبس ولا حدة.",
+  desc_en: "A refusal or delay with no ambiguity and no edge.",
+  tags_ar: ["رفض", "تأجيل", "تواصل", "رسالة"],
+  tags_en: ["refusal", "delay", "communication", "message"],
+  ar: `محتاج أبلغ [الشخص] بـ[الرفض / التأجيل / تغيير الاتفاق] بخصوص [الموضوع].
+السبب الحقيقي: [السبب].
+اعطني:
+1. رسالة من 5 أسطر: الخبر في أول سطرين، السبب في سطر، والبديل في سطر، والخطوة الجاية في سطر.
+2. صياغة تعترف بما يهم الطرف التاني من غير مبالغة.
+3. ما لا يجب كتابته: تبريرات طويلة، لوم، أو وعد لا يمكن الوفاء به.
+4. نسخة أقصر لو الرسالة هتتبعت على واتساب.
+5. رد جاهز لو الشخص اعترض أو زعل.
+النبرة: [مباشرة ومحترمة]. ممنوع "إن شاء الله" كوسيلة تأجيل.`,
+  en: `I need to tell [PERSON] about [A REFUSAL / A DELAY / A CHANGED AGREEMENT] regarding [TOPIC].
+The real reason: [REASON].
+Give me:
+1. A five-line message: the news in the first two lines, the reason in one, the alternative in one, the next step in one.
+2. Wording that acknowledges what matters to them without overdoing it.
+3. What must not be written: long justifications, blame, or a promise we cannot keep.
+4. A shorter version for WhatsApp.
+5. A ready reply if they push back or get upset.
+Tone: [direct and respectful]. Never use vague deferrals as a delay tactic.`
+},
+{
+  id: "work-90-day-plan",
+  section: "work",
+  title_ar: "خطة 90 يوم لمشروع",
+  title_en: "A 90-day plan",
+  desc_ar: "ثلاث مراحل بهدف واحد قابل للقياس في الآخر.",
+  desc_en: "Three phases toward one measurable goal.",
+  tags_ar: ["خطة", "90 يوم", "مشروع", "أهداف"],
+  tags_en: ["plan", "90 days", "project", "goals"],
+  ar: `اعمل خطة 90 يوم لمشروع [المشروع]، والهدف في آخر 90 يوم [هدف قابل للقياس].
+المطلوب:
+1. تقسيم لتلات مراحل 30 يوم، لكل مرحلة: نتيجة واحدة واضحة.
+2. أهم 3 أنشطة في كل مرحلة، واللي مش هيتعمل في نفس المرحلة.
+3. المعالم: إيه اللي لازم يكون خلص في نهاية كل شهر.
+4. المخاطر الأساسية، وأول علامة تحذير لكل خطر.
+5. الوقت الأسبوعي المطلوب، وهل هو واقعي بالنسبة لالتزاماتي [الالتزامات].
+6. إيه اللي هنقيسه كل أسبوع، ومين المسؤول.
+القواعد: لو الهدف مش واقعي في 90 يوم، قول كده من الأول واقترح هدف بديل.`,
+  en: `Build a 90-day plan for [PROJECT] with this measurable goal at day 90: [GOAL].
+Deliver:
+1. Three 30-day phases, each with one clear outcome.
+2. The top three activities per phase, and what is deliberately not done in that phase.
+3. Milestones: what must be finished by the end of each month.
+4. Key risks, and the first warning sign for each.
+5. The weekly hours required, and whether that is realistic given my commitments: [COMMITMENTS].
+6. What gets measured weekly, and who owns it.
+Rules: if the goal is not achievable in 90 days, say so up front and propose an alternative.`
+}
+);
