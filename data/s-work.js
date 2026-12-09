@@ -647,3 +647,239 @@ Rules: if the goal is not achievable in 90 days, say so up front and propose an 
   "en": "I am hiring for [ROLE], and success in it means [REQUIRED OUTCOMES].\nBuild the interview and scorecard:\n1. Competencies: only four that decide success in this role (not ten), each with a visible behavior.\n2. Questions: per competency, two behavioral questions about something that really happened, and one practical (a small task or scenario).\n3. Answer levels: what a strong, average, and weak answer looks like for each question.\n4. Scorecard: a table (competency / weight / 1–5 / what separates 3 from 5).\n5. Red flags: five things in an interview that should make you pause (generic answers, constant blame, no questions from them).\n6. Decision: how to combine scores, and what blocks a hire despite a high total.\nOutput: the full interview guide, the scoring sheet, questions to avoid as unfair or legally risky, and a respectful rejection message."
 }
 );
+
+/* دفعة تانية: 8 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "work-handover",
+  "section": "work",
+  "title_ar": "تسليم شغل قبل أجازة",
+  "title_en": "Handing work over before leave",
+  "desc_ar": "برومبت يجهّز مستند تسليم يمنع الاتصالات وأنت في الأجازة.",
+  "desc_en": "Prepares a handover doc that stops the calls while you're away.",
+  "tags_ar": ["تسليم", "أجازة", "تنظيم", "فريق"],
+  "tags_en": ["handover", "leave", "organization", "team"],
+  "ar": `مسافر أجازة [المدة] وعايز أسلم شغلي بشكل نضيف.
+اعملي مستند تسليم يشمل:
+1. المهام الشغالة: الحالة، الخطوة الجاية، ومين المسؤول عن كل واحدة.
+2. المواعيد الحرجة اللي هتحصل وأنا مش موجود.
+3. الملفات والأماكن المهمة (لينكات، مجلدات، كلمات مرور مش حساسة).
+4. الأشخاص اللي بيتواصل معاهم كل طرف خارجي.
+5. القرارات اللي ممكن تتأجل وأنا راجع، والقرارات اللي مينفعش تتأجل.
+6. إيه اللي يحصل لو حاجة اتكسرت: أول 3 خطوات.
+7. رسالة قصيرة أبعتها للفريق قبل الأجازة.
+ممنوع: تسليم شفهي، أو تفاصيل ناقصة زي "شوف الإيميلات".`,
+  "en": `I'm away for [LENGTH] and want to hand my work over cleanly.
+Give me a handover doc covering:
+1. Live tasks: status, next step, and who owns each.
+2. Critical dates that fall while I'm gone.
+3. Key files and locations (links, folders, non-sensitive access).
+4. Who talks to each external contact.
+5. Decisions that can wait until I'm back, and ones that can't.
+6. What to do if something breaks: the first three steps.
+7. A short message to send the team before I leave.
+Forbidden: verbal handover, or vague notes like "check the emails".`
+},
+{
+  "id": "work-priority",
+  "section": "work",
+  "title_ar": "ترتيب الأولويات لما كل حاجة عاجلة",
+  "title_en": "Prioritizing when everything is urgent",
+  "desc_ar": "برومبت يفرز قائمة مهام مزدحمة ويطلع ترتيب تنفيذ منطقي.",
+  "desc_en": "Sorts a crowded task list into a sensible order of execution.",
+  "tags_ar": ["أولويات", "وقت", "مهام", "إنتاجية"],
+  "tags_en": ["priorities", "time", "tasks", "productivity"],
+  "ar": `عندي [عدد] مهمة كلهم بيقولوا عاجل. هبعتلك القائمة.
+اعملي فرز بالخطوات دي:
+1. صنّف كل مهمة: تأثير (عالي/متوسط/منخفض) × استعجال (حقيقي/مصطنع).
+2. حدد المهام اللي ليها عواقب لو اتأخرت أسبوع (مال، عميل، قانوني).
+3. حدد المهام اللي بتستنّى حد تاني، وترتيبها بعد الرد.
+4. اقترح إيه اللي يتأجل، إيه اللي يتفوض، وإيه اللي يتلغى خالص.
+5. اعملي خطة 3 أيام: إيه اللي هيتعمل النهاردة، بكرة، وبعده.
+6. حدد اللي ممكن يتعمل في 15 دقيقة وخلص خلاص.
+الإخراج: جدول + جملة واحدة أقولها لمديري تشرح الترتيب.`,
+  "en": `I have [NUMBER] tasks all labeled urgent. I'll send the list.
+Sort it like this:
+1. Classify each: impact (high/medium/low) x urgency (real/imagined).
+2. Flag the ones with consequences if delayed a week (money, customer, legal).
+3. Flag the ones blocked on someone else, and where they go after the reply.
+4. Suggest what to defer, what to delegate, and what to drop entirely.
+5. Give me a three-day plan: today, tomorrow, the day after.
+6. Mark what can be finished in fifteen minutes and cleared.
+Output: a table plus one sentence I can say to my manager explaining the order.`
+},
+{
+  "id": "work-negotiate-deadline",
+  "section": "work",
+  "title_ar": "تفاوض على موعد التسليم",
+  "title_en": "Negotiating a deadline",
+  "desc_ar": "برومبت يساعدك تمدد موعد بشكل مهني من غير ما تبان متأخر.",
+  "desc_en": "Helps you move a deadline professionally without looking behind.",
+  "tags_ar": ["مواعيد", "تفاوض", "تواصل", "مشاريع"],
+  "tags_en": ["deadlines", "negotiation", "communication", "projects"],
+  "ar": `الموعد [التاريخ] مش هيخلص في الوقت، ومحتاج أطلب تمديد.
+اعملي:
+1. تشخيص صادق: إيه اللي أكل الوقت (نطاق زاد، انتظار، تقدير غلط).
+2. 3 خيارات أقدمها بدل "مش هينفع": تقليل النطاق، تمديد أسبوع، تسليم على مراحل.
+3. لكل خيار: إيه اللي هيتسلم امتى، وإيه اللي هيأثر على مين.
+4. رسالة قصيرة للمدير/العميل: تبدأ بالحل مش بالمشكلة.
+5. جملة أقولها لو حد سأل "ليه مش قلت بدري".
+6. إزاي أتجنب نفس الموقف في المشروع الجاي.
+ممنوع: أعذار عامة، أو وعد بموعد جديد مش متأكد منه.`,
+  "en": `The [DATE] deadline won't hold and I need to ask for an extension.
+Give me:
+1. An honest diagnosis: what ate the time (scope grew, waiting, bad estimate).
+2. Three options to offer instead of "it can't be done": cut scope, extend a week, ship in stages.
+3. For each option: what lands when, and who it affects.
+4. A short message to the manager or client that leads with the fix, not the problem.
+5. A line to use if someone asks "why didn't you say earlier".
+6. How to avoid the same spot on the next project.
+Forbidden: vague excuses, or promising a new date you're not sure of.`
+},
+{
+  "id": "work-okr",
+  "section": "work",
+  "title_ar": "أهداف ربع سنوية قابلة للقياس",
+  "title_en": "Measurable quarterly goals",
+  "desc_ar": "برومبت يحوّل أهداف ضبابية لأهداف بأرقام ومقاييس واضحة.",
+  "desc_en": "Turns fuzzy goals into goals with numbers and clear measures.",
+  "tags_ar": ["أهداف", "قياس", "تخطيط", "إدارة"],
+  "tags_en": ["goals", "measurement", "planning", "management"],
+  "ar": `عايز أهداف ربع سنة لفريق [الفريق] في [المجال].
+ساعدني أصيغها:
+1. 3 أهداف كبرى، كل هدف بجملة تبدأ بفعل وبتوضّح النتيجة.
+2. لكل هدف: 2-3 نتائج قابلة للقياس (رقم، نسبة، وقت) وقيمة البداية والقيمة المستهدفة.
+3. لكل نتيجة: إزاي هتقيسها ومنين (أداة، تقرير).
+4. المهام اللي مش هتخدم الأهداف دي وهتتأجل.
+5. المخاطر اللي ممكن تمنع الوصول، وخطة بديلة لكل واحد.
+6. طريقة مراجعة كل أسبوعين.
+ممنوع: أهداف مش قابلة للقياس زي "تحسين التجربة"، أو أهداف كتير مش هيحصل عليها تركيز.`,
+  "en": `I want quarterly goals for the [TEAM] team in [FIELD].
+Help me write them:
+1. Three headline goals, each a sentence starting with a verb that names the outcome.
+2. For each: two or three measurable results (number, percent, time) with a starting value and a target.
+3. For each result: how it's measured and where the data comes from.
+4. The work that doesn't serve these goals and gets deferred.
+5. Risks that could block them, with a fallback for each.
+6. A biweekly review format.
+Forbidden: unmeasurable goals like "improve the experience", or so many goals that nothing gets focus.`
+},
+{
+  "id": "work-budget-request",
+  "section": "work",
+  "title_ar": "طلب ميزانية بمبرر",
+  "title_en": "A budget request with a case",
+  "desc_ar": "برومبت يكتب طلب ميزانية بأرقام ومقايضات بدل كلام عام.",
+  "desc_en": "Writes a budget request with numbers and trade-offs, not generalities.",
+  "tags_ar": ["ميزانية", "إدارة", "طلب", "أرقام"],
+  "tags_en": ["budget", "management", "request", "numbers"],
+  "ar": `محتاج أطلب ميزانية [المبلغ] لـ[الغرض: أداة / تعيين / إعلان / تدريب].
+اعملي طلب من صفحة واحدة:
+1. الطلب في سطر واحد (المبلغ، الغرض، المدة).
+2. المشكلة اللي بيحلها، بتكلفة عدم الحل بالأرقام.
+3. العائد المتوقع: إيراد، وقت موفر، تقليل مخاطر — بحساب بسيط.
+4. البدائل: الأرخص، والأغلى، وليه اخترت الوسط.
+5. المخاطر لو اشتريت، وإزاي نقللها.
+6. إمتى هقيس النتيجة وأرجع بالتقيم.
+7. جملة أخيرة: إيه اللي هيحصل لو اترفض الطلب.
+ممنوع: أرقام من غير مصدر، أو طلب بدون بدائل.`,
+  "en": `I need to request a budget of [AMOUNT] for [PURPOSE: a tool / a hire / ads / training].
+Give me a one-page request:
+1. The ask in one line (amount, purpose, period).
+2. The problem it solves, with the cost of not solving it in numbers.
+3. Expected return: revenue, time saved, risk reduced, with simple math.
+4. Alternatives: cheaper, pricier, and why I chose the middle.
+5. Risks of spending, and how I'd reduce them.
+6. When I'll measure the result and report back.
+7. A closing line on what happens if the request is declined.
+Forbidden: numbers without a source, or an ask with no alternatives.`
+},
+{
+  "id": "work-vendor-eval",
+  "section": "work",
+  "title_ar": "مقارنة أدوات أو موردين",
+  "title_en": "Comparing tools or vendors",
+  "desc_ar": "برومبت يعمل مقارنة عادلة تطلع قرار مش قائمة مزايا.",
+  "desc_en": "Runs a fair comparison that ends in a decision, not a feature list.",
+  "tags_ar": ["مقارنة", "أدوات", "شراء", "قرار"],
+  "tags_en": ["comparison", "tools", "purchasing", "decision"],
+  "ar": `عايز أختار بين [الخيارات: أداة أ / ب / ج] لـ[الاستخدام] في [الفريق/الشركة].
+اعملي مقارنة عملية:
+1. 6 معايير بس، مرتبة بالأهمية لحالتي، مع وزن لكل واحد.
+2. جدول: كل خيار × كل معيار بدرجة وملاحظة قصيرة.
+3. التكلفة الحقيقية: السعر، وقت التنفيذ، وقت الفريق، والتكلفة لو حبينا نخرج بعد سنة.
+4. الحاجات اللي كل خيار بيعملها أحسن من التاني، بلاش مزايا مش هستخدمها.
+5. المخاطر: الاعتماد على مزود واحد، البيانات، الدعم بالعربي.
+6. التوصية النهائية بجملة واحدة + الشرط اللي يغيّر التوصية.
+ممنوع: قائمة مزايا طويلة، أو توصية من غير سبب.`,
+  "en": `I'm choosing between [OPTIONS: tool A / B / C] for [USE] at [TEAM / COMPANY].
+Give me a practical comparison:
+1. Only six criteria, ranked for my case, each weighted.
+2. A table: each option by each criterion, with a score and a short note.
+3. Real cost: price, setup time, team time, and the cost of leaving after a year.
+4. What each option genuinely does better, ignoring features I won't use.
+5. Risks: vendor lock-in, data, Arabic-language support.
+6. A one-line recommendation plus the condition that would change it.
+Forbidden: a long feature list, or a recommendation with no reason.`
+},
+{
+  "id": "work-team-update",
+  "section": "work",
+  "title_ar": "تحديث أسبوعي للفريق",
+  "title_en": "Weekly team update",
+  "desc_ar": "برومبت يكتب تحديث أسبوعي يقرأ في دقيقة ويوصل المهم.",
+  "desc_en": "Writes a weekly update that reads in a minute and lands what matters.",
+  "tags_ar": ["فريق", "تحديث", "تواصل", "إدارة"],
+  "tags_en": ["team", "update", "communication", "management"],
+  "ar": `اكتب تحديث أسبوعي لفريق [الفريق] عن أسبوع [التاريخ].
+الشكل (يقرأ في دقيقة):
+1. سطر واحد: أهم حاجة حصلت.
+2. اتحقق: 3 نقاط، كل واحدة بنتيجة مش نشاط.
+3. اتعطل: نقطة واحدة، بالسبب واللي محتاجه.
+4. قرارات محتاجة من الفريق أو مني.
+5. الأسبوع الجاي: 3 أولويات بس.
+6. سطر أخير: حاجة واحدة إيجابية من الأسبوع.
+الأسلوب: مباشر، بدون كلام تحفيزي، وبدون تفاصيل تقنية مش لازم كل الفريق يعرفها.
+ممنوع: سرد كل حاجة اتعملت، أو إخفاء التعطيل.`,
+  "en": `Write a weekly update for the [TEAM] covering the week of [DATE].
+Shape (a one-minute read):
+1. One line: the most important thing that happened.
+2. Shipped: three points, each a result, not an activity.
+3. Blocked: one item, with the cause and what it needs.
+4. Decisions needed from the team or from me.
+5. Next week: three priorities only.
+6. One closing line: something good from the week.
+Tone: direct, no motivational filler, and no technical detail the whole team doesn't need.
+Forbidden: listing everything that was done, or hiding the blocker.`
+},
+{
+  "id": "work-retro",
+  "section": "work",
+  "title_ar": "مراجعة مشروع بعد التسليم",
+  "title_en": "Post-project retrospective",
+  "desc_ar": "برومبت يقود مراجعة مشروع ويطلع دروس قابلة للتنفيذ.",
+  "desc_en": "Runs a project retrospective that produces lessons you can act on.",
+  "tags_ar": ["مراجعة", "مشاريع", "دروس", "فريق"],
+  "tags_en": ["retrospective", "projects", "lessons", "team"],
+  "ar": `خلصنا مشروع [اسم المشروع] وعايز أعمل مراجعة.
+اعملي أجندة 45 دقيقة + أسئلة:
+1. الأرقام: الموعد المخطط مقابل الفعلي، التكلفة، النطاق اللي زاد.
+2. إيه اللي مشي كويس وليه (مش بس إنه مشي).
+3. إيه اللي اتعطل، والسبب الجذري مش الأعراض.
+4. 3 قرارات كنا هناخدها مختلفة لو رجعنا بالوقت.
+5. إيه اللي هيتغير في المشروع الجاي، ومين المسؤول، وإمتى.
+6. إزاي نتأكد إن التغييرات اتنفذت (مراجعة بعد شهر).
+القواعد: بدون لوم أشخاص، التركيز على العمليات.
+الإخراج: أجندة + مستند نتايج جاهز للتعبئة.`,
+  "en": `We finished [PROJECT] and I want a retrospective.
+Give me a 45-minute agenda plus questions:
+1. The numbers: planned vs actual date, cost, and scope that grew.
+2. What went well and why (not just that it did).
+3. What got stuck, with the root cause rather than the symptoms.
+4. Three decisions we'd make differently with hindsight.
+5. What changes on the next project, who owns it, and by when.
+6. How to confirm the changes actually happened (a check in a month).
+Rules: no blaming people, focus on process.
+Output: an agenda plus a results doc ready to fill in.`
+}
+);

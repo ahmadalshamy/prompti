@@ -681,3 +681,239 @@ Finally: mark any sentence you are unsure about so I can check it against the so
   "en": "Write a three-minute speech for [OCCASION: wedding / award / opening / graduation / memorial], speaker is [YOUR ROLE], audience is [WHO].\nWhat must be in it: [NAME / STORY / WHAT YOU WANT SAID].\nRules:\n- It is spoken, so keep every sentence short and breathable.\n- Open on a specific moment or line, not it is my pleasure to be here today.\n- One main idea only; the rest of the speech circles it.\n- Two or three human moments (a short story, a small detail, a memory) instead of general sentiment.\n- Close in three sentences: the idea, the thanks, and a wish or call.\n- Mark where to pause or shift tone.\nOutput: the full speech (450 words max), delivery notes, and a one-minute version in case time gets cut."
 }
 );
+
+/* دفعة تانية: 8 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "writing-survey-questions",
+  "section": "writing",
+  "title_ar": "أسئلة استبيان بلا تحيّز",
+  "title_en": "Survey questions without bias",
+  "desc_ar": "برومبت يكتب أسئلة استبيان ما توجّهش الإجابة وتطلّع نتيجة تنفع.",
+  "desc_en": "Writes survey questions that don't lead the answer, so the results are usable.",
+  "tags_ar": ["استبيان", "بحث", "عملاء", "أسئلة"],
+  "tags_en": ["survey", "research", "customers", "questions"],
+  "ar": `اكتب استبيان من [عدد] أسئلة عن [الموضوع] لجمهور [وصف الجمهور].
+الشروط:
+1. سؤال واحد لكل فكرة، بدون سؤالين في سطر واحد.
+2. مفيش أسئلة موجّهة (زي "ما مدى إعجابك بـ...").
+3. مفيش كلمات محمّلة (ممتاز، سيء، مشكلة) في نص السؤال.
+4. خيارات الإجابة تغطي كل الاحتمالات، وفيها "مش متأكد" أو "لا ينطبق" لو محتاجة.
+5. في الآخر سؤال مفتوح واحد بس، ومكانه آخر الاستبيان.
+اكتب كمان: مقدمة قصيرة (سطرين) تقول للناس ليه بتسأل وإيه اللي هيحصل بالإجابات، ومدة تقريبية للتعبئة.
+ممنوع: أسئلة عن بيانات شخصية مش محتاجها، أو أسئلة بتفترض إن العميل يعرف حاجة تقنية.`,
+  "en": `Write a survey of [NUMBER] questions about [TOPIC] for an audience of [AUDIENCE].
+Rules:
+1. One idea per question, never two questions in one line.
+2. No leading questions (nothing like "how much do you love...").
+3. No loaded words (great, bad, problem) inside the question text.
+4. Answer options cover every real possibility, including "not sure" or "doesn't apply" where needed.
+5. Exactly one open-ended question, and it goes last.
+Also write: a two-line intro telling people why you're asking and what happens with their answers, plus a rough completion time.
+Forbidden: questions about personal data you don't need, or questions that assume technical knowledge.`
+},
+{
+  "id": "writing-client-update",
+  "section": "writing",
+  "title_ar": "تحديث للعميل عن تقدم الشغل",
+  "title_en": "Client progress update",
+  "desc_ar": "برومبت يكتب تحديث أسبوعي واضح للعميل من غير مبالغة ولا اعتذار زيادة.",
+  "desc_en": "Writes a clear weekly client update with no hype and no over-apologizing.",
+  "tags_ar": ["عملاء", "تحديث", "مشاريع", "تواصل"],
+  "tags_en": ["clients", "updates", "projects", "communication"],
+  "ar": `اكتب تحديث للعميل [اسم العميل] عن مشروع [اسم المشروع]، الفترة من [تاريخ] لـ[تاريخ].
+الهيكل:
+1. سطر واحد: إيه اللي اتحقق في الفترة دي.
+2. اللي خلص بالفعل (نقاط قصيرة، كل نقطة تبدأ بفعل).
+3. اللي شغال دلوقتي ونسبة تقدمه.
+4. حاجة محتاج قرار أو معلومة من العميل، مع الموعد اللي محتاجها فيه.
+5. المخاطر أو التأخيرات: السبب الحقيقي، التأثير على الموعد، والخطة.
+6. الخطوة الجاية والموعد.
+الأسلوب: مباشر ومحترم، بدون مبالغة في الإنجاز وبدون اعتذار متكرر. جمل قصيرة.
+ممنوع: كلام إنشاء، أو إخفاء تأخير، أو وعد بموعد مش مضمون.`,
+  "en": `Write an update for [CLIENT] on the [PROJECT] project for the period [DATE] to [DATE].
+Structure:
+1. One line: what moved in this period.
+2. What's done (short bullets, each starting with a verb).
+3. What's in progress and how far along it is.
+4. Anything you need a decision or information on, with the date you need it by.
+5. Risks or delays: the real cause, the effect on the date, and the plan.
+6. Next step and its date.
+Tone: direct and respectful, no inflated wins, no repeated apologies. Short sentences.
+Forbidden: filler, hiding a delay, or promising a date you can't hold.`
+},
+{
+  "id": "writing-bio-short",
+  "section": "writing",
+  "title_ar": "نبذة تعريفية قصيرة عنك",
+  "title_en": "A short professional bio",
+  "desc_ar": "برومبت يكتب نبذتك في 3 سطور تستخدمها في مؤتمر أو صفحة فريق.",
+  "desc_en": "Writes your bio in three lines for a conference or a team page.",
+  "tags_ar": ["سيرة", "تعريف", "مؤتمرات", "بروفايل"],
+  "tags_en": ["bio", "intro", "conference", "profile"],
+  "ar": `اكتب نبذة تعريفية عني في 3 سطور لـ[الاستخدام: صفحة فريق / مؤتمر / مقدمة بودكاست].
+المعلومات: [شغلك الحالي]، [أهم إنجاز أو خبرة]، [حاجة شخصية خفيفة].
+القواعد:
+1. السطر الأول: إنت مين وبتركز على إيه.
+2. السطر الثاني: دليل عملي (سنين خبرة، مشروع، رقم، عميل).
+3. السطر الثالث: حاجة تخلي الناس تعرفك أو تفتكرك.
+ممنوع: صفات بدون دليل (شغوف، مبدع، محترف)، أو كلام عام ينفع أي حد.
+اكتب 3 نسخ: واحدة رسمية، واحدة ودّية، وواحدة قصيرة جدًا (سطر واحد للبايو).
+الأسماء والأرقام سيبها زي ما هي، وما تخترعش إنجازات.`,
+  "en": `Write a three-line professional bio for [USE: team page / conference / podcast intro].
+Details: [current work], [strongest achievement or experience], [one light personal detail].
+Rules:
+1. Line one: who you are and what you focus on.
+2. Line two: concrete proof (years, project, number, client).
+3. Line three: something that makes you memorable.
+Forbidden: adjectives without evidence (passionate, creative, professional) or generic lines that fit anyone.
+Write three versions: formal, friendly, and a one-line bio.
+Keep names and numbers exactly as given, and don't invent achievements.`
+},
+{
+  "id": "writing-style-guide",
+  "section": "writing",
+  "title_ar": "دليل أسلوب كتابة لفريق",
+  "title_en": "A writing style guide for a team",
+  "desc_ar": "برومبت يبني دليل أسلوب قصير يخلّي كل الفريق يكتب بصوت واحد.",
+  "desc_en": "Builds a short style guide so the whole team writes in one voice.",
+  "tags_ar": ["أسلوب", "فريق", "دليل", "هوية"],
+  "tags_en": ["style", "team", "guide", "voice"],
+  "ar": `اعمل دليل أسلوب كتابة لفريق [اسم الشركة] اللي بيشتغل في [المجال].
+خُد مني الأول: 3 نماذج من كتاباتنا الحالية، وجمهورنا [وصف]، والنبرة اللي عايزينها [رسمي/ودّي/مباشر].
+الدليل لازم يشمل:
+1. صوتنا في 3 صفات، وكل صفة بجملة "يعني إيه عمليًا" ومثال صح ومثال غلط.
+2. 10 قواعد قصيرة (طول الجملة، الفعل ولا الاسم، العربي ولا الإنجليزي، الأرقام، علامات الترقيم).
+3. كلمات بنستخدمها وكلمات ممنوعة، وبديل لكل واحدة ممنوعة.
+4. إزاي نكتب: إعلان، رسالة عميل، صفحة خطأ، إشعار.
+5. قائمة تحقق من 5 أسئلة قبل نشر أي نص.
+اكتبه في صفحتين بالكتير، بلغة سهلة، ومثال حقيقي في كل قاعدة.`,
+  "en": `Create a writing style guide for the [COMPANY] team, which works in [FIELD].
+Start from: three samples of our current writing, our audience ([DESCRIBE]), and the tone we want ([FORMAL / FRIENDLY / DIRECT]).
+The guide must cover:
+1. Our voice in three traits, each with what it means in practice, one good example and one bad.
+2. Ten short rules (sentence length, verbs over nouns, Arabic vs English, numbers, punctuation).
+3. Words we use and words we ban, with a replacement for each banned one.
+4. How to write: an ad, a customer message, an error page, a notification.
+5. A five-question checklist before publishing anything.
+Keep it to two pages max, in plain language, with a real example under every rule.`
+},
+{
+  "id": "writing-long-read-format",
+  "section": "writing",
+  "title_ar": "تنسيق نص طويل للقراءة على الشاشة",
+  "title_en": "Formatting a long text for screen reading",
+  "desc_ar": "برومبت ياخد نص طويل ويقسّمه بشكل يخلي الناس تكمّل قرايته.",
+  "desc_en": "Takes a long text and breaks it up so people actually finish reading.",
+  "tags_ar": ["تنسيق", "مقالات", "قراءة", "تحرير"],
+  "tags_en": ["formatting", "articles", "reading", "editing"],
+  "ar": `خد النص اللي هبعتهولك وأعد تنسيقه للقراءة على الشاشة، من غير ما تغيّر المعنى أو تضيف معلومات.
+اعمل الآتي:
+1. قسّمه لعناوين فرعية كل 3-4 فقرات، وكل عنوان يقول المحتوى مش "مقدمة" و"خاتمة".
+2. ابدأ كل قسم بجملة تلخّصه في سطر.
+3. فكّك الفقرات الطويلة لأقصى 4 سطور.
+4. حوّل أي قائمة أو خطوات لنقاط مرقّمة.
+5. علّم الجمل اللي تستاهل تبقى اقتباس أو نص بارز.
+6. اقترح 3 جمل تتحذف لأنها حشو، و3 جمل تتحرك لفوق لأنها مهمة.
+الإخراج: النص المنسق + قائمة التغييرات اللي عملتها.
+ممنوع: تغيير أرقام أو أسماء، أو إضافة أفكار مش موجودة في الأصل.`,
+  "en": `Take the text I send and reformat it for screen reading without changing the meaning or adding information.
+Do this:
+1. Break it into subheads every 3-4 paragraphs, each naming the content rather than saying "intro" or "conclusion".
+2. Open each section with a one-line summary.
+3. Split long paragraphs to four lines max.
+4. Turn any list or sequence into numbered points.
+5. Mark the sentences worth pulling out as a quote or highlight.
+6. Suggest three sentences to cut as filler, and three to move higher because they matter.
+Output: the formatted text plus a list of the changes you made.
+Forbidden: changing numbers or names, or adding ideas that aren't in the original.`
+},
+{
+  "id": "writing-pull-quotes",
+  "section": "writing",
+  "title_ar": "اقتباسات من نص طويل",
+  "title_en": "Pull quotes from a long text",
+  "desc_ar": "برومبت يطلّع أقوى الجمل من مقال أو تقرير للاستخدام في سوشيال.",
+  "desc_en": "Pulls the strongest lines out of an article or report for social use.",
+  "tags_ar": ["اقتباسات", "سوشيال", "تحرير", "محتوى"],
+  "tags_en": ["quotes", "social", "editing", "content"],
+  "ar": `عندي نص طويل (مقال/تقرير/حلقة) وعايز منه اقتباسات تستخدم في السوشيال.
+اختار [عدد] جمل أو جملتين بحد أقصى لكل اقتباس، بالشروط دي:
+1. الجملة تتفهم لوحدها من غير سياق.
+2. فيها فكرة أو رقم أو رأي، مش كلام عام.
+3. متكونش محتاجة شرح أو مصطلحات داخلية.
+4. مفيش فيها ضمير مبهم (هو، ده) من غير المرجع.
+لكل اقتباس اكتب: النص الحرفي، ومكانه في النص الأصلي، وفكرة البوست اللي ينفع يتبني عليه، ومنصة أنسب له.
+مهم: نقل حرفي بدون تحريف، ولو محتاج تعديل بسيط للفهم اكتب التعديل بين قوسين.`,
+  "en": `I have a long text (article, report, episode) and want pull quotes for social.
+Pick [NUMBER] lines, one or two sentences each, meeting these rules:
+1. The line makes sense on its own with no context.
+2. It carries an idea, a number, or an opinion, not generic wording.
+3. It needs no explanation or internal jargon.
+4. No unclear pronouns (it, this) without their referent.
+For each quote, give: the exact text, where it sits in the original, the post idea it could anchor, and the platform it suits best.
+Important: quote verbatim without distortion; if a small edit is needed for clarity, put the edit in brackets.`
+},
+{
+  "id": "writing-announcement",
+  "section": "writing",
+  "title_ar": "إعلان داخلي أو خارجي",
+  "title_en": "Internal or public announcement",
+  "desc_ar": "برومبت يكتب إعلان واضح يمنع اللغط والأسئلة المتكررة.",
+  "desc_en": "Writes a clear announcement that prevents confusion and repeat questions.",
+  "tags_ar": ["إعلان", "تواصل", "إدارة", "رسائل"],
+  "tags_en": ["announcement", "communication", "management", "messages"],
+  "ar": `اكتب إعلان عن [الخبر: تغيير مواعيد / إطلاق خدمة / تغيير سعر] موجه لـ[الجمهور: الفريق / العملاء / الشركاء].
+المحتوى:
+1. العنوان: الخبر نفسه في سطر واحد.
+2. إيه اللي بيتغير بالظبط، ومن إمتى.
+3. مين متأثر ومين لأ.
+4. إيه اللي المفروض يعمله القارئ (خطوة واحدة واضحة).
+5. ليه القرار اتاخد، في جملتين، بدون مبررات دفاعية.
+6. فين يسأل لو عنده استفسار، ومين المسؤول.
+الأسلوب: واضح ومباشر، بدون كلام مؤسسي، وبدون تلميحات مبهمة.
+ممنوع: كلمات زي "نؤكد" و"نود الإشارة"، أو إخفاء التاريخ، أو كلام يفتح أسئلة أكتر مما يجاوب.`,
+  "en": `Write an announcement about [NEWS: a schedule change / a launch / a price change] for [AUDIENCE: the team / customers / partners].
+Content:
+1. Headline: the news itself in one line.
+2. Exactly what changes, and from when.
+3. Who is affected and who isn't.
+4. What the reader should do (one clear action).
+5. Why the decision was made, in two sentences, without defensive justification.
+6. Where to ask questions, and who owns the answer.
+Tone: clear and direct, no corporate phrasing, no vague hints.
+Forbidden: words like "we would like to confirm" or "we wish to note", hiding the date, or wording that raises more questions than it answers.`
+},
+{
+  "id": "writing-brand-story",
+  "section": "writing",
+  "title_ar": "حكاية العلامة من البداية",
+  "title_en": "The brand story, told properly",
+  "desc_ar": "برومبت يحوّل تاريخ مشروعك لحكاية قصيرة تتفهم وتتفكر.",
+  "desc_en": "Turns your project's history into a short story people understand and remember.",
+  "tags_ar": ["حكاية", "علامة", "محتوى", "تعريف"],
+  "tags_en": ["story", "brand", "content", "about"],
+  "ar": `اكتب حكاية العلامة لـ[اسم المشروع] بناءً على المعلومات دي: [إزاي بدأت، المشكلة اللي كانت موجودة، أول عميل، التحول المهم].
+البنية:
+1. البداية: لحظة محددة، مش "في يوم من الأيام".
+2. المشكلة: إيه اللي كان ناقص، ومن مين اشتكيت.
+3. المحاولة الأولى: إيه اللي عملته وإيه اللي فشل.
+4. التحول: القرار اللي غيّر الاتجاه.
+5. النتيجة: فين المشروع دلوقتي بالأرقام.
+6. الجملة اللي تفضل في الدماغ.
+الطول: 200-250 كلمة للاستخدام في صفحة "عننا"، ونسخة 60 كلمة للسوشيال.
+الأسلوب: حكي طبيعي بضمير المتكلم، جمل قصيرة، بدون مبالغة أو أساطير.
+ممنوع: أرقام مخترعة، أو كلام إنشاء عن الشغف والحلم.`,
+  "en": `Write the brand story for [PROJECT] from these facts: [how it started, the problem that existed, the first customer, the turning point].
+Structure:
+1. The start: one specific moment, not "one day".
+2. The problem: what was missing, and who complained about it.
+3. The first attempt: what you tried and what failed.
+4. The turn: the decision that changed direction.
+5. The result: where the project stands today, with numbers.
+6. The line that sticks.
+Length: 200-250 words for an About page, plus a 60-word version for social.
+Tone: natural first-person storytelling, short sentences, no exaggeration or myth-making.
+Forbidden: invented numbers, or filler about passion and dreams.`
+}
+);

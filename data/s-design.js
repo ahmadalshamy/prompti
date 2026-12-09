@@ -573,3 +573,235 @@ Finally: a 6-point developer checklist to compare against the design before sayi
   "en": "Design an app icon for [APP NAME], which does [FUNCTION], for [USER].\n1. Idea: one simple shape or a single letter, no small detail, no text unless it is one very strong word.\n2. Differentiation: name three colors or shapes competitors use, and pick something different.\n3. Test: does it read at 40 px? Judge the idea at 1024, 180, and 40 px.\n4. Background: one color or a simple gradient, with safe margins for systems that crop the edges.\n5. Required exports: iOS (1024, no transparency), Android (512 with key), favicon (32 and 16), and a black or white version if needed.\nOutput: the icon described (shape, color, negative space), three alternative ideas, and the file list with sizes."
 }
 );
+
+/* دفعة تانية: 8 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "design-ig-grid",
+  "section": "design",
+  "title_ar": "تخطيط شبكة إنستجرام",
+  "title_en": "Planning an Instagram grid",
+  "desc_ar": "برومبت يخطط شكل الشبكة قبل النشر بدل ما تتفاجئ بترتيب عشوائي.",
+  "desc_en": "Plans how the grid will look before posting instead of ending up with a random wall.",
+  "tags_ar": ["إنستجرام", "شبكة", "تخطيط", "سوشيال"],
+  "tags_en": ["instagram", "grid", "planning", "social"],
+  "ar": `حسابي في [المجال] على إنستجرام، وعايز أخطط شكل الشبكة.
+اعملي:
+1. نمط الشبكة: تكرار كل كام بوست (مثلاً 1 اقتباس + 2 صور منتج + 1 تعليمي).
+2. إيقاع بصري: إمتى تحط صورة فاتحة وإمتى غامقة عشان الشبكة تبان مرتبة.
+3. 9 بوستات أولى بالتفصيل: نوع كل بوست، النص اللي عليه، واللون الأساسي.
+4. إزاي تعمل نفس النمط من غير ما يبقى ممل.
+5. 3 أخطاء بتخلي الشبكة تبان مبعثرة.
+الإخراج: جدول 3×3 أوصف فيه كل خانة، جاهز أشتغل عليه.`,
+  "en": `My Instagram account is in [FIELD] and I want to plan the grid.
+Give me:
+1. A grid pattern: what repeats every how many posts (say 1 quote + 2 product + 1 educational).
+2. A visual rhythm: when to post a light image and when a dark one so the grid reads as tidy.
+3. The first nine posts in detail: type, text on it, primary color.
+4. How to keep the pattern without it getting boring.
+5. Three mistakes that make a grid look scattered.
+Output: a 3x3 table describing each cell, ready to work from.`
+},
+{
+  "id": "design-resume-layout",
+  "section": "design",
+  "title_ar": "تنسيق سيرة ذاتية بشكل مرتب",
+  "title_en": "A clean resume layout",
+  "desc_ar": "برومبت يحدد تنسيق السيرة اللي يقرأه المسؤول في 20 ثانية.",
+  "desc_en": "Defines a resume layout a recruiter can read in twenty seconds.",
+  "tags_ar": ["سيرة", "تنسيق", "وظائف", "طباعة"],
+  "tags_en": ["resume", "layout", "jobs", "print"],
+  "ar": `عايز تنسيق سيرة ذاتية لخبرة [المجال] ومستوى [مبتدئ/متوسط/خبير]، تتقرأ في 20 ثانية.
+حددلي:
+1. ترتيب الأقسام، وإيه اللي يتحط أول.
+2. الهوامش والمقاس (A4)، والخط وحجمه لكل مستوى (اسم، عنوان قسم، نص).
+3. عدد الأعمدة: عمود واحد ولا اتنين، وليه.
+4. إزاي تعرض الخبرة: مسمّى، شركة، مدة، وبعدهم إنجازات بأرقام.
+5. المساحة البيضا: قد إيه تفضل فاضية عشان الصفحة تتنفس.
+6. نسخة PDF جاهزة للأنظمة (ATS) بدون جداول ولا أيقونات.
+ممنوع: صورة شخصية (إلا لو السوق بيطلبها)، ألوان كتير، أو خطوط مزخرفة.`,
+  "en": `I need a resume layout for [FIELD] experience at [JUNIOR / MID / SENIOR] level that reads in twenty seconds.
+Define:
+1. Section order and what goes first.
+2. Margins and page size (A4), plus font and size for each level (name, section heading, body).
+3. One column or two, and why.
+4. How to show experience: title, company, dates, then achievements with numbers.
+5. White space: how much to leave so the page breathes.
+6. A PDF version that parses cleanly in applicant systems (no tables, no icons).
+Forbidden: a photo (unless the market expects one), many colors, or decorative fonts.`
+},
+{
+  "id": "design-form-ui",
+  "section": "design",
+  "title_ar": "تصميم فورم سهل",
+  "title_en": "Designing an easy form",
+  "desc_ar": "برومبت يخلي الفورم أقصر وأوضح وأقل في الأخطاء.",
+  "desc_en": "Makes a form shorter, clearer and less error-prone.",
+  "tags_ar": ["فورم", "واجهة", "تجربة", "تصميم"],
+  "tags_en": ["form", "ui", "ux", "design"],
+  "ar": `عندي فورم [الغرض: طلب / تسجيل / استبيان] فيه [عدد] حقول، وعايز أحسّنه.
+اعملي:
+1. الحقول اللي تتحذف أو تتأجل، وليه.
+2. ترتيب الحقول المنطقي من الأسهل للأصعب.
+3. تسمية كل حقل: كلمة واضحة فوق الحقل، ومساعدة قصيرة تحته لو محتاجة.
+4. رسائل الخطأ: إزاي تتكتب بحيث تقول إيه اللي غلط وإزاي يتصلح.
+5. الحالة بعد الإرسال: إيه اللي يشوفه المستخدم وإيه اللي يحصل بعدها.
+6. تحسين للموبايل: أنواع لوحات المفاتيح، حجم الأزرار، والمسافات.
+7. 3 أسباب بتخلي الناس تسيب الفورم في النص.
+ممنوع: حقول اختيارية كتير، أو نصوص خطأ عامة زي "قيمة غير صحيحة".`,
+  "en": `I have a [PURPOSE: order / signup / survey] form with [NUMBER] fields, and I want to improve it.
+Give me:
+1. Fields to remove or defer, and why.
+2. A logical field order from easiest to hardest.
+3. Labeling: a clear label above each field, and short help text below where needed.
+4. Error messages that say what's wrong and how to fix it.
+5. The state after submit: what the user sees and what happens next.
+6. Mobile improvements: keyboard types, button size, spacing.
+7. Three reasons people abandon a form halfway.
+Forbidden: too many optional fields, or generic errors like "invalid value".`
+},
+{
+  "id": "design-social-templates",
+  "section": "design",
+  "title_ar": "قوالب سوشيال قابلة للتعديل",
+  "title_en": "Editable social templates",
+  "desc_ar": "برومبت يحدد نظام قوالب يخليك تنشر بسرعة وبشكل متسق.",
+  "desc_en": "Defines a template system so you publish fast and consistently.",
+  "tags_ar": ["قوالب", "سوشيال", "نظام", "تصميم"],
+  "tags_en": ["templates", "social", "system", "design"],
+  "ar": `عايز نظام قوالب لـ[المنصة] لحساب [المجال].
+اعملي:
+1. 5 أنواع قوالب محتاجها فعلًا (اقتباس، نصيحة، قبل/بعد، إعلان، إعلان وظيفة) وسبب كل واحد.
+2. لكل قالب: المقاس، أماكن العناصر (عنوان، نص، لوجو، مساحة فاضية)، والخطوط والأحجام.
+3. الألوان: أساسي، ثانوي، وخلفيتين (فاتحة وغامقة) بأكواد HEX.
+4. قواعد التغيير: إيه اللي ينفع يتغير (النص والصورة) وإيه اللي ثابت.
+5. طريقة التسمية والحفظ عشان تلاقي القالب بسرعة.
+ممنوع: قوالب كتير زيادة، أو عناصر كتير في القالب الواحد.`,
+  "en": `I want a template system for [PLATFORM] for a [FIELD] account.
+Give me:
+1. The five template types I actually need (quote, tip, before/after, promo, job post) and why each.
+2. For each: size, element placement (headline, body, logo, empty space), fonts and sizes.
+3. Colors: primary, secondary, and two backgrounds (light and dark) with HEX codes.
+4. Change rules: what may change (text, image) and what stays fixed.
+5. A naming and saving convention so I can find a template fast.
+Forbidden: too many templates, or too many elements in one template.`
+},
+{
+  "id": "design-invoice",
+  "section": "design",
+  "title_ar": "تصميم فاتورة أو عرض سعر",
+  "title_en": "Invoice or quote design",
+  "desc_ar": "برومبت يطلع فاتورة واضحة تمنع أسئلة العميل المتكررة.",
+  "desc_en": "Produces a clear invoice that stops the usual customer questions.",
+  "tags_ar": ["فاتورة", "عرض سعر", "مستندات", "أعمال"],
+  "tags_en": ["invoice", "quote", "documents", "business"],
+  "ar": `اعملي تصميم فاتورة/عرض سعر لـ[النشاط].
+المحتوى المطلوب بالترتيب:
+1. هيدر: اللوجو، اسم النشاط، رقم الفاتورة والتاريخ، تاريخ الاستحقاق.
+2. بيانات العميل في بلوك واضح.
+3. جدول البنود: الوصف، الكمية، سعر الوحدة، الإجمالي.
+4. الضريبة والخصم والإجمالي النهائي بشكل بارز.
+5. طريقة الدفع والبيانات البنكية في مكان مش مزدحم.
+6. شروط مختصرة (استحقاق، إلغاء) في 3 سطور.
+7. فوتر: طريقة التواصل.
+التنسيق: A4، عمود واحد، خط واضح، ألوان محدودة، ومساحة كافية للطباعة.
+ممنوع: زخارف، خطوط صغيرة أقل من 10pt، أو معلومات ناقصة.`,
+  "en": `Design an invoice / quote for [BUSINESS].
+Required content, in order:
+1. Header: logo, business name, invoice number and date, due date.
+2. Client details in a clear block.
+3. Line items table: description, quantity, unit price, total.
+4. Tax, discount and final total, visually prominent.
+5. Payment method and bank details in an uncluttered spot.
+6. Short terms (due date, cancellation) in three lines.
+7. Footer: how to reach you.
+Layout: A4, single column, legible type, limited colors, enough margin for printing.
+Forbidden: decoration, type below 10pt, or missing information.`
+},
+{
+  "id": "design-signage",
+  "section": "design",
+  "title_ar": "لافتة محل أو مكتب",
+  "title_en": "Shop or office signage",
+  "desc_ar": "برومبت يحدد شكل اللافتة ومقاسها بحيث تتقرأ من الشارع.",
+  "desc_en": "Defines signage layout and size so it reads from the street.",
+  "tags_ar": ["لافتة", "محل", "طباعة", "هوية"],
+  "tags_en": ["signage", "shop", "print", "identity"],
+  "ar": `عايز لافتة لمحل [النشاط] في [المكان: شارع تجاري / مول / مكتب].
+حددلي:
+1. المقاس المناسب حسب مسافة القراءة، والمقاس بالسنتمتر.
+2. العناصر: الاسم، الوصف القصير، اللوجو، وإيه اللي يتحط أول.
+3. الخط وحجمه بحيث الاسم يتقرأ من [المسافة] متر.
+4. التباين: ألوان الخلفية والنص مع نسبة تباين كافية.
+5. الإضاءة: داخلية ولا خارجية، وإزاي تأثر على الألوان.
+6. نسخة للموبايل/السوشيال بنفس التصميم.
+ممنوع: نص طويل، خطوط رفيعة، أو ألوان بتغيّر شكلها في الإضاءة.`,
+  "en": `I want signage for a [BUSINESS] in [PLACE: a high street / a mall / an office].
+Define:
+1. The right size for the viewing distance, in centimeters.
+2. The elements: name, short descriptor, logo, and which comes first.
+3. Typeface and size so the name reads from [DISTANCE] meters.
+4. Contrast: background and text colors with enough contrast ratio.
+5. Lighting: internal or external, and how it affects the colors.
+6. A version for mobile and social using the same design.
+Forbidden: long text, thin fonts, or colors that shift under lighting.`
+},
+{
+  "id": "design-logo-refine",
+  "section": "design",
+  "title_ar": "تطوير لوجو موجود",
+  "title_en": "Refining an existing logo",
+  "desc_ar": "برومبت ياخد لوجو قديم ويحسّنه بدون ما يغيّر شخصيته.",
+  "desc_en": "Improves an old logo without changing its character.",
+  "tags_ar": ["لوجو", "تطوير", "هوية", "تحسين"],
+  "tags_en": ["logo", "refine", "identity", "improve"],
+  "ar": `عندي لوجو قديم وعايز أطوّره من غير ما أغيّر شخصيته.
+الخطوات:
+1. حلّل اللوجو الحالي: إيه اللي شغال، وإيه اللي مش شغال (اتزان، سماكة، مقروئية في الحجم الصغير).
+2. اقترح 3 تعديلات بسيطة بس، كل واحد بسببه.
+3. اقترح نسخة مبسطة للأحجام الصغيرة (أيقونة) ونسخة أفقية للهيدر.
+4. حدد المساحة الآمنة حوالين اللوجو، والحد الأدنى للحجم.
+5. اقترح نسخة أبيض/أسود تشتغل على أي خلفية.
+6. قوللي إيه اللي مينفعش يتغير عشان الشخصية تفضل.
+ممنوع: تغيير كامل في الفكرة، أو إضافة ظلال وتدرجات.`,
+  "en": `I have an old logo and want to refine it without losing its character.
+Steps:
+1. Analyze the current logo: what works and what doesn't (balance, weight, legibility at small size).
+2. Propose exactly three simple changes, each with a reason.
+3. Propose a simplified small-size mark and a horizontal version for the header.
+4. Define the clear space around the logo and the minimum size.
+5. Propose a black-and-white version that works on any background.
+6. Tell me what must not change for the character to survive.
+Forbidden: a complete change of idea, or adding shadows and gradients.`
+},
+{
+  "id": "design-brand-photo-guide",
+  "section": "design",
+  "title_ar": "دليل تصوير العلامة",
+  "title_en": "Brand photo guide",
+  "desc_ar": "برومبت يحدد شكل صور العلامة عشان أي حد يصوّر بنفس الروح.",
+  "desc_en": "Defines how brand photos should look so anyone can shoot in the same spirit.",
+  "tags_ar": ["تصوير", "علامة", "دليل", "هوية"],
+  "tags_en": ["photography", "brand", "guide", "identity"],
+  "ar": `عايز دليل تصوير لعلامة [اسم العلامة] في مجال [المجال].
+اعملي دليل من صفحة واحدة:
+1. 3 كلمات بتوصف شكل الصور (مثلاً: طبيعي، دافي، قريب).
+2. أنواع الصور: منتج، أشخاص، تفاصيل، كواليس — وعدد كل نوع في الشهر.
+3. الإضاءة: نهار ولا صناعي، دافي ولا بارد.
+4. الخلفيات المسموحة والممنوعة.
+5. طريقة التكوين: زوايا، مساحات فاضية، عمق ميدان.
+6. المعالجة اللونية: إيه اللي بيتعدل وإيه اللي ممنوع.
+7. قائمة تحقق سريعة قبل النشر.
+ممنوع: وصف عام زي "صور احترافية"، أو قواعد مش قابلة للتنفيذ بموبايل.`,
+  "en": `I want a photography guide for [BRAND] in [FIELD].
+Give me a one-page guide:
+1. Three words that describe how our photos look (say: natural, warm, close).
+2. Photo types: product, people, detail, behind the scenes, and how many of each per month.
+3. Light: daylight or artificial, warm or cool.
+4. Allowed and forbidden backgrounds.
+5. Composition rules: angles, empty space, depth of field.
+6. Color treatment: what gets adjusted and what's off-limits.
+7. A quick checklist before publishing.
+Forbidden: vague wording like "professional photos", or rules you can't follow with a phone.`
+}
+);

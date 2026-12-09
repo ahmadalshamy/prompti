@@ -673,3 +673,239 @@ Finally: three requirements questions I must answer before building, and every a
   "en": "I need to receive a webhook from [SERVICE: PAYMENT / WHATSAPP / SHIPPING] in [FRAMEWORK].\n1. Verification: exactly how the signature is checked (header, algorithm, the string it is computed over, constant-time compare), and what to return when it fails.\n2. Speed: return 200 immediately and process in the background; what is stored before responding, and what happens if the service resends.\n3. Duplicates: every webhook can arrive more than once; the unique key (event id), and when to ignore a repeat.\n4. Ordering: if events arrive out of order, how to handle it (store the event's own timestamp, not the arrival time, and reject stale ones).\n5. Failure: if processing fails, how to retry (queue plus retry) and how many times.\n6. Security: an IP allowlist where available, a size limit on the request, and never leaving the endpoint public without verification.\n7. Testing: how to send a signed test event without touching production.\nOutput: the code, the checklist, and the test scenarios."
 }
 );
+
+/* دفعة تانية: 8 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "code-api-versioning",
+  "section": "code",
+  "title_ar": "نسخ الواجهة البرمجية",
+  "title_en": "Versioning an API",
+  "desc_ar": "برومبت يخطط نسخ الـAPI من غير ما تكسر عملاءك القدام.",
+  "desc_en": "Plans API versions without breaking existing clients.",
+  "tags_ar": ["API", "نسخ", "توافق", "باك اند"],
+  "tags_en": ["api", "versioning", "compatibility", "backend"],
+  "ar": `عندي API مستخدمة من [عدد] عميل، ومحتاج أضيف تغييرات كاسرة.
+اعملي خطة نسخ:
+1. استراتيجية النسخ: في المسار (/v2) ولا في الهيدر، وإيه أنسب لحالتي.
+2. إيه اللي يعتبر تغيير كاسر وإيه اللي آمن (إضافة حقل، تغيير نوع، حذف).
+3. فترة الانتقال: إزاي النسختين تشتغلوا مع بعض، وقد إيه.
+4. إزاي أعرف مين لسه على النسخة القديمة.
+5. خطة إبلاغ العملاء: إيميل، توثيق، وجدول زمني.
+6. إمتى أقفل النسخة القديمة، وإيه اللي يحصل لو حد لسه بيستخدمها.
+ممنوع: نسخ من غير تاريخ إغلاق، أو تغيير في صمت.`,
+  "en": `My API is used by [NUMBER] clients and I need to ship breaking changes.
+Give me a versioning plan:
+1. Versioning strategy: path (/v2) or header, and which fits my case.
+2. What counts as a breaking change and what's safe (adding a field, changing a type, removing one).
+3. The transition window: how both versions coexist, and for how long.
+4. How to know who is still on the old version.
+5. A client communication plan: email, docs, and timeline.
+6. When to shut the old version down, and what happens if someone still calls it.
+Forbidden: a version with no shutdown date, or silent changes.`
+},
+{
+  "id": "code-pagination",
+  "section": "code",
+  "title_ar": "ترقيم صفحات API",
+  "title_en": "API pagination",
+  "desc_ar": "برومبت يختار طريقة الترقيم المناسبة ويكتبها صح.",
+  "desc_en": "Picks the right pagination approach and implements it correctly.",
+  "tags_ar": ["API", "ترقيم", "أداء", "باك اند"],
+  "tags_en": ["api", "pagination", "performance", "backend"],
+  "ar": `عندي endpoint بيرجع [نوع البيانات] وحجمها [العدد] صف، ومحتاج ترقيم صفحات.
+قوللي:
+1. الأنسب لحالتي: offset/limit ولا cursor، وليه.
+2. شكل الـresponse: البيانات + معلومات الترقيم (next، total، has_more).
+3. إزاي تتعامل مع الإضافة والحذف أثناء التصفح.
+4. الحد الأقصى المسموح في الصفحة وإزاي تفرضه.
+5. الترتيب الافتراضي وأهمية إنه يبقى ثابت.
+6. مثال كود كامل للـendpoint + مثال استدعاء.
+ممنوع: ترقيم بيرجع بيانات مكررة أو ناقصة، أو استعلام بيرجع كل الصفوف في الأول.`,
+  "en": `I have an endpoint returning [DATA TYPE] at about [NUMBER] rows, and I need pagination.
+Tell me:
+1. The right fit: offset/limit or cursor, and why.
+2. The response shape: data plus pagination info (next, total, has_more).
+3. How to handle inserts and deletes while someone pages.
+4. The maximum page size and how to enforce it.
+5. The default sort and why it must be stable.
+6. A complete code example for the endpoint plus a sample call.
+Forbidden: pagination that returns duplicates or gaps, or a first query that loads every row.`
+},
+{
+  "id": "code-file-upload",
+  "section": "code",
+  "title_ar": "رفع ملفات بأمان",
+  "title_en": "Safe file uploads",
+  "desc_ar": "برومبت يجهّز مسار رفع ملفات محمي من الأخطاء والاستغلال.",
+  "desc_en": "Sets up an upload path protected from abuse and mistakes.",
+  "tags_ar": ["رفع ملفات", "أمان", "تخزين", "باك اند"],
+  "tags_en": ["upload", "security", "storage", "backend"],
+  "ar": `عايز أضيف رفع ملفات (صور وPDF) في [التطبيق]، والحد الأقصى [الحجم].
+اعملي خطة تنفيذ:
+1. التحقق من الملف: النوع الحقيقي (مش الامتداد)، الحجم، والأبعاد للصور.
+2. إزاي تخزّن: اسم عشوائي، مسار منفصل، وممنوع تنفيذ أي ملف.
+3. الأمان: منع الـSVG الخطير، فحص المحتوى، وحدود المعدل.
+4. الرفع على أجزاء للملفات الكبيرة (لو محتاج).
+5. تنضيف الملفات القديمة واليتيمة.
+6. كود مثال للـendpoint + طريقة العرض بعد الرفع.
+ممنوع: الاعتماد على امتداد الملف، أو تخزينه باسم المستخدم، أو تقديم الملف من نفس الدومين بدون حماية.`,
+  "en": `I want to add file uploads (images and PDFs) to [APP], with a max of [SIZE].
+Give me an implementation plan:
+1. File validation: the real type (not the extension), size, and image dimensions.
+2. Storage: random names, separate path, and never execute uploaded files.
+3. Security: block risky SVGs, scan content, rate limits.
+4. Chunked upload for large files if needed.
+5. Cleaning up old and orphaned files.
+6. Example code for the endpoint plus how to serve the file afterwards.
+Forbidden: trusting the file extension, storing under the user's name, or serving files from the main domain unprotected.`
+},
+{
+  "id": "code-cache-strategy",
+  "section": "code",
+  "title_ar": "استراتيجية كاش",
+  "title_en": "Caching strategy",
+  "desc_ar": "برومبت يحدد إيه اللي يتكاش وقد إيه وإزاي يتحدث.",
+  "desc_en": "Decides what to cache, for how long, and how it refreshes.",
+  "tags_ar": ["كاش", "أداء", "باك اند", "بنية"],
+  "tags_en": ["cache", "performance", "backend", "architecture"],
+  "ar": `عندي تطبيق [الوصف] وصفحاته بطيئة، وعايز استراتيجية كاش.
+اعملي:
+1. إيه اللي يتكاش: صفحات، استعلامات، ملفات، ردود API — وكل واحد قد إيه.
+2. مكان الكاش: متصفح، CDN، سيرفر، ولا قاعدة بيانات، وليه.
+3. مفاتيح الكاش: إزاي تسميها عشان ما تتداخلش.
+4. إبطال الكاش: إمتى يتمسح، وإزاي تعرف إنه قديم.
+5. حالات الحافة: مستخدم مسجل دخول، بيانات متغيرة بسرعة، وأخطاء.
+6. إزاي تقيس الفرق قبل وبعد.
+ممنوع: كاش لبيانات خاصة بدون فصل، أو TTL طويل لبيانات بتتغير كتير.`,
+  "en": `My app is [DESCRIPTION] and its pages are slow. I want a caching strategy.
+Give me:
+1. What to cache: pages, queries, assets, API responses, and for how long each.
+2. Where: browser, CDN, server, or database, and why.
+3. Cache keys: how to name them so they never collide.
+4. Invalidation: when to clear and how to spot stale data.
+5. Edge cases: logged-in users, fast-changing data, and errors.
+6. How to measure the difference before and after.
+Forbidden: caching private data without isolation, or long TTLs on data that changes often.`
+},
+{
+  "id": "code-rate-limit",
+  "section": "code",
+  "title_ar": "تحديد معدل الطلبات",
+  "title_en": "Rate limiting",
+  "desc_ar": "برومبت يحدد حدود الطلبات بحيث تحمي الخدمة بدون ما تضايق المستخدمين.",
+  "desc_en": "Sets request limits that protect the service without annoying real users.",
+  "tags_ar": ["أمان", "API", "حماية", "باك اند"],
+  "tags_en": ["security", "api", "protection", "backend"],
+  "ar": `عايز أضيف rate limiting على [الخدمة/الـendpoints].
+اعملي خطة:
+1. الحدود المناسبة لكل نوع: تسجيل دخول، بحث، رفع، API عام.
+2. المفتاح: IP ولا مستخدم ولا API key، وإيه مشاكل كل واحد.
+3. الخوارزمية: fixed window ولا sliding ولا token bucket، وليه.
+4. الرد عند التجاوز: كود الحالة، الهيدرز، ومدة الانتظار.
+5. إزاي تتجنب تعطيل مستخدمين حقيقيين ورا نفس الـIP (شركة، موبايل).
+6. المراقبة: إزاي أعرف إن الحدود ظالمة أو ضعيفة.
+7. كود مثال.
+ممنوع: حدود واحدة لكل حاجة، أو منع دائم بدون تنبيه.`,
+  "en": `I want to add rate limiting to [SERVICE / ENDPOINTS].
+Give me a plan:
+1. Limits per type: sign-in, search, upload, public API.
+2. The key: IP, user, or API key, and the problem with each.
+3. The algorithm: fixed window, sliding window, or token bucket, and why.
+4. The response on limit: status code, headers, retry timing.
+5. How to avoid blocking real users behind one IP (an office, mobile networks).
+6. Monitoring: how to know the limits are too tight or too loose.
+7. Example code.
+Forbidden: one limit for everything, or permanent bans with no warning.`
+},
+{
+  "id": "code-search-feature",
+  "section": "code",
+  "title_ar": "بحث داخل التطبيق",
+  "title_en": "Search inside the app",
+  "desc_ar": "برومبت يبني بحث بيرجّع نتايج مفيدة مش مطابقة حرفية.",
+  "desc_en": "Builds search that returns useful results, not just literal matches.",
+  "tags_ar": ["بحث", "ميزة", "قاعدة بيانات", "باك اند"],
+  "tags_en": ["search", "feature", "database", "backend"],
+  "ar": `عايز أضيف بحث في [التطبيق] على [نوع البيانات: منتجات / مقالات / عملاء].
+اعملي خطة تنفيذ:
+1. الحقول اللي تتفرز وتترتب بأهمية (اسم، وصف، وسوم).
+2. التعامل مع الأخطاء الإملائية والكلمات القريبة.
+3. الترتيب: إزاي تحسب الأهمية (تطابق الاسم أهم من الوصف).
+4. الفلترة والتقسيم لصفحات.
+5. الأداء: فهرس مناسب، ومتى تحتاج محرك بحث خارجي.
+6. تحسين النتايج الفاضية: اقتراحات بديلة.
+7. كود مثال للاستعلام + شكل الـAPI.
+ممنوع: بحث بيرجّع كل حاجة لما مفيش تطابق، أو حساسية لحالة الأحرف.`,
+  "en": `I want to add search to [APP] over [DATA TYPE: products / articles / customers].
+Give me an implementation plan:
+1. Fields to search and their weight (name, description, tags).
+2. Handling typos and near matches.
+3. Ranking: how to score (a name match outranks a description match).
+4. Filtering and paging.
+5. Performance: the right index, and when you need an external search engine.
+6. Improving empty results with alternatives.
+7. Example query code plus the API shape.
+Forbidden: search that returns everything when nothing matches, or case-sensitive matching.`
+},
+{
+  "id": "code-i18n",
+  "section": "code",
+  "title_ar": "دعم لغتين واتجاهين",
+  "title_en": "Two languages and text directions",
+  "desc_ar": "برومبت يجهّز التطبيق لعربي وإنجليزي بدون فوضى في التنسيق.",
+  "desc_en": "Prepares an app for Arabic and English without layout chaos.",
+  "tags_ar": ["ترجمة", "RTL", "واجهة", "تطبيق"],
+  "tags_en": ["i18n", "rtl", "ui", "app"],
+  "ar": `عندي تطبيق [الوصف] عربي بس، وعايز أضيف إنجليزي.
+اعملي خطة:
+1. هيكل الترجمة: ملفات لكل لغة، مفاتيح واضحة، وإزاي تتعامل مع الجمع والتذكير.
+2. الاتجاه: إزاي تقلب الواجهة من RTL لـLTR بدون ما تتكسر (خصائص منطقية في CSS).
+3. الأرقام والتواريخ والعملات: إزاي تتعرض في كل لغة.
+4. النصوص المتغيرة: أسماء، أزرار، رسائل خطأ، ومحتوى المستخدم.
+5. الصور والأيقونات اللي فيها اتجاه.
+6. إزاي تختبر إن مفيش نص ناقص أو مقطوع.
+7. إزاي تضيف لغة تالتة بعد كده من غير شغل كبير.
+ممنوع: ترجمة حرفية، أو نص مكتوب في الكود بدل ملف الترجمة.`,
+  "en": `My app is [DESCRIPTION] and Arabic-only, and I want to add English.
+Give me a plan:
+1. Translation structure: one file per language, clear keys, and how to handle plurals and gender.
+2. Direction: flipping the UI between RTL and LTR without breakage (logical CSS properties).
+3. Numbers, dates and currency: how each displays per language.
+4. Dynamic text: names, buttons, error messages, and user content.
+5. Directional images and icons.
+6. How to test that nothing is missing or clipped.
+7. How to add a third language later without heavy work.
+Forbidden: literal translation, or strings hardcoded in code instead of the translation file.`
+},
+{
+  "id": "code-feature-flag",
+  "section": "code",
+  "title_ar": "تشغيل ميزة تدريجيًا",
+  "title_en": "Rolling out a feature gradually",
+  "desc_ar": "برومبت يخطط إطلاق ميزة على مراحل مع إمكانية رجوع سريع.",
+  "desc_en": "Plans a staged feature rollout with a fast way back.",
+  "tags_ar": ["إطلاق", "ميزات", "نشر", "هندسة"],
+  "tags_en": ["launch", "features", "deploy", "engineering"],
+  "ar": `عايز أطلق ميزة [اسم الميزة] في تطبيق [الوصف] بشكل تدريجي.
+اعملي خطة:
+1. شكل الـfeature flag: مفتاح واحد ولا أكتر، ومين يتحكم فيه.
+2. المراحل: داخلي، 5%، 25%، 100% — والمعايير اللي تخليني أعدي كل مرحلة.
+3. المقاييس اللي أراقبها أثناء الإطلاق (أخطاء، أداء، سلوك المستخدم).
+4. إزاي أعمل rollback في أقل من دقيقة.
+5. إزاي أتعامل مع البيانات لو الميزة كتبت حاجات جديدة.
+6. إمتى أشيل الـflag من الكود بعد الاستقرار.
+7. كود مثال للـflag + خطة المراقبة.
+ممنوع: إطلاق لكل المستخدمين مرة واحدة، أو flag بيفضل في الكود سنين.`,
+  "en": `I want to launch [FEATURE] in [APP] gradually.
+Give me a plan:
+1. The feature flag shape: one key or several, and who controls it.
+2. Stages: internal, 5%, 25%, 100%, and the criteria to pass each stage.
+3. The metrics to watch during rollout (errors, performance, user behavior).
+4. How to roll back in under a minute.
+5. How to handle data if the feature writes new records.
+6. When to remove the flag once it's stable.
+7. Example flag code plus the monitoring plan.
+Forbidden: launching to everyone at once, or a flag that lives in the code for years.`
+}
+);

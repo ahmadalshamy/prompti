@@ -691,3 +691,243 @@ Finally: a five-line email to send with the deck.`
   "en": "I sell [PRODUCT / SERVICE] to [CUSTOMER], whose core problem is [PROBLEM].\nCreate a lead magnet:\n1. Propose four ideas, each with what it is, who wants it right now, and how long the customer needs to benefit from it (under 15 minutes).\n2. For each: the delivery format (PDF / template / five-minute video / checklist) and why.\n3. Pick the best and say why it is closest to my paid offer without replacing it.\n4. The title: five versions, each promising a specific result in a specific time.\n5. The signup page: headline, three lines, two fields only, and what happens after signup.\n6. The delivery email: short, contains the gift, and names the next step.\nOutput: the four ideas, the pick, the title, the page, the email, and one metric to judge it in the first 30 days."
 }
 );
+
+/* دفعة تانية: 8 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "mkt-winback",
+  "section": "marketing",
+  "title_ar": "حملة استرجاع عملاء غير نشطين",
+  "title_en": "Win back inactive customers",
+  "desc_ar": "برومبت يجهّز حملة ترجّع عميل اشترى قبل كده وبطّل.",
+  "desc_en": "Builds a campaign to bring back a customer who bought before and stopped.",
+  "tags_ar": ["عملاء", "استرجاع", "إيميل", "حملة"],
+  "tags_en": ["customers", "winback", "email", "campaign"],
+  "ar": `عندي عملاء اشتروا من [المتجر/الخدمة] قبل [مدة] ومشتروش تاني. اعملي حملة استرجاع من 3 رسائل.
+لكل رسالة:
+1. التوقيت (يوم كام من بداية الحملة).
+2. القناة (إيميل / واتساب / رسالة في التطبيق).
+3. زاوية مختلفة عن التانية: تذكير بالقيمة، حاجة جديدة، عرض محدود.
+4. نص كامل: عنوان + 5 سطور + زر واحد.
+5. سبب مقنع للرجوع دلوقتي، مش "اشتقنالك".
+القواعد: بدون إلحاح، بدون خصم كبير في أول رسالة، وسهولة إلغاء الاشتراك.
+كمان: اكتبلي شرط الاستبعاد (مين مش يتبعتله أصلًا).
+ممنوع: كلام يحسس العميل بالذنب، أو وعود بخصم مش موجود.`,
+  "en": `I have customers who bought from [STORE / SERVICE] [TIME PERIOD] ago and never came back. Build a three-message win-back campaign.
+For each message:
+1. Timing (which day of the campaign).
+2. Channel (email / WhatsApp / in-app message).
+3. A different angle from the others: remind of the value, something new, a limited offer.
+4. Full copy: subject line + five lines + one button.
+5. A real reason to return now, not "we miss you".
+Rules: no pressure, no big discount in the first message, easy unsubscribe.
+Also: write the exclusion rule (who should not get this at all).
+Forbidden: guilt-tripping the customer, or promising a discount that doesn't exist.`
+},
+{
+  "id": "mkt-seasonal",
+  "section": "marketing",
+  "title_ar": "حملة موسمية",
+  "title_en": "Seasonal campaign",
+  "desc_ar": "برومبت يجهّز حملة موسم (رمضان، العيد، بلاك فرايدي) من غير ما تبان مستهلكة.",
+  "desc_en": "Preps a seasonal campaign (Ramadan, Eid, Black Friday) without the usual clichés.",
+  "tags_ar": ["موسم", "حملة", "عروض", "مناسبات"],
+  "tags_en": ["seasonal", "campaign", "offers", "occasions"],
+  "ar": `عايز حملة لموسم [رمضان / العيد / بلاك فرايدي / العودة للمدارس] لمنتج [اسم المنتج].
+جهّزلي:
+1. الفكرة الكبيرة في سطر واحد، وسبب ارتباطها بالموسم (مش مجرد "خصم").
+2. الزاوية اللي مختلف عن اللي كل الناس بتعمله في الموسم ده.
+3. تسلسل 3 رسائل: قبل الموسم، في أوله، في آخر فرصة.
+4. نص كل رسالة (عنوان + جسم قصير + دعوة).
+5. فكرة محتوى واحدة تنشرها قبل الحملة بيومين (بدون بيع مباشر).
+6. خطة التوقيت: تواريخ مقترحة وعدد مرات الظهور.
+ممنوع: رموز الموسم المستهلكة، خصومات مش محسوبة على الربح، أو وعد بتوصيل في وقت مش مضمون.`,
+  "en": `I want a campaign for [RAMADAN / EID / BLACK FRIDAY / BACK TO SCHOOL] for [PRODUCT].
+Give me:
+1. The big idea in one line, and why it connects to the season (not just "sale").
+2. An angle that differs from what everyone else does this season.
+3. A three-message sequence: before, at the start, last chance.
+4. Copy for each: subject, short body, one call to action.
+5. One content idea to publish two days before the campaign (no selling).
+6. A timing plan: suggested dates and how often to appear.
+Forbidden: worn-out seasonal symbols, discounts that aren't costed against margin, or promising delivery you can't guarantee.`
+},
+{
+  "id": "mkt-budget-split",
+  "section": "marketing",
+  "title_ar": "توزيع ميزانية إعلانية صغيرة",
+  "title_en": "Splitting a small ad budget",
+  "desc_ar": "برومبت يقولك إزاي توزّع ميزانية محدودة على القنوات والمحتوى.",
+  "desc_en": "Shows how to split a limited budget across channels and creative.",
+  "tags_ar": ["ميزانية", "إعلانات", "تخطيط", "قنوات"],
+  "tags_en": ["budget", "ads", "planning", "channels"],
+  "ar": `عندي ميزانية إعلانية [المبلغ] في الشهر لمنتج [المنتج] بسعر [السعر] وهامش ربح [النسبة].
+قوللي:
+1. التوزيع المقترح على القنوات (مثلاً 60% منصة واحدة، 25% تانية، 15% اختبار) وسبب كل رقم.
+2. عدد الإعلانات اللي أختبرها في الشهر الأول وحجم الميزانية لكل واحد.
+3. الحد الأدنى اللي محتاجه كل إعلان عشان الحكم عليه يبقى عادل.
+4. المقياس اللي أحكم بيه: تكلفة النتيجة المستهدفة، مش النقرات.
+5. إمتى أوقف إعلان وإمتى أزوّد ميزانيته.
+6. خطة الشهر التاني لو النتيجة كويسة، ولو ضعيفة.
+ممنوع: وعود بأرقام مضمونة، أو توزيع على 5 قنوات في نفس الوقت بميزانية صغيرة.`,
+  "en": `I have a monthly ad budget of [AMOUNT] for [PRODUCT] priced at [PRICE] with a [PERCENT] margin.
+Tell me:
+1. A suggested split across channels (say 60% one platform, 25% a second, 15% testing) with a reason for each number.
+2. How many ads to test in month one and the budget behind each.
+3. The minimum spend each ad needs for a fair verdict.
+4. The metric to judge by: cost per target result, not clicks.
+5. When to kill an ad and when to raise its budget.
+6. The month-two plan if it works, and if it doesn't.
+Forbidden: promised numbers, or splitting a small budget across five channels at once.`
+},
+{
+  "id": "mkt-utm-plan",
+  "section": "marketing",
+  "title_ar": "خطة تتبع وقياس للحملة",
+  "title_en": "Campaign tracking and measurement plan",
+  "desc_ar": "برومبت يبني خطة UTM ومؤشرات قبل ما تصرف جنيه على إعلان.",
+  "desc_en": "Builds a UTM and KPI plan before you spend anything on ads.",
+  "tags_ar": ["قياس", "تحليلات", "UTM", "حملة"],
+  "tags_en": ["measurement", "analytics", "utm", "campaign"],
+  "ar": `عايز أطلق حملة [الهدف: مبيعات / تسجيلات / رسائل] على [القنوات].
+اعملي خطة قياس:
+1. اتفاقية تسمية للـUTM: source، medium، campaign، content — بأمثلة حقيقية لكل قناة.
+2. جدول بكل رابط ووسومه.
+3. الأحداث اللي أتبعها (زيارة، إضافة للسلة، شراء، رسالة) وإزاي أسجلها.
+4. 3 مؤشرات أساسية + مؤشر واحد تحذيري (حاجة لو اتدهورت أوقف).
+5. طريقة مقارنة القنوات مع بعض بشكل عادل.
+6. تقرير أسبوعي: 5 أرقام بس أعرضها، ومنين أجيبها.
+ممنوع: تتبع بيانات شخصية زيادة عن اللزوم، أو مؤشرات ما تعرفش تأثر فيها.`,
+  "en": `I'm launching a campaign with the goal of [SALES / SIGNUPS / MESSAGES] on [CHANNELS].
+Build a measurement plan:
+1. A UTM naming convention: source, medium, campaign, content, with real examples per channel.
+2. A table of every link and its tags.
+3. The events to track (visit, add to cart, purchase, message) and how each is recorded.
+4. Three primary KPIs plus one warning metric (something that means stop).
+5. A fair way to compare channels against each other.
+6. A weekly report: just five numbers, and where each comes from.
+Forbidden: collecting more personal data than needed, or KPIs you can't influence.`
+},
+{
+  "id": "mkt-message-test",
+  "section": "marketing",
+  "title_ar": "اختبار رسائل قبل الحملة",
+  "title_en": "Testing messages before the campaign",
+  "desc_ar": "برومبت يختبر 3 زوايا رسالة على جمهور صغير قبل ما تصرف كبير.",
+  "desc_en": "Tests three message angles on a small audience before spending big.",
+  "tags_ar": ["اختبار", "رسائل", "حملة", "جمهور"],
+  "tags_en": ["testing", "messages", "campaign", "audience"],
+  "ar": `عايز أختبر رسالة [المنتج] قبل الحملة الكبيرة.
+اعملي 3 زوايا رسالة مختلفة (مش 3 صيغ لنفس الكلام):
+1. الزاوية الأولى: المشكلة اللي بيحلها.
+2. التانية: النتيجة اللي بيوصلها.
+3. التالتة: الاعتراض اللي بيمنع الشراء وإزاي نكسره.
+لكل زاوية: عنوان، نص 4 سطور، والجمهور الأدق اللي تختبرها عليه.
+بعدها:
+- إزاي أقيس أنهي زاوية أقوى (مؤشر واحد أساسي).
+- حجم العينة والوقت اللي محتاجه قبل الحكم.
+- إزاي أتأكد إن الفرق حقيقي مش صدفة، بكلام بسيط.
+- إيه اللي أعمله بالزاوية الرابحة: أكبّرها إزاي وأحافظ على نفس الرسالة.
+ممنوع: خلط أكتر من متغير في نفس الاختبار.`,
+  "en": `I want to test the message for [PRODUCT] before the big campaign.
+Give me three distinct angles (not three phrasings of the same line):
+1. The problem it solves.
+2. The result it delivers.
+3. The objection that blocks the purchase and how to break it.
+For each: a headline, four lines of copy, and the tightest audience to test it on.
+Then:
+- How to measure which angle wins (one primary metric).
+- The sample size and time needed before judging.
+- How to tell the difference is real, not noise, in plain language.
+- What to do with the winner: how to scale it while keeping the message intact.
+Forbidden: changing more than one variable in the same test.`
+},
+{
+  "id": "mkt-creative-brief",
+  "section": "marketing",
+  "title_ar": "بريف إبداعي للمصمم أو صانع الفيديو",
+  "title_en": "Creative brief for a designer or video maker",
+  "desc_ar": "برومبت يكتب بريف واضح يمنع اللف والدوران مع الفريلانسر.",
+  "desc_en": "Writes a brief clear enough to stop the back-and-forth with a freelancer.",
+  "tags_ar": ["بريف", "تصميم", "فريلانس", "إنتاج"],
+  "tags_en": ["brief", "design", "freelance", "production"],
+  "ar": `اكتب بريف إبداعي لمصمم/مونتير عن [المطلوب: 3 بوستات / فيديو 30 ثانية] لمنتج [المنتج].
+البريف لازم يشمل:
+1. الهدف والمقياس (إيه اللي يعتبر نجاح).
+2. الجمهور في سطرين، وإيه اللي بيهمهم.
+3. الرسالة الأساسية في جملة واحدة.
+4. نبرة الشغل: 3 صفات + مثال حاجة عاجبانا وحاجة لأ.
+5. المواصفات التقنية: المقاسات، المدة، الصيغ، النصوص المطلوبة.
+6. العناصر اللي عندي (لوجو، صور، ألوان) وإيه الناقص.
+7. حدود الإبداع: إيه اللي ممنوع يتغير.
+8. التسليمات والمواعيد: نسخة أولى، تعديلات، ملفات نهائية.
+ممنوع: بريف بكلام زي "خليها تبان حلوة"، أو من غير مواصفات تقنية.`,
+  "en": `Write a creative brief for a designer or editor for [DELIVERABLE: three posts / a 30-second video] for [PRODUCT].
+The brief must include:
+1. The goal and how success is measured.
+2. The audience in two lines, and what they care about.
+3. The core message in one sentence.
+4. Tone: three traits, plus one example we like and one we don't.
+5. Technical specs: sizes, length, formats, required copy.
+6. Assets I have (logo, photos, colors) and what's missing.
+7. Creative limits: what must not change.
+8. Deliverables and dates: first cut, revisions, final files.
+Forbidden: a brief that says "make it look nice", or one without technical specs.`
+},
+{
+  "id": "mkt-promo-calendar",
+  "section": "marketing",
+  "title_ar": "تقويم عروض للسنة",
+  "title_en": "A year of promotions calendar",
+  "desc_ar": "برومبت يخطط عروض السنة كلها بدل ما تعمل خصم كل أسبوع.",
+  "desc_en": "Plans the year's promotions instead of discounting every week.",
+  "tags_ar": ["عروض", "تقويم", "تخطيط", "خصومات"],
+  "tags_en": ["promotions", "calendar", "planning", "discounts"],
+  "ar": `عايز تقويم عروض لسنة كاملة لمتجر [النوع] في [البلد/السوق].
+اعملي:
+1. 6-8 مناسبات في السنة تستاهل عرض، بالتواريخ (ميلادي وهجري لو المناسبة دينية).
+2. لكل مناسبة: نوع العرض (خصم، هدية، توصيل مجاني، باقة)، والهدف منه.
+3. المدة المثالية لكل عرض وعدد مرات التذكير.
+4. العروض اللي مش لازم تتكرر كل سنة، وليه.
+5. خطة للفترات الفاضية بين المناسبات (محتوى بدل خصم).
+6. قاعدة لحساب أقل هامش مسموح في أي عرض.
+ممنوع: خصم في كل مناسبة بنفس الشكل، أو عروض بتاكل الربح، أو مناسبات مش مرتبطة بجمهورك.`,
+  "en": `I want a year-long promotions calendar for a [STORE TYPE] in [COUNTRY / MARKET].
+Give me:
+1. Six to eight occasions a year worth a promotion, with dates (Gregorian, plus Hijri for religious ones).
+2. For each: the offer type (discount, gift, free shipping, bundle) and its goal.
+3. The right duration for each offer and how many reminders.
+4. Offers that shouldn't repeat every year, and why.
+5. A plan for the gaps between occasions (content instead of discounts).
+6. A rule for calculating the minimum acceptable margin on any offer.
+Forbidden: the same discount shape every occasion, offers that eat the margin, or occasions your audience doesn't care about.`
+},
+{
+  "id": "mkt-media-pitch",
+  "section": "marketing",
+  "title_ar": "رسالة لصحفي أو صفحة تغطية",
+  "title_en": "Pitch to a journalist or coverage page",
+  "desc_ar": "برومبت يكتب بيتش قصير يخلي المحرر يفتح الرسالة ويكملها.",
+  "desc_en": "Writes a short pitch that gets an editor to open and finish it.",
+  "tags_ar": ["بيتش", "صحافة", "تغطية", "علاقات"],
+  "tags_en": ["pitch", "press", "coverage", "relations"],
+  "ar": `عايز أبعت لمحرر/صفحة [اسم الجهة] بيتش عن [الخبر: إطلاق / دراسة / قصة].
+اكتب بيتش في 120 كلمة بحد أقصى:
+1. أول سطر: السبب اللي يخلي القارئ يكمل (خبر أو رقم أو زاوية، مش تعريف بالشركة).
+2. ليه دلوقتي: المناسبة الزمنية.
+3. الحقائق الأساسية في 3 نقاط.
+4. إيه اللي عندي أقدمه: صورة، بيانات، مقابلة، وصول.
+5. سطر ختامي واحد فيه طلب واضح.
+كمان: اكتب 3 عناوين بديلة للخبر، ونسخة أقصر (50 كلمة) للواتساب أو DM.
+ممنوع: مبالغة، أرقام بدون مصدر، أو إرسال نفس النص لكل الجهات من غير تخصيص.`,
+  "en": `I want to pitch [OUTLET / PAGE] about [NEWS: a launch / a study / a story].
+Write a pitch of 120 words max:
+1. First line: the reason a reader keeps going (news, a number, an angle, not a company intro).
+2. Why now: the timing hook.
+3. The core facts in three points.
+4. What I can provide: photos, data, an interview, access.
+5. One closing line with a clear ask.
+Also: write three alternative headlines for the news, and a 50-word version for WhatsApp or DM.
+Forbidden: exaggeration, numbers without a source, or sending the same text to every outlet with no tailoring.`
+}
+);

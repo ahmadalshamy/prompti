@@ -557,3 +557,213 @@ Give me two versions: one close to the original and one bolder, and say in one l
   "en": "Create [NUMBER] photos of [PRODUCT] in a user-generated style, not a polished ad look.\nScene: [home kitchen / desk / bag / bathroom] with natural window light and a background holding simple real objects.\nCamera: phone, wide lens, camera at eye level, one shot with a hand holding the product.\nDetail: the product is clear and readable, the use looks real rather than perfectly staged, with slight signs of use like a drop or a fingerprint.\nForbidden: studio backdrop, flash, artificial shadow, exaggerated perfection.\nOutput: three angles plus one detail shot of the [label / texture], all at 4:5 and 9:16.\nFinally: suggest the first three on-screen words for each image if used as an ad."
 }
 );
+
+/* دفعة تانية: 8 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "photo-lifestyle-scene",
+  "section": "photo",
+  "title_ar": "صورة منتج في سياق استخدام حقيقي",
+  "title_en": "Product photo in a real-life scene",
+  "desc_ar": "برومبت يخلّي المنتج يبان جزء من حياة العميل، مش معلّق في فراغ.",
+  "desc_en": "Places the product inside a believable everyday moment instead of a studio void.",
+  "tags_ar": ["منتجات", "لايف ستايل", "مشهد", "متجر"],
+  "tags_en": ["product", "lifestyle", "scene", "ecommerce"],
+  "ar": `صوّر [المنتج] وهو مستخدم في لحظة حقيقية: [فنجان قهوة الصبح على مكتب / شنطة على كرسي المترو / كريم على رخامة الحمام].
+المكان: بيت أو مكتب عادي، مش استوديو. حاجات خفيفة في الخلفية (كتاب، كابل شاحن، كوباية) لكن مش مزدحمة.
+الإضاءة: ضوء نهار من شباك جانبي، ظل ناعم، وميل دافي خفيف على الحواف.
+الكاميرا: ارتفاع العين أو أقل شوية، عدسة 35mm، عمق ميدان ضحل بحيث الخلفية تبان لكن مش واضحة.
+التفاصيل: المنتج هو أوضح حاجة في الصورة، والاستخدام يبان طبيعي (إيد ماسكة، فتح جزئي، استعمال حقيقي).
+الإخراج: نسبة 4:5 للموبايل + نسخة 16:9 للأفقي.
+تجنّب: ترتيب مثالي، خلفية سادة، إضاءة فلاش، أي عنصر بيسرق الانتباه من المنتج.`,
+  "en": `Shoot [PRODUCT] in a real moment of use: [morning coffee on a desk / bag on a metro seat / cream on a bathroom counter].
+Setting: an ordinary home or office, not a studio. A few light objects in the background (a book, a charging cable, a cup), but not cluttered.
+Light: daylight from a side window, soft shadows, a slight warm tint on the edges.
+Camera: eye level or slightly lower, 35mm lens, shallow depth of field so the background reads but stays soft.
+Detail: the product is the clearest thing in the frame, and the use looks natural (a hand holding it, partly open, actually in use).
+Output: 4:5 for mobile plus a 16:9 landscape version.
+Avoid: perfect styling, plain backdrop, flash, any object that pulls focus from the product.`
+},
+{
+  "id": "photo-team-headshots",
+  "section": "photo",
+  "title_ar": "صور فريق بنفس الأسلوب",
+  "title_en": "Consistent team headshots",
+  "desc_ar": "برومبت يطلّع صور فريق متسقة للاستخدام في الموقع أو لينكدإن.",
+  "desc_en": "Gives a team a consistent set of headshots for the site or LinkedIn.",
+  "tags_ar": ["بورتريه", "فريق", "شركة", "هوية"],
+  "tags_en": ["portrait", "team", "company", "brand"],
+  "ar": `اعمل صور بروفايل لـ[عدد] أشخاص من فريق [اسم الشركة] بنفس الأسلوب بالظبط.
+الإطار: من الصدر لفوق، الشخص في نص الصورة، مساحة فوق الراس بمقدار 10%.
+الخلفية: [لون العلامة] سادة أو حيطة مكتب خفيفة، ونفس الخلفية لكل الأشخاص.
+الإضاءة: مصدر ناعم من قدام بزاوية 30 درجة + عاكس، بدون ظلال قوية على الوش.
+اللبس: [قميص أبيض / لبس الشركة]، ولو مش متاح حاجة بسيطة بلون محايد.
+التعبير: مبتسم بشكل طبيعي، ناظر في الكاميرا، مش متصنّع.
+الإخراج: مربع 1:1 + نسخة دائرية مقصوصة صح (الوش في النص)، دقة عالية، ونفس درجة الألوان في كل الصور.
+مهم: حافظ على ملامح كل شخص زي ما هي، بدون أي تنعيم أو تغيير في شكل الوش.`,
+  "en": `Create profile photos for [NUMBER] people on the [COMPANY] team, all in exactly the same style.
+Framing: chest up, subject centered, 10% of headroom above the head.
+Background: [brand color] flat or a light office wall, identical for everyone.
+Light: soft frontal key at 30 degrees plus a reflector, no hard shadows on the face.
+Wardrobe: [white shirt / company uniform], or a simple neutral piece if that isn't available.
+Expression: a natural smile, looking at the camera, not staged.
+Output: square 1:1 plus a properly cropped circle version (face centered), high resolution, and the same color grade across all photos.
+Important: keep each person's actual features, with no smoothing or reshaping of the face.`
+},
+{
+  "id": "photo-lighting-plan",
+  "section": "photo",
+  "title_ar": "خطة إضاءة لصورة معينة",
+  "title_en": "Lighting plan for a specific shot",
+  "desc_ar": "برومبت يوصف لك الإضاءة بالأرقام قبل ما تصوّر، بدل التجربة العشوائية.",
+  "desc_en": "Describes the lighting setup in numbers before you shoot, instead of guessing.",
+  "tags_ar": ["إضاءة", "تصوير", "تخطيط", "استوديو"],
+  "tags_en": ["lighting", "photography", "planning", "studio"],
+  "ar": `عايز أصوّر [وصف الصورة: منتج معدني لامع / بورتريه راجل بلحية / طبق سلطة] وحابب أعرف الإضاءة قبل ما أبدأ.
+اعملي خطة إضاءة عملية فيها:
+1. عدد المصادر وأنواعها (سوفت بوكس، براكتيكال، عاكس، فلاج).
+2. مكان كل مصدر بالسنتيمتر والزاوية بالدرجات بالنسبة للمنتج/الشخص.
+3. القوة النسبية بين المصادر (مثلاً رئيسي 100% ومالئ 30%).
+4. لون الإضاءة (كلvin) والفرق بين مصدر دافي وبارد لو موجود.
+5. الظل المتوقع فين بالظبط وشكله.
+6. 3 مشاكل متوقعة في النوع ده من الصور وحل كل واحدة.
+7. إعدادات الكاميرا المقترحة: عدسة، فتحة، سرعة، ISO.
+رتبها كخطوات تنفيذ بالترتيب، وقوللي أبدأ بإيه لو عندي مصدر واحد بس.`,
+  "en": `I'm shooting [SHOT DESCRIPTION: a glossy metal product / a bearded man's portrait / a salad plate] and want to understand the lighting before I start.
+Give me a practical lighting plan with:
+1. How many sources and which types (softbox, practical, reflector, flag).
+2. Where each source goes, in centimeters and degrees relative to the product or subject.
+3. The relative power between sources (for example key at 100% and fill at 30%).
+4. The color temperature of each light, and any warm-to-cool contrast.
+5. Where the shadow will fall and what shape it will take.
+6. Three problems this kind of shot usually runs into, with a fix for each.
+7. Suggested camera settings: lens, aperture, shutter, ISO.
+Order it as execution steps, and tell me what to do first if I only have one light.`
+},
+{
+  "id": "photo-mockup",
+  "section": "photo",
+  "title_ar": "موك أب المنتج في اليد أو على سطح",
+  "title_en": "Product mockup in hand or on a surface",
+  "desc_ar": "برومبت يحط تصميمك على منتج حقيقي بشكل مقنع، بدون برامج تصميم.",
+  "desc_en": "Puts your design onto a realistic product without design software.",
+  "tags_ar": ["موك أب", "منتجات", "تصميم", "عرض"],
+  "tags_en": ["mockup", "product", "design", "presentation"],
+  "ar": `حط التصميم المرفق على [تيشيرت / مج / علبة كرتون / شنطة قماش] بشكل موك أب واقعي.
+المشهد: [يد بتمسك المنتج / المنتج على ترابيزة خشب / على سرير أبيض مكرمش شوية].
+الإضاءة: نهار ناعم من الشمال، ظل خفيف تحت المنتج، ولمعة بسيطة على مكان الانثناءات.
+التفاصيل المهمة: التصميم يتبع انحناء القماش أو العلبة، وياخد نفس ظل وإضاءة المكان، ومفيش حدود حادة حواليه.
+المقاس: التصميم يبان بحجمه الحقيقي المطبوع، مش مكبّر ولا مصغّر.
+الإخراج: صورة مربعة + نسخة طولية 4:5، خلفية بسيطة ما تسرقش النظر.
+ممنوع: التصميم طاير فوق المنتج، ألوان فاقعة، حدود بيضا حوالين الشكل.`,
+  "en": `Place the attached design on [a t-shirt / a mug / a carton box / a canvas tote] as a realistic mockup.
+Scene: [a hand holding the product / the product on a wood table / on a slightly creased white bed].
+Light: soft daylight from the left, a light shadow under the product, a subtle sheen where the material folds.
+Key detail: the design follows the curve of the fabric or box, picks up the scene's lighting and shadows, and has no hard edges around it.
+Scale: the design appears at its true printed size, not blown up or shrunk.
+Output: a square image plus a 4:5 vertical, on a simple background that doesn't compete.
+Forbidden: the design floating above the product, oversaturated color, white outlines around the artwork.`
+},
+{
+  "id": "photo-text-space",
+  "section": "photo",
+  "title_ar": "صورة فيها مساحة مخصصة للنص",
+  "title_en": "Image with dedicated space for text",
+  "desc_ar": "برومبت يطلّع صورة جاهزة لإعلان، فيها مكان فاضي للنص مش فوق التفاصيل.",
+  "desc_en": "Produces an ad-ready image with empty space for the headline, not on top of the detail.",
+  "tags_ar": ["إعلانات", "تصميم", "نص", "سوشيال"],
+  "tags_en": ["ads", "design", "copy", "social"],
+  "ar": `اعمل صورة إعلانية عن [الموضوع] مخصصة لحملة [المنصة]، ومحتاج فيها مساحة فاضية للنص.
+التكوين: العنصر المهم في [يمين / شمال] الصورة، والمساحة الفاضية في الناحية التانية بنسبة 40% من الإطار.
+المساحة الفاضية: لون هادي أو خلفية بسيطة، بدون تفاصيل، بحيث النص الأبيض يبان عليها واضح.
+الإضاءة: ناعمة، والتباين بين العنصر والخلفية كافي.
+الإخراج: 1080×1350 عمودي + 1080×1080 مربع، والعنصر مش مقصوص في أي نسخة.
+ممنوع: نصوص أو لوجوهات داخل الصورة، تدرجات قوية في المساحة الفاضية، عناصر صغيرة في الأطراف.
+في الآخر: قوللي فين أحسن مكان للنص (فوق/تحت) وليه.`,
+  "en": `Create an ad image about [TOPIC] for a [PLATFORM] campaign, and I need empty space in it for the headline.
+Composition: the main subject on the [right / left], with 40% of the frame left empty on the other side.
+The empty area: a calm color or simple background, no detail, so white text sits clearly on it.
+Light: soft, with enough contrast between subject and background.
+Output: 1080x1350 vertical plus 1080x1080 square, with the subject never cropped.
+Forbidden: any text or logos inside the image, heavy gradients in the empty area, small objects at the edges.
+Finally: tell me where the headline works best (top or bottom) and why.`
+},
+{
+  "id": "photo-before-after",
+  "section": "photo",
+  "title_ar": "صورة قبل وبعد لخدمة",
+  "title_en": "Before-and-after photo for a service",
+  "desc_ar": "برومبت يجهّز صورة قبل/بعد مقنعة لخدمة تنظيف أو صيانة أو تجميل.",
+  "desc_en": "Builds a believable before/after pair for a cleaning, repair or beauty service.",
+  "tags_ar": ["خدمات", "قبل وبعد", "تسويق", "صور"],
+  "tags_en": ["services", "before-after", "marketing", "photos"],
+  "ar": `اعمل صورتين لنفس المكان/الشخص: واحدة "قبل" وواحدة "بعد" لخدمة [اسم الخدمة].
+نفس الزاوية بالظبط، نفس الارتفاع، نفس الإضاءة، نفس المسافة — الفرق الوحيد هو النتيجة.
+"قبل": [الوصف: بقع على السجادة / شعر متقصف / حيطة مشققة]، بشكل حقيقي مش مبالغ فيه.
+"بعد": نفس المكان بعد الخدمة، نظيف ومرتب، بدون إضافة حاجات جديدة مش موجودة في الأصل.
+التفاصيل: حافظ على نفس الأثاث والألوان والظلال، عشان الفرق يبان مصداقية.
+الإخراج: صورتين بنفس المقاس جنب بعض، أو صورة واحدة مقسومة نصين بخط فاصل رفيع في النص.
+ممنوع: تغيير الديكور، فلتر مختلف في كل صورة، مبالغة تخلّي "البعد" يبان مش واقعي.`,
+  "en": `Create two images of the same place or person: a "before" and an "after" for [SERVICE NAME].
+Same angle, same height, same light, same distance. The only difference is the result.
+Before: [description: stains on the rug / split ends / a cracked wall], realistic and not exaggerated.
+After: the same spot once the service is done, clean and tidy, with nothing added that wasn't there originally.
+Detail: keep the same furniture, colors and shadows so the difference reads as credible.
+Output: the two frames side by side at the same size, or one image split down the middle with a thin divider.
+Forbidden: changing the decor, a different filter on each half, exaggeration that makes the "after" look fake.`
+},
+{
+  "id": "photo-critique",
+  "section": "photo",
+  "title_ar": "نقد صورة وتحسينها",
+  "title_en": "Critique a photo and improve it",
+  "desc_ar": "برومبت يقيّم صورة عندك ويقولك إيه اللي ناقصها وإزاي تصلحه.",
+  "desc_en": "Reviews a photo you have and tells you what's weak and how to fix it.",
+  "tags_ar": ["نقد", "تحسين", "تصوير", "مراجعة"],
+  "tags_en": ["critique", "improvement", "photography", "review"],
+  "ar": `دلوقتي هبعتلك صورة، وعايز منك نقد عملي مش مجاملة.
+قيّمها في 5 حاجات، كل واحدة بدرجة من 10 وسبب قصير:
+1. التكوين (نقطة التركيز، التوازن، الفراغات).
+2. الإضاءة (اتجاهها، نعومتها، وهل بتخدم الموضوع).
+3. الألوان (التوازن، التشبع، الاتساق).
+4. الحدة والتفاصيل (فين ناقصة وممكن تتحسن).
+5. الرسالة (هل الصورة بتقول حاجة واضحة للعميل؟).
+بعد التقييم: اكتبلي 3 تعديلات مرتبة بالأهمية، كل واحد بخطوة تنفيذية (قص، تعديل إضاءة، تغيير خلفية).
+وقوللي إيه أقوى حاجة في الصورة لازم أحافظ عليها.
+مهم: ما تخترعش تفاصيل مش موجودة في الصورة، ولو حاجة مش واضحة قول إنها مش واضحة.`,
+  "en": `I'm sending you a photo, and I want a practical critique, not flattery.
+Score it on five things, each out of 10 with a one-line reason:
+1. Composition (focal point, balance, empty space).
+2. Lighting (direction, softness, whether it serves the subject).
+3. Color (balance, saturation, consistency).
+4. Sharpness and detail (where it's lacking and what could improve).
+5. Message (does the image say something clear to a customer?).
+Then give me three changes ranked by impact, each with a concrete step (a crop, a lighting fix, a background change).
+And tell me the strongest thing in the photo that I must protect.
+Important: don't invent details that aren't in the image, and if something is unclear, say it's unclear.`
+},
+{
+  "id": "photo-illustration",
+  "section": "photo",
+  "title_ar": "تحويل فكرة إلى رسم توضيحي",
+  "title_en": "Turn an idea into an illustration",
+  "desc_ar": "برومبت يحوّل مفهوم مجرد لرسمة توضيحية تستخدمها في مقال أو عرض.",
+  "desc_en": "Turns an abstract concept into an illustration for an article or deck.",
+  "tags_ar": ["رسم", "توضيح", "مقالات", "عرض"],
+  "tags_en": ["illustration", "explainer", "articles", "deck"],
+  "ar": `اعمل رسم توضيحي يشرح فكرة [الفكرة: القرارات الصغيرة بتغيّر النتيجة / الفرق بين البيانات والمعلومة].
+الستايل: خطوط نظيفة بسماكة واحدة، ألوان محدودة (3 ألوان: أساسي + محايد + لون تمييز)، وخلفية فاتحة.
+المحتوى: عنصرين أو تلاتة بس، كل واحد ليه معنى واضح من غير نص كتير.
+التكوين: بسيط، نقطة تركيز واحدة، ومساحة فاضية حواليه.
+مقاس: مربع 1:1، وقابل للاستخدام في مقال (عرض 800px) وفي سلايد.
+ممنوع: تفاصيل كتير، تدرجات، ظلال واقعية، نص طويل جوه الرسمة (أقصى حد كلمة أو كلمتين).
+بعد الرسمة: اشرحلي في سطرين إيه اللي بيوصّله كل عنصر، عشان أتأكد إن الفكرة وصلت.`,
+  "en": `Make an illustration that explains [IDEA: small decisions change the outcome / the difference between data and information].
+Style: clean single-weight lines, a limited palette of three colors (primary, neutral, one accent), and a light background.
+Content: only two or three elements, each with one clear meaning and very little text.
+Composition: simple, one focal point, generous empty space around it.
+Size: 1:1 square, usable in an article at 800px wide and in a slide.
+Forbidden: lots of detail, gradients, realistic shadows, long text inside the image (two words at most).
+After the drawing: explain in two lines what each element is saying, so I can check the idea landed.`
+}
+);

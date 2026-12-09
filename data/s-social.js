@@ -647,3 +647,243 @@ No conditions requiring follows on multiple accounts or tagging many people, sin
   "en": "In [NUMBER] days we launch [PRODUCT / SERVICE]. Audience: [AUDIENCE]. The key thing about it: [FEATURE].\nWrite three teaser posts, each at a different distance from launch:\n1. Seven days out: opens a problem or a question, without naming the product.\n2. Three days out: shows a small piece of the solution (a shot, a detail, one name), without the price.\n3. One day out: the exact launch time plus a reason to show up (limited quantity, launch price, bonus).\nRules: each post must work alone even if the reader sees only one; no empty teasing with no information; no promise we cannot keep.\nOutput: the three posts, a suggested image for each, a short story version, and a plan for answering the questions that will repeat."
 }
 );
+
+/* دفعة تانية: 8 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "social-linkedin-post",
+  "section": "social",
+  "title_ar": "بوست لينكدإن من تجربة",
+  "title_en": "A LinkedIn post from experience",
+  "desc_ar": "برومبت يحوّل موقف حصل معاك لبوست مهني من غير تفخيم.",
+  "desc_en": "Turns something that happened to you into a professional post without inflating it.",
+  "tags_ar": ["لينكدإن", "مهني", "تجربة", "بوست"],
+  "tags_en": ["linkedin", "professional", "experience", "post"],
+  "ar": `اكتب بوست لينكدإن عن [الموقف: خطأ عملته / قرار صعب / درس من مشروع].
+البنية:
+1. أول سطرين: الموقف نفسه، بجملة محددة تجذب القراءة.
+2. إيه اللي حصل بالتفصيل في 4-5 سطور قصيرة.
+3. إيه اللي اتعلمته، في جملة واحدة واضحة.
+4. إيه اللي هتعمله مختلف المرة الجاية.
+5. سؤال للقراء في الآخر يفتح نقاش حقيقي.
+الأسلوب: كلام شخصي بصيغة المتكلم، بدون تفخيم، وبدون "أنا فخور" أو "فخورين".
+الطول: 150-200 كلمة، سطر فاضي بين كل فكرة.
+ممنوع: هاشتاجات كتير (3 بحد أقصى)، أو أرقام مخترعة، أو درس عام ينفع أي حد.`,
+  "en": `Write a LinkedIn post about [SITUATION: a mistake I made / a hard decision / a lesson from a project].
+Structure:
+1. First two lines: the situation itself, in one specific sentence that earns the read.
+2. What happened, in four or five short lines.
+3. What I learned, in one clear sentence.
+4. What I'll do differently next time.
+5. A question to readers at the end that opens a real discussion.
+Tone: first person, no hype, no "I'm proud" or "we're thrilled".
+Length: 150-200 words, a blank line between ideas.
+Forbidden: a wall of hashtags (three max), invented numbers, or a generic lesson that fits anyone.`
+},
+{
+  "id": "social-idea-bank",
+  "section": "social",
+  "title_ar": "بنك أفكار محتوى لشهر",
+  "title_en": "A month of content ideas",
+  "desc_ar": "برومبت يطلّع 30 فكرة محتوى من شغلك اليومي بدل ما تدوّر كل يوم.",
+  "desc_en": "Produces 30 content ideas from your daily work instead of hunting daily.",
+  "tags_ar": ["أفكار", "خطة", "محتوى", "شهر"],
+  "tags_en": ["ideas", "plan", "content", "month"],
+  "ar": `اعملي بنك أفكار لمحتوى شهر كامل عن [المجال/الشغل] لجمهور [وصف الجمهور].
+اعتمد على 5 مصادر بس:
+1. أسئلة بتتكرر من العملاء.
+2. أخطاء شائعة في المجال.
+3. حاجة اتعلمتها الفترة الأخيرة.
+4. مقارنة بين طريقتين أو أداتين.
+5. قصة من شغل حقيقي (بدون أسماء).
+لكل فكرة اكتب: العنوان، الصيغة (ريل/كاروسيل/نص/ستوري)، الفكرة في سطر، وأول جملة.
+وزّعهم: 12 فكرة تعليمية، 8 آراء، 6 قصص، 4 ترفيه خفيف.
+ممنوع: أفكار عامة زي "نصائح للنجاح"، أو تكرار نفس الفكرة بصيغة تانية.`,
+  "en": `Build an idea bank for a full month of content about [FIELD / WORK] for [AUDIENCE].
+Draw from only five sources:
+1. Questions customers repeat.
+2. Common mistakes in the field.
+3. Something I learned recently.
+4. A comparison between two methods or tools.
+5. A story from real work (no names).
+For each idea: the title, the format (reel / carousel / text / story), the idea in one line, and the opening sentence.
+Mix them: 12 educational, 8 opinion, 6 stories, 4 light entertainment.
+Forbidden: generic ideas like "tips for success", or the same idea repeated in a new outfit.`
+},
+{
+  "id": "social-collab-post",
+  "section": "social",
+  "title_ar": "بوست تعاون مع حساب تاني",
+  "title_en": "A collab post with another account",
+  "desc_ar": "برومبت يجهّز بوست تعاون يفيد الحسابين مش إعلان لحساب واحد.",
+  "desc_en": "Preps a collab post that serves both accounts, not an ad for one.",
+  "tags_ar": ["تعاون", "شراكات", "سوشيال", "بوست"],
+  "tags_en": ["collab", "partnership", "social", "post"],
+  "ar": `عايز بوست تعاون بين حسابي [مجالي] وحساب [الحساب التاني ومجاله].
+اكتب:
+1. سبب التعاون في جملة واحدة تبان للناس.
+2. فكرة البوست اللي تخدم الجمهورين (مش إعلان لحساب واحد).
+3. شكل التعاون: بوست مشترك، تبادل ستوري، بث، ولا محتوى من الطرفين.
+4. نص البوست الكامل، مع ذكر الحسابين بطريقة طبيعية.
+5. 3 أفكار متابعة لو التعاون نجح.
+6. رسالة قصيرة أبعتها للحساب التاني أقترح فيها التعاون.
+الأسلوب: ودّي ومهني، بدون مبالغة في المدح، وبدون وعود بأرقام.
+ممنوع: استغلال الحساب التاني للإعلان، أو نصوص تبان منسوخة.`,
+  "en": `I want a collab post between my account ([FIELD]) and [OTHER ACCOUNT + FIELD].
+Write:
+1. The reason for the collab in one line that makes sense to viewers.
+2. A post idea that serves both audiences (not an ad for one side).
+3. The format: a joint post, a story swap, a live, or content from both.
+4. The full post text, mentioning both accounts naturally.
+5. Three follow-up ideas if it works.
+6. A short message I can send the other account proposing it.
+Tone: friendly and professional, no gushing praise, no promises about numbers.
+Forbidden: using the other account as ad space, or text that reads as copied.`
+},
+{
+  "id": "social-highlight-plan",
+  "section": "social",
+  "title_ar": "خطة هايلايتس الحساب",
+  "title_en": "Account highlights plan",
+  "desc_ar": "برومبت يحدد الهايلايتس اللي تستاهل تتحط وأسماءها وترتيبها.",
+  "desc_en": "Decides which highlights are worth keeping, what to call them, and in what order.",
+  "tags_ar": ["إنستجرام", "هايلايتس", "بروفايل", "تنظيم"],
+  "tags_en": ["instagram", "highlights", "profile", "organization"],
+  "ar": `حسابي في [المجال] على إنستجرام، ومحتاج أرتّب الهايلايتس.
+قوللي:
+1. أهم 5 هايلايتس لأي حساب في مجالي، وليه كل واحد مهم.
+2. اسم قصير لكل هايلايت (كلمة أو كلمتين) يبان تحت الغلاف.
+3. إيه اللي يتحط في كل هايلايت: عدد الستوريز، نوع المحتوى، وأول ستوري لازم تكون إيه.
+4. الترتيب من اليمين للشمال وإيه أول حاجة الزائر يشوفها.
+5. 3 أخطاء بتخلي الهايلايتس تبان مهملة.
+6. خطة تحديث: كل قد إيه تراجع الهايلايتس وتحذف القديم.
+الإخراج: جدول جاهز أطبقه النهاردة، بدون كلام نظري.`,
+  "en": `My Instagram account is in [FIELD] and I need to organize my highlights.
+Tell me:
+1. The five highlights that matter most for any account in my field, and why each one matters.
+2. A short name for each (one or two words) that reads under the cover.
+3. What goes inside each: how many stories, what kind of content, and what the first story must be.
+4. The order left to right and what a visitor sees first.
+5. Three mistakes that make highlights look abandoned.
+6. An update plan: how often to review and remove stale ones.
+Output: a table I can act on today, no theory.`
+},
+{
+  "id": "social-pinned-post",
+  "section": "social",
+  "title_ar": "بوست مثبّت يشرح الحساب",
+  "title_en": "A pinned post that explains the account",
+  "desc_ar": "برومبت يكتب بوست مثبّت يخلّي الزائر الجديد يفهم الحساب في 10 ثواني.",
+  "desc_en": "Writes a pinned post that tells a new visitor what the account is in ten seconds.",
+  "tags_ar": ["بروفايل", "تعريف", "بوست", "زوار"],
+  "tags_en": ["profile", "intro", "post", "visitors"],
+  "ar": `اكتب بوست مثبّت لحساب [المجال] على [المنصة].
+الهدف: أي حد يدخل الحساب لأول مرة يفهم في 10 ثواني: مين أنت، إيه اللي هيلاقيه، وليه يتابع.
+المحتوى:
+1. جملة تعريف واحدة (بدون "مرحبًا بكم في صفحتنا").
+2. 3 نقاط: إيه اللي بتنشره، لمين، وكل قد إيه.
+3. حاجة واحدة مجانية ياخدها الزائر (لو موجودة).
+4. دعوة واضحة: يتابع، يبعت سؤال، ولا يبص على حاجة معينة.
+5. سطر أخير يحدد إزاي يتواصل معاك.
+الأسلوب: بسيط ومباشر، بدون كلام تسويقي.
+ممنوع: هاشتاجات كتير، إيموجي زيادة، أو وعود مش قادر تحققها.`,
+  "en": `Write a pinned post for a [FIELD] account on [PLATFORM].
+Goal: anyone landing on the profile understands in ten seconds who you are, what they'll find, and why follow.
+Content:
+1. One intro line (not "welcome to our page").
+2. Three points: what you post, for whom, and how often.
+3. One free thing a visitor can take (if you have one).
+4. A clear ask: follow, send a question, or check something specific.
+5. A final line on how to reach you.
+Tone: simple and direct, no marketing voice.
+Forbidden: a pile of hashtags, too many emojis, or promises you can't keep.`
+},
+{
+  "id": "social-hashtags",
+  "section": "social",
+  "title_ar": "هاشتاجات مناسبة للبوست",
+  "title_en": "Hashtags that fit the post",
+  "desc_ar": "برومبت يختار هاشتاجات مرتبطة بالمحتوى بدل القوائم الطويلة المكررة.",
+  "desc_en": "Picks hashtags tied to the content instead of a long recycled list.",
+  "tags_ar": ["هاشتاج", "وصول", "سوشيال", "بحث"],
+  "tags_en": ["hashtags", "reach", "social", "discovery"],
+  "ar": `عندي بوست عن [الموضوع] على [المنصة] لجمهور [وصف].
+اختارلي هاشتاجات بالشروط دي:
+1. 3 هاشتاجات محددة جدًا (موضوع البوست بالظبط).
+2. 3 هاشتاجات متوسطة (المجال).
+3. 2 هاشتاجات عامة (الجمهور الأوسع) — بس لو ليها معنى.
+4. مفيش هاشتاج مش مرتبط بالمحتوى، ولا هاشتاج ميت أو محظور.
+5. مفيش أكتر من 8 في البوست.
+قوللي لكل هاشتاج: ليه اخترته، وحجم المنافسة المتوقع عليه (عالي/متوسط/منخفض).
+وفي الآخر: اكتبلي نسخة من البوست بالهاشتاجات في مكانها الطبيعي مش كومة في الآخر.
+ممنوع: هاشتاجات بالعربي المكسّر، أو هاشتاجات إنجليزية مش مستخدمة فعلًا.`,
+  "en": `I have a post about [TOPIC] on [PLATFORM] for [AUDIENCE].
+Pick hashtags under these rules:
+1. Three very specific ones (exactly this post's topic).
+2. Three mid-level ones (the field).
+3. Two broad ones (the wider audience), only if they mean something.
+4. No hashtag unrelated to the content, and no dead or banned tags.
+5. No more than eight on the post.
+For each tag, tell me why you chose it and the expected competition (high / medium / low).
+Finally: rewrite the post with the hashtags in their natural place, not dumped at the end.
+Forbidden: mangled Arabic tags or English tags nobody actually uses.`
+},
+{
+  "id": "social-series-format",
+  "section": "social",
+  "title_ar": "سلسلة أسبوعية ثابتة",
+  "title_en": "A fixed weekly series",
+  "desc_ar": "برومبت يصمم فورمات سلسلة أسبوعية الناس تستناها كل أسبوع.",
+  "desc_en": "Designs a weekly format people come back for.",
+  "tags_ar": ["سلسلة", "انتظام", "محتوى", "جمهور"],
+  "tags_en": ["series", "consistency", "content", "audience"],
+  "ar": `عايز أعمل سلسلة أسبوعية ثابتة عن [المجال] على [المنصة].
+صمّملي الفورمات:
+1. اسم قصير للسلسلة يسهل تذكره.
+2. فكرة ثابتة كل أسبوع (نفس الشكل، محتوى مختلف) وإيه اللي يتغير فيها.
+3. يوم ووقت النشر المقترح، وليه.
+4. أول 4 حلقات بالتفصيل: عنوان + فكرة + أول جملة.
+5. إزاي أبني هوية بصرية بسيطة تتكرر كل أسبوع.
+6. إزاي أطلب من الجمهور يشارك من غير ما أبان بسترجي تفاعل.
+7. خطة لو حلقة اتأخرت أو فشلت.
+ممنوع: سلسلة محتاجة مجهود كبير كل أسبوع، أو فكرة مش قابلة للتكرار.`,
+  "en": `I want a fixed weekly series about [FIELD] on [PLATFORM].
+Design the format:
+1. A short, memorable series name.
+2. A constant idea each week (same shape, new content) and what changes inside it.
+3. A suggested day and time, and why.
+4. The first four episodes in detail: title, idea, opening line.
+5. A simple visual identity that repeats weekly.
+6. How to invite audience participation without sounding like engagement-baiting.
+7. A plan for when an episode slips or flops.
+Forbidden: a series that needs heavy work every week, or an idea that can't repeat.`
+},
+{
+  "id": "social-pinned-comment",
+  "section": "social",
+  "title_ar": "تعليق مثبّت يوجّه النقاش",
+  "title_en": "A pinned comment that guides the thread",
+  "desc_ar": "برومبت يكتب تعليق مثبّت يمنع الأسئلة المتكررة ويوجّه النقاش.",
+  "desc_en": "Writes a pinned comment that cuts repeat questions and steers the discussion.",
+  "tags_ar": ["تعليقات", "تفاعل", "إدارة", "سوشيال"],
+  "tags_en": ["comments", "engagement", "moderation", "social"],
+  "ar": `اكتب تعليق مثبّت لبوست عن [الموضوع] على [المنصة].
+وظيفته:
+1. يجاوب على السؤال اللي هيتكرر 20 مرة.
+2. يوضّح أي لبس ممكن يحصل من البوست.
+3. يوجّه النقاش لسؤال محدد.
+4. يحدد إزاي يتواصل معاك لو محتاج تفاصيل.
+الشكل: 3-5 سطور قصيرة، بدون إيموجي زيادة، وبنفس نبرة البوست.
+كمان: اكتب رد جاهز لأسوأ 3 تعليقات متوقعة (سلبية أو استفزازية) بلهجة هادية.
+ممنوع: حذف حقائق، أو ردود دفاعية، أو كلام يقلل من صاحب التعليق.`,
+  "en": `Write a pinned comment for a post about [TOPIC] on [PLATFORM].
+Its job:
+1. Answer the question that will arrive twenty times.
+2. Clear up any confusion the post could create.
+3. Steer the discussion toward one specific question.
+4. Say how to reach you if someone needs detail.
+Shape: three to five short lines, no emoji clutter, same tone as the post.
+Also: write ready replies to the three worst likely comments (negative or baiting), in a calm voice.
+Forbidden: deleting facts, defensive replies, or anything that belittles the commenter.`
+}
+);

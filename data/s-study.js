@@ -615,3 +615,249 @@ Rules: no more than three ideas, no more than five new terms, and every term def
   "en": "Today's lecture is about [TOPIC], and these are the points covered:\n[PASTE POINTS OR YOUR NOTES].\n1. Questions that reveal understanding: five about the link between two ideas, or about a case where the claim fails.\n2. Questions that open application: three about how the idea applies to a real situation.\n3. Questions that expose limits: three about what this theory cannot explain.\n4. Questions to avoid: ones answered in the slides, or ones that make the lecturer repeat the same thing.\n5. Wording: for each, a one-line opening, and if it needs context, how to add two lines.\nOutput: the questions ranked by importance, the one question to ask if there is time for only one, and when to ask (mid-lecture or at the end)."
 }
 );
+
+/* دفعة تانية: 8 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "study-reading-plan",
+  "section": "study",
+  "title_ar": "خطة قراءة كتاب أو مجال",
+  "title_en": "A reading plan for a book or field",
+  "desc_ar": "برومبت يقسّم كتاب أو مجال على أسابيع بمراجعة، مش قراءة عشوائية.",
+  "desc_en": "Splits a book or field across weeks with review built in, not random reading.",
+  "tags_ar": ["قراءة", "خطة", "كتب", "تعلم"],
+  "tags_en": ["reading", "plan", "books", "learning"],
+  "ar": `عايز أقرأ [الكتاب/المجال] في [عدد] أسابيع، عندي [عدد] ساعات في الأسبوع.
+اعملي خطة:
+1. تقسيم المحتوى على الأسابيع، مع عدد الصفحات/الدروس في كل أسبوع.
+2. لكل أسبوع: سؤال واحد أجاوب عليه بعد القراءة (مش تلخيص).
+3. تمرين عملي صغير كل أسبوع يثبت الفهم.
+4. مراجعة سريعة كل أسبوعين: إيه اللي فاكرها فعلًا.
+5. إزاي أتعامل مع الأجزاء الصعبة أو المملة (أقراها أسرع؟ أتخطاها؟).
+6. خطة طوارئ لو فوّت أسبوع.
+7. طريقة تسجيل الملاحظات بحيث أرجع لها.
+ممنوع: خطة محتاجة وقت أكتر من اللي عندي، أو قراءة بدون تمرين.`,
+  "en": `I want to read [BOOK / FIELD] in [NUMBER] weeks, with [NUMBER] hours a week.
+Give me a plan:
+1. Split the material across weeks, with pages or lessons per week.
+2. For each week: one question to answer after reading (not a summary).
+3. A small practical exercise each week that proves understanding.
+4. A quick review every two weeks: what I actually remember.
+5. How to handle the hard or boring parts (read faster? skip?).
+6. A recovery plan if I miss a week.
+7. A note-taking method I'll actually return to.
+Forbidden: a plan that needs more time than I have, or reading with no practice.`
+},
+{
+  "id": "study-time-blocking",
+  "section": "study",
+  "title_ar": "جدول مذاكرة واقعي",
+  "title_en": "A realistic study schedule",
+  "desc_ar": "برومبت يبني جدول مذاكرة على وقتك الحقيقي مش الوقت المثالي.",
+  "desc_en": "Builds a study schedule around your real time, not an ideal one.",
+  "tags_ar": ["مذاكرة", "جدول", "وقت", "تنظيم"],
+  "tags_en": ["study", "schedule", "time", "planning"],
+  "ar": `عندي [عدد] ساعات فاضية في الأسبوع (موزعة على أيام: [التوزيع]) وعايز أذاكر [المواد/الموضوع].
+اعملي جدول:
+1. بلوكات مذاكرة من 45-60 دقيقة بفاصل 10 دقايق، مش 3 ساعات متواصلة.
+2. توزيع المواد على الأيام بحيث المادة الصعبة في وقت تركيزك الأعلى.
+3. بلوك واحد أسبوعي للمراجعة وحل أسئلة.
+4. خطة لأيام التسويف: أقل حاجة مفيدة ممكن أعملها في 20 دقيقة.
+5. إزاي أحافظ على الجدول لو يوم اتلغى.
+6. علامات إن الجدول مش شغال وإزاي أعدّله.
+الإخراج: جدول أسبوعي بسيط + قاعدة واحدة ألتزم بها.`,
+  "en": `I have [NUMBER] free hours a week (spread across days as [DISTRIBUTION]) and want to study [SUBJECTS / TOPIC].
+Give me a schedule:
+1. Study blocks of 45-60 minutes with 10-minute breaks, not three-hour marathons.
+2. Subject placement so the hardest one lands in your peak focus time.
+3. One weekly block for review and practice questions.
+4. A plan for procrastination days: the smallest useful thing I can do in twenty minutes.
+5. How to hold the schedule when a day gets wiped out.
+6. Signs the schedule isn't working and how to adjust.
+Output: a simple weekly table plus one rule I commit to.`
+},
+{
+  "id": "study-vocab",
+  "section": "study",
+  "title_ar": "مفردات جديدة في سياق",
+  "title_en": "New vocabulary in context",
+  "desc_ar": "برومبت يعلّمك كلمات جديدة بجمل وأمثلة مش قوائم حفظ.",
+  "desc_en": "Teaches new words through sentences and examples, not memorization lists.",
+  "tags_ar": ["لغة", "مفردات", "تدريب", "تعلم"],
+  "tags_en": ["language", "vocabulary", "practice", "learning"],
+  "ar": `عايز أتعلم [عدد] كلمة جديدة في [المجال/الموضوع] في اللغة [اللغة].
+لكل كلمة:
+1. الكلمة ومعناها بجملة بسيطة، مش تعريف قاموس.
+2. جملتين مثال من الحياة اليومية، واحدة سهلة وواحدة أعقد شوية.
+3. كلمة قريبة منها في المعنى وكلمة عكسها.
+4. خطأ شائع في استخدامها.
+5. جملة أستخدمها فيها في شغلي أو يومي.
+بعد القائمة:
+- تمرين: 5 جمل ناقصة أكملها بالكلمات.
+- طريقة مراجعة على 3 أيام (يوم 1، 3، 7).
+ممنوع: كلمات نادرة مش هستخدمها، أو ترجمة حرفية.`,
+  "en": `I want to learn [NUMBER] new words about [FIELD / TOPIC] in [LANGUAGE].
+For each word:
+1. The word and its meaning in one plain sentence, not a dictionary definition.
+2. Two example sentences from daily life, one easy and one a bit harder.
+3. A near-synonym and an opposite.
+4. A common mistake people make with it.
+5. A sentence I'd use it in at work or in my day.
+After the list:
+- An exercise: five gapped sentences to fill with these words.
+- A review plan across three days (day 1, 3, 7).
+Forbidden: rare words I'll never use, or literal translation.`
+},
+{
+  "id": "study-academic-email",
+  "section": "study",
+  "title_ar": "إيميل لمشرف أو دكتور",
+  "title_en": "Email to a supervisor or professor",
+  "desc_ar": "برومبت يكتب إيميل أكاديمي قصير ومحترم ياخد رد.",
+  "desc_en": "Writes a short, respectful academic email that gets a reply.",
+  "tags_ar": ["إيميل", "جامعة", "تواصل", "أكاديمي"],
+  "tags_en": ["email", "university", "communication", "academic"],
+  "ar": `محتاج أكتب إيميل لـ[مشرف/دكتور] عن [الموضوع: طلب موعد / سؤال عن البحث / طلب توصية].
+اعملي إيميل:
+1. عنوان واضح يقول المطلوب في 6 كلمات.
+2. تحية مناسبة، وتعريف بنفسي في سطر (اسم، برنامج، علاقة بالدكتور).
+3. الطلب في أول سطرين، بدون مقدمة طويلة.
+4. تفاصيل قصيرة تخلّي الرد سهل (مواعيدي المتاحة، الملفات مرفقة).
+5. خاتمة فيها شكر مرة واحدة وبدون إلحاح.
+6. نسخة بديلة أقصر.
+قواعد: 120 كلمة أقصى، لغة بسيطة، وبدون مجاملات زيادة.
+ممنوع: إيميل طويل، أو طلب من غير سياق، أو متابعة قبل أسبوع.`,
+  "en": `I need to email a [SUPERVISOR / PROFESSOR] about [PURPOSE: a meeting / a question about my research / a reference letter].
+Write the email:
+1. A clear subject line naming the ask in six words.
+2. A proper greeting and one line introducing myself (name, program, connection).
+3. The ask in the first two lines, no long preamble.
+4. Short details that make replying easy (my available times, files attached).
+5. A closing with thanks once, no pressure.
+6. A shorter alternative version.
+Rules: 120 words max, plain language, no flattery padding.
+Forbidden: a long email, an ask with no context, or a follow-up before a week.`
+},
+{
+  "id": "study-critical-reading",
+  "section": "study",
+  "title_ar": "قراءة نقدية لمقال",
+  "title_en": "Critical reading of an article",
+  "desc_ar": "برومبت يخليك تقرأ مقال بأسئلة بدل ما تاخده على أنه حقيقة.",
+  "desc_en": "Makes you read an article with questions instead of taking it as fact.",
+  "tags_ar": ["نقد", "قراءة", "مصادر", "بحث"],
+  "tags_en": ["critique", "reading", "sources", "research"],
+  "ar": `عندي مقال/ورقة عن [الموضوع] وعايز أقراه بشكل نقدي.
+اعملي قائمة أسئلة أجاوب عليها وأنا بقرا:
+1. الحجة الأساسية في جملة واحدة — هل الكاتب بيقولها بوضوح؟
+2. الأدلة: نوعها (أرقام، حالات، رأي)، ومصدرها، وهل تكفي الحجة؟
+3. الافتراضات اللي الكاتب مبني عليها وما قالهاش.
+4. الأطراف اللي مش ممثلة في الحجة.
+5. أي قفزات منطقية بين النتائج والاستنتاج.
+6. هل النتيجة تنطبق على سياقي ولا خاصة بحالة معينة؟
+7. إيه اللي هدوّر عليه للتأكد.
+الإخراج: ملخص في 5 سطور + 3 نقاط قوة + 3 نقاط ضعف + سؤال واحد يستاهل بحث.`,
+  "en": `I have an article or paper about [TOPIC] and want to read it critically.
+Give me a question list to answer while reading:
+1. The core argument in one sentence. Does the author state it clearly?
+2. The evidence: its type (numbers, cases, opinion), its source, and whether it carries the claim.
+3. The assumptions the argument rests on that aren't stated.
+4. Whose perspective is missing from the argument.
+5. Any logical leaps between results and conclusion.
+6. Does the conclusion apply to my context, or only to a specific case?
+7. What I should look up to verify it.
+Output: a five-line summary, three strengths, three weaknesses, and one question worth researching.`
+},
+{
+  "id": "study-video-summary",
+  "section": "study",
+  "title_ar": "تلخيص فيديو تعليمي",
+  "title_en": "Summarizing an educational video",
+  "desc_ar": "برومبت يحوّل فيديو طويل لملاحظات تستخدمها فعلًا.",
+  "desc_en": "Turns a long video into notes you'll actually use.",
+  "tags_ar": ["فيديو", "تلخيص", "ملاحظات", "تعلم"],
+  "tags_en": ["video", "summary", "notes", "learning"],
+  "ar": `هبعتلك نص/تفريغ فيديو تعليمي عن [الموضوع]، وعايز ملاحظات مفيدة.
+اعملي:
+1. الفكرة الأساسية في 3 سطور.
+2. هيكل المحتوى: النقاط الرئيسية بترتيبها.
+3. التعريفات والمصطلحات المهمة بشرح قصير.
+4. الخطوات أو الطريقة اللي بيشرحها، مرتبة.
+5. الأرقام والأمثلة اللي ذكرها.
+6. حاجات قالها الكاتب كرأي مش كحقيقة.
+7. 5 أسئلة أختبر بيها فهمي.
+8. إيه اللي ناقص في الفيديو ومحتاج أدور عليه.
+مهم: ما تضيفش معلومات من برة التفريغ، ولو حاجة غير واضحة قول كده.`,
+  "en": `I'll send the transcript of an educational video about [TOPIC], and I want useful notes.
+Give me:
+1. The core idea in three lines.
+2. The content structure: key points in order.
+3. Key terms and definitions, briefly explained.
+4. The steps or method being taught, in order.
+5. The numbers and examples used.
+6. Claims stated as opinion rather than fact.
+7. Five questions to test my understanding.
+8. What the video leaves out that I should look up.
+Important: add nothing beyond the transcript, and say so when something is unclear.`
+},
+{
+  "id": "study-study-group",
+  "section": "study",
+  "title_ar": "أسئلة لمجموعة مراجعة",
+  "title_en": "Questions for a study group",
+  "desc_ar": "برومبت يجهّز جلسة مراجعة جماعية بأسئلة تفتح نقاش مش صمت.",
+  "desc_en": "Preps a group review session with questions that start discussion, not silence.",
+  "tags_ar": ["مراجعة", "مجموعة", "أسئلة", "تعلم"],
+  "tags_en": ["review", "group", "questions", "learning"],
+  "ar": `عندي جلسة مراجعة مع [عدد] أشخاص عن [الموضوع]، مدتها [المدة].
+اعملي خطة جلسة:
+1. 5 أسئلة تفتح نقاش (مش أسئلة صح/غلط).
+2. 3 مسائل أو حالات نحلها مع بعض على السبورة.
+3. سؤال لكل شخص يشرح فيه جزء بصوته (تعليم بالأقران).
+4. طريقة توزيع الوقت: شرح، حل، أسئلة، تلخيص.
+5. إزاي نتعامل لو حد مش فاهم أساسيات.
+6. ملخص في آخر الجلسة: 3 نقاط نخرج بيها.
+7. متابعة: تمرين صغير يتبعت بعد الجلسة.
+ممنوع: محاضرة من شخص واحد، أو أسئلة سطحية.`,
+  "en": `I have a review session with [NUMBER] people on [TOPIC], lasting [LENGTH].
+Give me a session plan:
+1. Five questions that open discussion (not right/wrong quiz items).
+2. Three problems or cases to work through together on the board.
+3. One question per person to explain a piece out loud (peer teaching).
+4. Time split: explanation, solving, questions, summary.
+5. How to handle someone missing the basics.
+6. A closing summary: three points we leave with.
+7. Follow-up: a small exercise sent after the session.
+Forbidden: one person lecturing, or surface-level questions.`
+},
+{
+  "id": "study-lit-review",
+  "section": "study",
+  "title_ar": "مراجعة أدبيات لموضوع",
+  "title_en": "Literature review for a topic",
+  "desc_ar": "برومبت ينظم مراجعة الأدبيات بدل تلخيص ورقة ورقة.",
+  "desc_en": "Organizes a literature review instead of summarizing paper by paper.",
+  "tags_ar": ["بحث", "مراجع", "أكاديمي", "تنظيم"],
+  "tags_en": ["research", "references", "academic", "structure"],
+  "ar": `عايز أعمل مراجعة أدبيات عن [الموضوع]، عندي [عدد] ورقة/مصدر.
+اعملي:
+1. هيكل المراجعة: مش تلخيص ورقة ورقة، لكن تجميع بحسب المحاور أو الاتجاهات.
+2. 3-5 محاور أساسية في الموضوع، وكل محور إيه اللي بيقوله الأدب عنه.
+3. جدول: المصدر، السنة، الطريقة، أهم نتيجة، نقطة ضعف.
+4. الاتفاقات والاختلافات بين المصادر.
+5. الفجوة البحثية اللي ممكن أبني عليها.
+6. ترتيب المراجعة: من العام للخاص.
+7. صياغة فقرات الانتقال بين المحاور.
+مهم: أي استشهاد لازم يكون من المصادر اللي عندي، وما تخترعش مراجع.`,
+  "en": `I want to write a literature review on [TOPIC] and have [NUMBER] papers or sources.
+Give me:
+1. The structure: grouped by themes or schools of thought, not paper by paper.
+2. Three to five core themes, and what the literature says about each.
+3. A table: source, year, method, main finding, weakness.
+4. Where the sources agree and where they clash.
+5. The research gap I could build on.
+6. The order of the review: general to specific.
+7. Draft transition sentences between themes.
+Important: every citation must come from my sources; never invent references.`
+}
+);

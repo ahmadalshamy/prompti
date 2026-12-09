@@ -597,3 +597,235 @@ Finally: a very short WhatsApp version, and one line on why a useful review matt
   "en": "A customer is asking for a refund: [WHAT THEY BOUGHT, WHEN, THE REASON, ITEM CONDITION].\nPolicy: [PASTE REFUND TERMS].\n1. Decision: full refund / partial / exchange / decline, based on the policy and the case, with the reason.\n2. Reply: the decision first, the reason in one line, then the steps they take, when the money returns, and how many days.\n3. If declining: explain the reason in one respectful sentence and offer an alternative (exchange, store credit, a discount on the next order) where possible.\n4. If the fault is ours: admit it fast and do not make them do extra work (no photos or another message if unnecessary).\n5. Edge cases: item used, packaging opened, no invoice, with the decision and reason for each.\n6. Forbidden: cold template replies, unexplained delays, or promising a refund that will not happen.\nOutput: the full reply, a short WhatsApp version, and a policy edit if this case exposed a gap."
 }
 );
+
+/* دفعة تانية: 8 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "commerce-upsell",
+  "section": "commerce",
+  "title_ar": "بيع إضافي بعد الطلب",
+  "title_en": "Upsell after the order",
+  "desc_ar": "برومبت يقترح إضافة على الطلب من غير ما يضايق العميل.",
+  "desc_en": "Suggests an add-on after checkout without annoying the customer.",
+  "tags_ar": ["مبيعات", "أب سيل", "متجر", "عروض"],
+  "tags_en": ["sales", "upsell", "ecommerce", "offers"],
+  "ar": `عايز أقترح منتج إضافي بعد ما العميل يخلص الطلب في [المتجر].
+اعملي:
+1. 3 اقتراحات مناسبة لكل فئة منتجات (مش عشوائية).
+2. نص الاقتراح: سطر واحد يوضح الفايدة مش الخصم.
+3. التوقيت: في صفحة الشكر ولا إيميل بعد ساعة ولا في الشنطة.
+4. إزاي تعرض السعر بحيث يبان إضافة بسيطة مش طلب جديد.
+5. إزاي تتعامل مع العميل اللي رفض الاقتراح مرتين (توقف).
+6. إزاي تقيس النتيجة: نسبة القبول والأثر على الإرجاع.
+ممنوع: اقتراح حاجة مش مرتبطة، أو خصم على حساب الربح، أو تكرار الاقتراح في كل صفحة.`,
+  "en": `I want to suggest an add-on after a customer finishes an order in [STORE].
+Give me:
+1. Three fitting suggestions per product category (not random).
+2. The suggestion copy: one line about the benefit, not the discount.
+3. Timing: thank-you page, an email an hour later, or in the cart.
+4. How to present the price so it reads as a small addition, not a new order.
+5. What to do when a customer declines twice (stop).
+6. How to measure: acceptance rate and its effect on returns.
+Forbidden: suggesting something unrelated, discounting into the margin, or repeating the offer on every page.`
+},
+{
+  "id": "commerce-exchange",
+  "section": "commerce",
+  "title_ar": "استبدال مقاس أو لون",
+  "title_en": "Exchanging a size or color",
+  "desc_ar": "برومبت يكتب رد استبدال واضح يقلل الزعل والمشاكل.",
+  "desc_en": "Writes a clear exchange reply that reduces frustration and errors.",
+  "tags_ar": ["استبدال", "خدمة عملاء", "متجر", "سياسات"],
+  "tags_en": ["exchange", "support", "ecommerce", "policy"],
+  "ar": `عميل عايز يستبدل [المنتج] بمقاس/لون تاني في [المتجر].
+اكتبلي:
+1. رد أول: تأكيد إن الطلب مفهوم + الخطوة الجاية في سطر.
+2. الشروط بشكل واضح: المدة، حالة المنتج، مين يدفع الشحن.
+3. الخطوات: 3 خطوات مرقمة، كل واحدة واضحة.
+4. لو المقاس المطلوب مش متاح: بدائل مرتبة (لون تاني، استرداد، انتظار).
+5. رسالة متابعة بعد الاستبدال للتأكد إن المقاس ظبط.
+6. نص السياسة المختصر اللي يتحط في صفحة الاستبدال.
+الأسلوب: بشري ومباشر، بدون نسخ ولصق رسمي.
+ممنوع: شروط مخفية، أو وعود بمواعيد مش مضمونة.`,
+  "en": `A customer wants to exchange [PRODUCT] for another size or color at [STORE].
+Write:
+1. An opening reply: confirm the request is understood plus the next step in one line.
+2. Clear conditions: window, product condition, who pays shipping.
+3. The steps: three numbered, each obvious.
+4. If the requested size is out of stock: ordered alternatives (another color, refund, wait).
+5. A follow-up message after the exchange to confirm the fit.
+6. A short policy text for the exchange page.
+Tone: human and direct, no copy-paste formality.
+Forbidden: hidden conditions, or promising dates you can't guarantee.`
+},
+{
+  "id": "commerce-payment-reminder",
+  "section": "commerce",
+  "title_ar": "تذكير بسداد مستحق",
+  "title_en": "Reminding about a payment due",
+  "desc_ar": "برومبت يكتب تذكير دفع حازم ومحترم في نفس الوقت.",
+  "desc_en": "Writes a payment reminder that is firm and still respectful.",
+  "tags_ar": ["تحصيل", "دفع", "عملاء", "رسائل"],
+  "tags_en": ["collections", "payment", "customers", "messages"],
+  "ar": `عندي عميل [اسم/نوع العميل] عليه مبلغ [المبلغ] مستحق من [التاريخ].
+اكتبلي 3 رسائل تذكير:
+1. قبل الموعد بيومين: ودّية، بتفترض إنه هيدفع.
+2. بعد الموعد بـ3 أيام: أوضح، بتطلب تاريخ محدد.
+3. بعد أسبوعين: حازمة، بتذكر الخطوة الجاية (إيقاف خدمة/تحصيل).
+لكل رسالة: الموضوع، النص (5 سطور أقصى)، والملفات المرفقة (فاتورة، كشف حساب).
+قواعد: مفيش تهديد، مفيش اعتذار عن المطالبة، والأرقام واضحة.
+كمان: اكتب رد على "مش معايا دلوقتي" باقتراح خطة سداد على أقساط.
+ممنوع: إحراج العميل، أو رسائل عامة من غير رقم وتاريخ.`,
+  "en": `A customer ([NAME / TYPE]) owes [AMOUNT] that was due on [DATE].
+Write three reminder messages:
+1. Two days before: friendly, assuming they'll pay.
+2. Three days after: clearer, asking for a specific date.
+3. Two weeks after: firm, naming the next step (service pause / collections).
+For each: subject line, body (five lines max), and attachments (invoice, statement).
+Rules: no threats, no apologizing for asking, and the numbers stated plainly.
+Also: write a reply to "I don't have it right now" proposing an installment plan.
+Forbidden: embarrassing the customer, or generic messages without the amount and date.`
+},
+{
+  "id": "commerce-b2b-catalog",
+  "section": "commerce",
+  "title_ar": "كتالوج بالجملة",
+  "title_en": "Wholesale catalog",
+  "desc_ar": "برومبت يجهّز كتالوج جملة يخلي التاجر يطلب من غير أسئلة.",
+  "desc_en": "Builds a wholesale catalog that lets a retailer order without questions.",
+  "tags_ar": ["جملة", "كتالوج", "B2B", "موردين"],
+  "tags_en": ["wholesale", "catalog", "b2b", "suppliers"],
+  "ar": `عايز أعمل كتالوج بالجملة لمنتجات [النوع] لتجار التجزئة.
+اعملي هيكل الكتالوج:
+1. الصفحة الأولى: مين إحنا، الحد الأدنى للطلب، ومناطق التوصيل.
+2. جدول المنتجات: الكود، الوصف، المقاسات، سعر الجملة، أقل كمية، سعر التجزئة المقترح.
+3. الباقات والعروض: باقة البداية، باقة كمية، وخصم التوصيل.
+4. شروط: الدفع، مدة التجهيز، سياسة النقص والتالف.
+5. إزاي يطلب: 3 خطوات واضحة.
+6. صفحة أخيرة: بيانات التواصل وطلب عينة.
+ممنوع: أسعار بدون حد أدنى واضح، أو صور مش موجودة، أو شروط دفنها في آخر صفحة.`,
+  "en": `I want a wholesale catalog for [PRODUCT TYPE] aimed at retailers.
+Give me the structure:
+1. First page: who we are, minimum order, delivery areas.
+2. Product table: code, description, sizes, wholesale price, minimum quantity, suggested retail price.
+3. Bundles and offers: a starter bundle, a volume bundle, a shipping discount.
+4. Terms: payment, lead time, shortage and damage policy.
+5. How to order: three clear steps.
+6. Last page: contact details and a sample request.
+Forbidden: prices without a stated minimum, missing images, or terms buried on the last page.`
+},
+{
+  "id": "commerce-delivery-delay",
+  "section": "commerce",
+  "title_ar": "اعتذار عن تأخير الشحن",
+  "title_en": "Apologizing for a shipping delay",
+  "desc_ar": "برومبت يكتب رسالة تأخير تهدّي العميل بدل ما تزوّد غضبه.",
+  "desc_en": "Writes a delay message that calms the customer instead of feeding the anger.",
+  "tags_ar": ["شحن", "تأخير", "خدمة عملاء", "اعتذار"],
+  "tags_en": ["shipping", "delay", "support", "apology"],
+  "ar": `فيه تأخير في شحن طلبات [المتجر] بسبب [السبب الحقيقي].
+اكتبلي رسالة للعملاء المتأثرين:
+1. أول سطر: الاعتراف بالتأخير والسبب في جملة واحدة، بدون تبرير.
+2. الموعد الجديد المتوقع، ودرجة التأكيد (متوقع ولا مؤكد).
+3. إيه اللي اتعمل لحل المشكلة.
+4. خيارات العميل: ينتظر، يغيّر العنوان، ولا يلغي بدون رسوم.
+5. تعويض بسيط لو مناسب (شحن مجاني، خصم صغير) بدون مبالغة.
+6. إزاي يتابع حالة الطلب.
+الأسلوب: صادق ومباشر، بدون كلام مؤسسي.
+ممنوع: لوم شركة الشحن، أو وعود بمواعيد مش مضمونة، أو تعويض كبير بيخسّر.`,
+  "en": `Orders at [STORE] are delayed because of [REAL REASON].
+Write a message to affected customers:
+1. First line: acknowledge the delay and the cause in one sentence, no excuses.
+2. The new expected date, and how firm it is (expected vs confirmed).
+3. What has been done to fix it.
+4. The customer's options: wait, change the address, or cancel with no fees.
+5. A small gesture if appropriate (free shipping, a small discount), not overdone.
+6. How to track the order.
+Tone: honest and direct, no corporate language.
+Forbidden: blaming the courier, promising dates you can't hold, or a gesture that costs you money you don't have.`
+},
+{
+  "id": "commerce-new-collection",
+  "section": "commerce",
+  "title_ar": "إطلاق كولكشن جديد",
+  "title_en": "Launching a new collection",
+  "desc_ar": "برومبت يجهّز إطلاق كولكشن بترتيب وتوقيت مش بوست واحد.",
+  "desc_en": "Plans a collection launch in stages, not one post.",
+  "tags_ar": ["إطلاق", "كولكشن", "متجر", "تسويق"],
+  "tags_en": ["launch", "collection", "ecommerce", "marketing"],
+  "ar": `عايز أطلق كولكشن جديد [اسم الكولكشن] فيه [عدد] قطع في [التاريخ].
+اعملي خطة إطلاق:
+1. تسلسل 5 منشورات قبل الإطلاق (تشويق، تفاصيل، خلف الكواليس، عداد، فتح).
+2. محتوى يوم الإطلاق: البوست الأساسي + ستوري + رسالة للعملاء الحاليين.
+3. توقيت كل حاجة (اليوم والساعة).
+4. عرض الإطلاق: إيه اللي بيتغير بعد أول 48 ساعة.
+5. خطة المخزون: القطع اللي متوقع تخلص وإزاي أتعامل مع النفاد.
+6. قياس: 3 أرقام أتابعها في أول أسبوع.
+ممنوع: إطلاق بدون صور جاهزة لكل قطعة، أو عرض بيتغير كل يوم.`,
+  "en": `I'm launching a new collection, [COLLECTION NAME], with [NUMBER] pieces on [DATE].
+Give me a launch plan:
+1. A sequence of five posts before launch (tease, detail, behind the scenes, countdown, open).
+2. Launch-day content: the main post, a story, and a message to existing customers.
+3. Timing for each (day and hour).
+4. The launch offer: what changes after the first 48 hours.
+5. Stock plan: what's likely to sell out and how to handle it.
+6. Measurement: three numbers to watch in week one.
+Forbidden: launching without images ready for every piece, or an offer that changes daily.`
+},
+{
+  "id": "commerce-segments",
+  "section": "commerce",
+  "title_ar": "تقسيم العملاء لرسائل مختلفة",
+  "title_en": "Segmenting customers for different messages",
+  "desc_ar": "برومبت يقسّم قاعدة عملائك ويحدد رسالة لكل مجموعة.",
+  "desc_en": "Splits your customer base and gives each group its own message.",
+  "tags_ar": ["عملاء", "تقسيم", "رسائل", "تسويق"],
+  "tags_en": ["customers", "segments", "messages", "marketing"],
+  "ar": `عندي قاعدة عملاء في [المتجر] وعايز أقسمهم لرسائل مناسبة.
+اعملي:
+1. 4-5 شرائح عملية بناءً على السلوك (اشترى مرة، بيشتري بانتظام، سلة متروكة، بيشتري وقت العروض بس).
+2. لكل شريحة: إيه اللي بيهمها، والرسالة اللي تناسبها، والقناة.
+3. إيه اللي مش يتبعت لكل شريحة (سبب الاستبعاد).
+4. تسلسل رسالتين لكل شريحة: الأولى قيمة بدون بيع، التانية عرض.
+5. إزاي أعرف إن الشريحة اتغيرت وأنقل العميل لمجموعة تانية.
+6. 3 أخطاء في التقسيم بتخلي الرسائل تبان عامة.
+ممنوع: شرائح على أساس بيانات مش متاحة عندي، أو رسائل متطابقة لكل الشرائح.`,
+  "en": `I have a customer base at [STORE] and want to split it for different messages.
+Give me:
+1. Four or five practical segments based on behavior (bought once, buys regularly, abandoned cart, only buys on sale).
+2. For each: what they care about, the message that fits, and the channel.
+3. What should never be sent to each segment (the exclusion reason).
+4. A two-message sequence per segment: value first, offer second.
+5. How to detect a segment change and move the customer.
+6. Three segmentation mistakes that make messages feel generic.
+Forbidden: segments built on data I don't have, or identical messages across segments.`
+},
+{
+  "id": "commerce-return-analysis",
+  "section": "commerce",
+  "title_ar": "تحليل أسباب الإرجاع",
+  "title_en": "Analyzing return reasons",
+  "desc_ar": "برومبت يحوّل أسباب الإرجاع لحلول تقلل النسبة فعلًا.",
+  "desc_en": "Turns return reasons into fixes that actually lower the rate.",
+  "tags_ar": ["إرجاع", "تحليل", "جودة", "متجر"],
+  "tags_en": ["returns", "analysis", "quality", "ecommerce"],
+  "ar": `عندي نسبة إرجاع [النسبة] في [المتجر]، وأسباب الإرجاع اللي العملاء بيكتبوها: [الأسباب].
+اعملي تحليل:
+1. صنّف الأسباب لمجموعات: مقاس، جودة، وصف غلط، توصيل، تغيير رأي.
+2. لكل مجموعة: السبب الجذري الحقيقي (مش اللي العميل كتبه).
+3. الحل المقترح لكل سبب، وتكلفته، وأثره المتوقع.
+4. 3 حلول سريعة (أقل من أسبوع) و3 حلول تحتاج شغل أكبر.
+5. إزاي أحسّن صفحة المنتج عشان تقلل الإرجاع (صور، مقاسات، وصف).
+6. الأرقام اللي أتابعها بعد التطبيق.
+ممنوع: حل واحد لكل المشاكل، أو تقليل الإرجاع بمنع الإرجاع.`,
+  "en": `My return rate is [PERCENT] at [STORE], and the reasons customers give are: [REASONS].
+Give me an analysis:
+1. Group the reasons: size, quality, wrong description, delivery, change of mind.
+2. For each group, the real root cause (not what the customer typed).
+3. A fix per cause, its cost, and the expected effect.
+4. Three quick fixes (under a week) and three that need real work.
+5. How to improve the product page to cut returns (photos, sizing, description).
+6. The numbers to watch after the changes.
+Forbidden: one fix for every problem, or reducing returns by blocking returns.`
+}
+);

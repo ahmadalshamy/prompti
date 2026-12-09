@@ -567,3 +567,237 @@ Finally: three comprehension questions and the duration of each section in secon
   "en": "I have an English video script and need an Arabic version recorded as a dub over the same edit.\nScript:\n[PASTE SCRIPT WITH PER-LINE TIMINGS].\nWhat I need:\n1. Translate each line so it can be said in the same duration (plus or minus 0.3 seconds); if impossible, shorten or rephrase.\n2. Respect lip movement: for lines with long words or labial sounds (b, m, f), try to place them at the same moment.\n3. Names, products, and numbers: keep them as they are, or use the common Arabic form.\n4. Jokes and idioms: find an Arabic equivalent with the same function instead of translating literally.\nOutput: a table with timing, original line, Arabic line, and expected speaking duration, plus notes for the voice actor (tone, pace, emphasis)."
 }
 );
+
+/* دفعة تانية: 8 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "video-podcast-clips",
+  "section": "video",
+  "title_ar": "مقاطع عمودية من بودكاست طويل",
+  "title_en": "Vertical clips from a long podcast",
+  "desc_ar": "برومبت يختار أقوى اللحظات من حلقة طويلة ويجهّزها للريلز.",
+  "desc_en": "Picks the strongest moments from a long episode and preps them for shorts.",
+  "tags_ar": ["بودكاست", "ريلز", "مونتاج", "مقاطع"],
+  "tags_en": ["podcast", "reels", "editing", "clips"],
+  "ar": `عندي حلقة بودكاست مدتها [المدة] عن [الموضوع]، وعايز منها [عدد] مقاطع عمودية.
+اختار اللحظات اللي فيها: فكرة كاملة تبدأ وتخلص في أقل من 45 ثانية، أو رأي قوي، أو قصة قصيرة، أو تصحيح مفهوم غلط.
+لكل مقطع اكتب:
+1. تايم الكود من/إلى (تقريبي لو مش متأكد).
+2. أول جملة تظهر على الشاشة (خطاف قصير).
+3. سبب إن المقطع ده هيوقف السكرول.
+4. عنوان مناسب للمقطع.
+5. أهم 3 كلمات تتحط كترجمة على الشاشة.
+رتّب المقاطع من الأقوى للأضعف، وقوللي أنهي واحد ينزل الأول وليه.
+ممنوع: مقاطع بتقطع في نص جملة، أو تعتمد على سياق مش موجود في المقطع.`,
+  "en": `I have a podcast episode that runs [LENGTH] about [TOPIC], and I want [NUMBER] vertical clips from it.
+Pick moments with a complete idea that starts and lands in under 45 seconds, a strong opinion, a short story, or a misconception being corrected.
+For each clip, give me:
+1. The in/out timecodes (approximate is fine if unsure).
+2. The first line that appears on screen (a short hook).
+3. Why this clip will stop the scroll.
+4. A fitting title.
+5. The three most important words to show as on-screen captions.
+Order the clips strongest first, and tell me which one goes out first and why.
+Forbidden: clips that cut mid-sentence, or clips that depend on context the viewer doesn't have.`
+},
+{
+  "id": "video-live-selling",
+  "section": "video",
+  "title_ar": "سكربت بيع مباشر",
+  "title_en": "Live-selling script",
+  "desc_ar": "برومبت يجهّز سكربت بث بيع مباشر بترتيب يخلّي الناس تفضل معاك.",
+  "desc_en": "Prepares a live selling script in an order that keeps viewers watching.",
+  "tags_ar": ["بث مباشر", "بيع", "سكربت", "متجر"],
+  "tags_en": ["live", "selling", "script", "ecommerce"],
+  "ar": `اكتب سكربت بث مباشر مدته [المدة] لبيع [المنتج/المجموعة] على [المنصة].
+الترتيب:
+1. أول 60 ثانية: مين أنت، إيه اللي هيحصل في البث، وإيه العرض اللي مش هيتكرر.
+2. كل 3-4 دقايق: تكرار سريع للعرض وطريقة الشراء، عشان اللي دخل متأخر.
+3. فاصل عرض المنتج: الميزة، طريقة الاستخدام، والفرق بينه وبين البديل الأرخص.
+4. لحظة أسئلة: 5 أسئلة متوقعة وإجابتها المختصرة.
+5. إغلاق: آخر موعد للعرض، وإيه اللي يحصل بعد كده.
+اكتب بالعامية المصرية البسيطة، جمل قصيرة، وحدد فين بالظبط تطلب من الناس يكتبوا في الكومنتات.
+ممنوع: وعود مش حقيقية، إلحاح زيادة، أو كلام عن خصم مش متأكد منه.`,
+  "en": `Write a [LENGTH] live-selling script for [PRODUCT / BUNDLE] on [PLATFORM].
+Order:
+1. First 60 seconds: who you are, what happens in this stream, and the offer that won't repeat.
+2. Every 3-4 minutes: a quick repeat of the offer and how to buy, for people who joined late.
+3. Product segment: the benefit, how to use it, and how it differs from the cheaper alternative.
+4. Q&A moment: five likely questions with short answers.
+5. Close: the deadline for the offer and what happens after.
+Write in simple spoken Egyptian Arabic, short sentences, and mark exactly where you ask people to comment.
+Forbidden: promises you can't keep, pushy pressure, or mentioning a discount you're not sure about.`
+},
+{
+  "id": "video-captions-style",
+  "section": "video",
+  "title_ar": "ستايل ترجمة متحركة للفيديو",
+  "title_en": "Animated caption style for video",
+  "desc_ar": "برومبت يحدد شكل الترجمة على الشاشة وإيقاعها بدل الترجمة الثابتة المملة.",
+  "desc_en": "Defines how captions look and move on screen instead of a static block of text.",
+  "tags_ar": ["ترجمة", "مونتاج", "ريلز", "ستايل"],
+  "tags_en": ["captions", "editing", "reels", "style"],
+  "ar": `عايز ستايل ترجمة متحركة لفيديوهات [نوع المحتوى] على [المنصة].
+حددلي:
+1. الخط والحجم والوزن، واللون الأساسي ولون الكلمة المميزة.
+2. مكان الترجمة على الشاشة وهامش الأمان من الأزرار والوصف.
+3. عدد الكلمات في السطر، وعدد السطور الأقصى.
+4. حركة الظهور: كلمة بكلمة ولا سطر كامل؟ مدة الظهور، وهل فيه سكيل أو لون بيتغير؟
+5. الكلمات اللي تتلوّن (أرقام، فعل، كلمة مفتاحية) وقاعدة اختيارها.
+6. إزاي تتعامل مع الكلام السريع والكلام اللي فيه أسماء إنجليزي.
+7. 3 أخطاء شائعة تخلي الترجمة تبان رخيصة وإزاي تتجنبها.
+الإخراج: وصف جاهز أطبقه في [CapCut / Premiere / After Effects] خطوة بخطوة.`,
+  "en": `I want an animated caption style for [CONTENT TYPE] videos on [PLATFORM].
+Define:
+1. Font, size and weight, plus the base color and the highlight color.
+2. Where the captions sit and the safe margin from UI buttons and the description.
+3. Words per line and the maximum number of lines.
+4. Entry motion: word by word or full line? How long it stays, and whether there's a scale or color change.
+5. Which words get highlighted (numbers, verbs, key terms) and the rule for choosing them.
+6. How to handle fast speech and English names inside Arabic speech.
+7. Three common mistakes that make captions look cheap and how to avoid each.
+Output: a ready description I can apply in [CapCut / Premiere / After Effects], step by step.`
+},
+{
+  "id": "video-product-demo",
+  "section": "video",
+  "title_ar": "فيديو تجربة منتج خطوة بخطوة",
+  "title_en": "Step-by-step product demo video",
+  "desc_ar": "برومبت يخطط فيديو يوري المنتج وهو بيتستخدم من أول خطوة لآخرها.",
+  "desc_en": "Plans a demo that shows the product used from first step to last.",
+  "tags_ar": ["منتجات", "ديمو", "شرح", "فيديو"],
+  "tags_en": ["product", "demo", "explainer", "video"],
+  "ar": `اعمل خطة فيديو ديمو مدته [المدة] لمنتج [اسم المنتج] اللي بيعمل [الوظيفة].
+المحتوى بالترتيب:
+1. المشكلة قبل المنتج: 5 ثواني بس، بصورة واضحة.
+2. أول استخدام: من فتح العلبة/التطبيق لحد أول نتيجة.
+3. أهم 3 خطوات بتفرق فعلاً، وكل خطوة بلقطة واحدة.
+4. نتيجة نهائية تبان على الشاشة، مش كلام.
+5. جملة واحدة: لمين المنتج ده مش مناسب.
+لكل مشهد اكتب: نوع اللقطة (قريبة/متوسطة/شاشة)، إيه اللي بيحصل، والنص اللي على الشاشة (5 كلمات أقصى).
+الإخراج: جدول مشاهد + قائمة لقطات تصورها في جلسة واحدة.
+ممنوع: موسيقى صاخبة، كلام كتير، أو إظهار خطوات مش موجودة في المنتج الحقيقي.`,
+  "en": `Plan a [LENGTH] demo video for [PRODUCT], which does [FUNCTION].
+Content in order:
+1. The problem before the product: five seconds only, shown visually.
+2. First use: from opening the box or app to the first result.
+3. The three steps that actually matter, one shot each.
+4. A final result visible on screen, not described.
+5. One line on who this product is not for.
+For each scene, write the shot type (close / medium / screen), what happens, and the on-screen text (five words max).
+Output: a shot table plus a list of everything to film in one session.
+Forbidden: loud music, too much talking, or showing steps the real product doesn't have.`
+},
+{
+  "id": "video-music-rhythm",
+  "section": "video",
+  "title_ar": "توقيت القطع على الموسيقى",
+  "title_en": "Cutting to the music",
+  "desc_ar": "برومبت يحدد إيقاع القطع واختيار الموسيقى اللي تناسب نوع الفيديو.",
+  "desc_en": "Sets the cutting rhythm and picks music that fits the video type.",
+  "tags_ar": ["مونتاج", "موسيقى", "إيقاع", "ريلز"],
+  "tags_en": ["editing", "music", "rhythm", "reels"],
+  "ar": `عندي فيديو مدته [المدة] عن [الموضوع] وحابب أظبط القطع على الموسيقى.
+قوللي:
+1. نوع الموسيقى المناسب (مزاج، سرعة BPM، هل فيه إيقاع واضح ولا هادي).
+2. فين تحط الضربات (beats) الأساسية: كل كام ثانية تقطع، وإمتى تسيب لقطة تعيش أطول.
+3. خريطة الفيديو: من الثانية كام للثانية كام، إيه نوع اللقطة، وإيه اللي بيحصل.
+4. فين تعمل سكوت أو صمت قصير قبل النقطة المهمة.
+5. إزاي تخلّي الصوت الأصلي (الكلام) مسموع فوق الموسيقى (مستويات الصوت).
+6. 3 أخطاء في التوقيت بتخلي الفيديو يبان مونتاج مبتدئين.
+اكتبها كخريطة زمنية أطبقها على التايم لاين على طول.`,
+  "en": `I have a [LENGTH] video about [TOPIC] and want the cuts timed to the music.
+Tell me:
+1. The right music type (mood, BPM, whether it has a clear beat or stays calm).
+2. Where the main beats land: how often to cut, and when to let a shot breathe longer.
+3. A time map: from second X to second Y, what shot type, and what happens.
+4. Where to drop a short silence before the key moment.
+5. How to keep the spoken audio audible over the music (levels).
+6. Three timing mistakes that make a video feel amateur.
+Write it as a timeline map I can apply directly on the editing timeline.`
+},
+{
+  "id": "video-vertical-crop",
+  "section": "video",
+  "title_ar": "تحويل فيديو أفقي إلى عمودي",
+  "title_en": "Reframe a landscape video to vertical",
+  "desc_ar": "برومبت يقولك إزاي تقص الفيديو الأفقي من غير ما تضيّع المهم.",
+  "desc_en": "Tells you how to crop a landscape video without losing what matters.",
+  "tags_ar": ["قص", "عمودي", "ريلز", "تنسيق"],
+  "tags_en": ["crop", "vertical", "reels", "format"],
+  "ar": `عندي فيديو 16:9 عن [الموضوع] وعايز نسخة 9:16 للموبايل من غير ما أخسر المحتوى.
+اعملي خطة تحويل:
+1. حدد منطقة التركيز في كل مشهد (وش، منتج، شاشة) وإزاي تتحرك الكادر معاها.
+2. المشاهد اللي ينفع فيها قص مباشر، واللي محتاجة خلفية مموّهة أو بلور بدل القص.
+3. المشاهد اللي لازم تتقسم لقطتين عموديتين بدل واحدة.
+4. مكان الترجمة والمساحة اللي لازم تفضل فاضية تحت وفوق.
+5. إزاي تعوّض الجزء اللي اتقص من الصورة (تكبير، لقطة إضافية، نص يوضح).
+الإخراج: جدول بالمشاهد: التايم كود، نوع المعالجة (قص/بلور/تقسيم)، وإحداثيات الكادر.
+ممنوع: قص يقطع راس أو نص مهم، أو تكبير يخلّي الصورة مش واضحة.`,
+  "en": `I have a 16:9 video about [TOPIC] and need a 9:16 version for mobile without losing content.
+Give me a conversion plan:
+1. Identify the focus area in each shot (face, product, screen) and how the frame should follow it.
+2. Which shots can take a straight crop, and which need a blurred background instead.
+3. Which shots must be split into two vertical frames rather than one.
+4. Where captions go and what must stay clear at the top and bottom.
+5. How to compensate for what the crop removes (push in, an extra shot, an explanatory caption).
+Output: a shot table with timecode, treatment (crop / blur / split), and frame coordinates.
+Forbidden: a crop that cuts a head or important text, or a push-in that makes the image mushy.`
+},
+{
+  "id": "video-shorts-series",
+  "section": "video",
+  "title_ar": "سلسلة فيديوهات قصيرة من موضوع واحد",
+  "title_en": "A short-video series from one topic",
+  "desc_ar": "برومبت يحوّل موضوع كبير لسلسلة حلقات قصيرة كل واحدة تقف لوحدها.",
+  "desc_en": "Splits one big topic into a series where each short stands alone.",
+  "tags_ar": ["سلسلة", "شورتس", "خطة", "محتوى"],
+  "tags_en": ["series", "shorts", "plan", "content"],
+  "ar": `عندي موضوع [الموضوع] وعايز أحوّله سلسلة [عدد] فيديوهات قصيرة على [المنصة].
+لكل حلقة اكتب:
+1. عنوان قصير يبان في أول ثانية.
+2. السؤال اللي الحلقة بترد عليه.
+3. أول جملة (خطاف) في 10 كلمات أقصى.
+4. المحتوى في 3 نقاط سريعة.
+5. الخاتمة: جملة تخلّي الناس تستنى الحلقة الجاية من غير ما تطلب متابعة بشكل مباشر.
+6. مدة مقترحة بالثواني.
+كمان: قوللي إزاي السلسلة تتقدم (إيه اللي ينزل الأول وإيه اللي يفضل للآخر)، وأي حلقة ينفع تبقى فيروسية لوحدها.
+مهم: كل حلقة تتفهم من غير ما تكون شفت اللي قبلها.`,
+  "en": `I have [TOPIC] and want to turn it into a series of [NUMBER] short videos on [PLATFORM].
+For each episode, write:
+1. A short title that shows in the first second.
+2. The question the episode answers.
+3. The opening line (hook) in ten words max.
+4. The content in three quick points.
+5. The ending: a line that makes people want the next episode without asking for a follow.
+6. A suggested length in seconds.
+Also: tell me the order to release them (what goes first, what waits), and which episode could stand alone as a viral one.
+Important: each episode must make sense without having seen the previous one.`
+},
+{
+  "id": "video-faq-video",
+  "section": "video",
+  "title_ar": "فيديو أسئلة شائعة",
+  "title_en": "FAQ video",
+  "desc_ar": "برومبت يحوّل أسئلة العملاء المتكررة لفيديو قصير يوفر وقت الرد.",
+  "desc_en": "Turns repeated customer questions into a short video that saves reply time.",
+  "tags_ar": ["أسئلة", "خدمة عملاء", "شرح", "فيديو"],
+  "tags_en": ["faq", "support", "explainer", "video"],
+  "ar": `عندي [عدد] أسئلة بتتكرر من العملاء عن [المنتج/الخدمة]. اعملي فيديو أسئلة شائعة مدته [المدة].
+الترتيب:
+1. أول 5 ثواني: "أكتر [عدد] أسئلة بتوصلنا" + السؤال الأول على الشاشة.
+2. كل سؤال: يظهر مكتوب، يتقرأ بصوت، ويتجاوب عليه في 15-20 ثانية.
+3. الإجابة تبدأ بالخلاصة في جملة، وبعدها التفاصيل لو محتاجة.
+4. في الآخر: جملة واحدة تقول للناس تكتب سؤالها لو مش موجود.
+اكتب السكربت كامل بصوت المتكلم، وحدد النص اللي يظهر على الشاشة لكل سؤال.
+ممنوع: إجابات عامة زي "على حسب"، أو وعود بمواعيد مش مضمونة، أو كلام قانوني طويل.`,
+  "en": `I have [NUMBER] questions customers keep asking about [PRODUCT / SERVICE]. Make a [LENGTH] FAQ video.
+Order:
+1. First five seconds: "the [NUMBER] questions we get most" plus the first question on screen.
+2. Each question: shown as text, read aloud, answered in 15-20 seconds.
+3. Each answer opens with the bottom line in one sentence, then detail only if needed.
+4. At the end: one line telling people to write their question if it isn't covered.
+Write the full spoken script, and mark the on-screen text for each question.
+Forbidden: vague answers like "it depends", promises about dates you can't guarantee, or long legal wording.`
+}
+);

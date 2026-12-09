@@ -611,3 +611,237 @@ Rules: no exaggeration, and never claim a team result alone.`
   "en": "Here is my CV:\n[PASTE CV TEXT].\nAnd the job ad:\n[PASTE JOB AD].\nCheck the CV:\n1. Parsing: which formatting breaks machine reading (tables, columns, images, icons, headers and footers, unusual fonts), and how to fix each.\n2. Keywords: ten key terms from the ad, and which appear in the CV in the same form, which are missing, and which are written differently.\n3. Sections: are the headings standard (experience, education, skills), or creative and hard to parse?\n4. Dates: does every period have a start and end in one format, and are gaps visible rather than hidden?\n5. Contact: are details in the page body rather than the header?\n6. Skills: listed clearly with the tool names the system looks for?\nOutput: the issues ranked, a clean plain-text version of the CV, the terms to add, and a warning if the role requires something you genuinely lack."
 }
 );
+
+/* دفعة تانية: 8 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "career-relocate",
+  "section": "career",
+  "title_ar": "التقديم لوظيفة في بلد تاني",
+  "title_en": "Applying for a job abroad",
+  "desc_ar": "برومبت يعدّل تقديمك لوظيفة برة بلدك بدون أخطاء تافهة ترفضك.",
+  "desc_en": "Adjusts an application for a job abroad without the small mistakes that sink it.",
+  "tags_ar": ["وظائف", "سفر", "تقديم", "سيرة"],
+  "tags_en": ["jobs", "relocation", "application", "resume"],
+  "ar": `عايز أقدم على وظيفة [المسمى] في [البلد] وأنا مقيم في [بلدي].
+اعملي:
+1. إيه اللي أعدّله في السيرة لوظيفة برة (الصيغة، طولها، الأرقام، صورة ولا لأ).
+2. إزاي أكتب إن محتاج sponsorship أو نقل، فين بالظبط وفي أي صيغة.
+3. الحاجات اللي الشركات في البلد دي بتبص عليها أولًا.
+4. رسالة التغطية: 3 سطور تشرح ليه أنا مناسب وليه أنا مستعد أنتقل.
+5. أسئلة متوقعة عن الانتقال وإزاي أجاوبها بصراحة.
+6. إيه اللي أتجنبه (معلومات شخصية زيادة، صور، تواريخ مش واضحة).
+ممنوع: إخفاء حقيقة إن محتاج sponsorship، أو ترجمة حرفية للسيرة.`,
+  "en": `I want to apply for a [TITLE] role in [COUNTRY] while living in [MY COUNTRY].
+Give me:
+1. What to change in my resume for a job abroad (format, length, numbers, photo or not).
+2. How to state that I need sponsorship or relocation: where exactly, and in what wording.
+3. What companies in that country look at first.
+4. A cover note: three lines on why I fit and why I'm willing to move.
+5. Likely relocation questions and how to answer them honestly.
+6. What to avoid (extra personal details, photos, unclear dates).
+Forbidden: hiding that I need sponsorship, or a literal translation of the resume.`
+},
+{
+  "id": "career-freelance",
+  "section": "career",
+  "title_ar": "التحول للعمل الحر",
+  "title_en": "Moving to freelance work",
+  "desc_ar": "برومبت يخطط انتقالك للفريلانس بأرقام وخطوات مش كلام تحفيزي.",
+  "desc_en": "Plans the move to freelancing with numbers and steps, not motivation talk.",
+  "tags_ar": ["فريلانس", "تحول", "تسعير", "عمل"],
+  "tags_en": ["freelance", "transition", "pricing", "work"],
+  "ar": `بشتغل [الوظيفة] وعايز أتحول للعمل الحر في [المجال].
+اعملي خطة 90 يوم:
+1. حسابات البداية: مصاريفي الشهرية، أقل دخل محتاجه، وعدد العملاء المطلوب بالسعر ده.
+2. التسعير: إزاي أحسب سعر الساعة/المشروع، وإيه اللي مينفعش أنزل تحته.
+3. أول 3 عملاء: منين أجيبهم بالأسماء والطرق (شبكة معارف، منصات، محتوى).
+4. إيه اللي أجهزه قبل ما أسيب الوظيفة (بورتفوليو، عقد، حساب، مدخرات).
+5. إمتى أستقيل: العلامة اللي تقولي اتحرك.
+6. المخاطر: شهور بدون دخل، عميل مش بيدفع، وإزاي أتعامل مع كل واحدة.
+7. خطة لو الشغل الحر مجابش دخل كافي في 6 شهور.
+ممنوع: أرقام متفائلة بدون أساس، أو نصيحة "اتوكل واترك الشغل".`,
+  "en": `I work as [JOB] and want to move into freelancing in [FIELD].
+Give me a 90-day plan:
+1. The starting math: my monthly costs, the minimum income I need, and how many clients that takes at my rate.
+2. Pricing: how to work out an hourly and project rate, and the floor I never go under.
+3. The first three clients: where they come from, with concrete channels (network, platforms, content).
+4. What to have ready before leaving the job (portfolio, contract, account, savings).
+5. When to resign: the signal that says go.
+6. Risks: months with no income, a client who doesn't pay, and how to handle each.
+7. A plan if freelancing doesn't earn enough within six months.
+Forbidden: optimistic numbers with no basis, or "just quit and trust the process".`
+},
+{
+  "id": "career-side-project",
+  "section": "career",
+  "title_ar": "مشروع جانبي يقوّي سيرتك",
+  "title_en": "A side project that strengthens your resume",
+  "desc_ar": "برومبت يختار مشروع جانبي صغير يعرض مهاراتك فعلًا.",
+  "desc_en": "Picks a small side project that actually shows your skills.",
+  "tags_ar": ["مشروع", "مهارات", "بورتفوليو", "تطوير"],
+  "tags_en": ["project", "skills", "portfolio", "growth"],
+  "ar": `عايز مشروع جانبي في [المجال] يقوّي سيرتي للوظيفة اللي عايزها ([المسمى]).
+اعملي:
+1. 3 أفكار مشاريع صغيرة (أسبوع لشهر) تحل مشكلة حقيقية وتبين مهارة مطلوبة.
+2. لكل فكرة: المهارات اللي بتظهرها، وحجمها، ومين هيستخدمها.
+3. إيه اللي يخلي المشروع يبان جد مش تمرين (مستخدمين حقيقيين، أرقام، رابط شغال).
+4. إزاي أعرضه في السيرة واللينكدإن في سطرين.
+5. الحد الأدنى اللي لازم أعمله قبل ما أحطه في البورتفوليو.
+6. إزاي أوازن بينه وبين شغلي الحالي.
+ممنوع: مشروع مكرر من كورس، أو مشروع كبير مش هخلصه.`,
+  "en": `I want a side project in [FIELD] that strengthens my resume for the [TITLE] role I want.
+Give me:
+1. Three small project ideas (a week to a month) that solve a real problem and show a skill employers want.
+2. For each: the skills it demonstrates, its size, and who would use it.
+3. What makes it read as real work rather than an exercise (real users, numbers, a live link).
+4. How to present it on the resume and LinkedIn in two lines.
+5. The minimum bar before it goes in the portfolio.
+6. How to balance it against my current job.
+Forbidden: a project copied from a course, or one so big I'll never finish it.`
+},
+{
+  "id": "career-elevator-pitch",
+  "section": "career",
+  "title_ar": "تعريف بنفسك في 30 ثانية",
+  "title_en": "Introducing yourself in thirty seconds",
+  "desc_ar": "برومبت يكتب تعريفك المهني اللي تقوله في أي موقف بدون تلعثم.",
+  "desc_en": "Writes the professional intro you can deliver anywhere without stumbling.",
+  "tags_ar": ["تعريف", "شبكات", "مقابلات", "تواصل"],
+  "tags_en": ["intro", "networking", "interviews", "communication"],
+  "ar": `اكتبلي تعريف بنفسي في 30 ثانية أستخدمه في [الموقف: حدث شبكات / مقابلة / اجتماع عمل].
+المعلومات: [شغلك]، [أهم إنجاز]، [اللي بتعمله دلوقتي]، [اللي بتدور عليه].
+الشكل:
+1. إيه اللي بعمله في جملة واحدة بلا مصطلحات.
+2. دليل سريع (مشروع، رقم، عميل).
+3. الجملة اللي تفتح النقاش ("وبشتغل حاليًا على...").
+القواعد: جمل قصيرة، بدون "أنا شخص طموح"، وبدون سرد سيرتك كلها.
+اكتب 3 نسخ: رسمية، ودّية، ونسخة لموقف غير رسمي.
+ممنوع: مبالغة، أو كلام عام ينفع أي حد في مجالك.`,
+  "en": `Write me a thirty-second intro to use at [SITUATION: a networking event / an interview / a work meeting].
+Details: [your work], [your strongest achievement], [what you're doing now], [what you're looking for].
+Shape:
+1. What I do in one sentence, no jargon.
+2. Quick proof (a project, a number, a client).
+3. The line that opens a conversation ("right now I'm working on...").
+Rules: short sentences, no "I'm a passionate person", no full resume recital.
+Write three versions: formal, friendly, and one for a casual setting.
+Forbidden: exaggeration, or a line that fits anyone in my field.`
+},
+{
+  "id": "career-interview-presentation",
+  "section": "career",
+  "title_ar": "عرض تقديمي في مقابلة",
+  "title_en": "A presentation in an interview",
+  "desc_ar": "برومبت يجهّز عرض مقابلة من 10 دقايق يخليهم يفتكروك.",
+  "desc_en": "Prepares a ten-minute interview presentation they'll remember.",
+  "tags_ar": ["مقابلات", "عرض", "وظائف", "تحضير"],
+  "tags_en": ["interviews", "presentation", "jobs", "prep"],
+  "ar": `اتطلب مني عرض [المدة] في مقابلة لوظيفة [المسمى] عن [الموضوع: خطة 90 يوم / حل مشكلة / دراسة حالة].
+اعملي هيكل العرض:
+1. سلايد 1: المشكلة أو الفرصة في جملة واحدة.
+2. 3 سلايدات: تحليلي، وبعدها الحل، وبعدها إزاي هنقيس النجاح.
+3. سلايد أخير: أول 3 خطوات في أول 30 يوم.
+4. النص اللي أقوله في كل سلايد (مش النص اللي على السلايد).
+5. 5 أسئلة متوقعة بعد العرض وإزاي أجاوبها.
+6. إزاي أتعامل لو الوقت اتقص لـ5 دقايق.
+7. الحاجات اللي أتجنبها (شرايط كتير، إنجليزي معقد، ادعاء معرفة داخلية).
+ممنوع: عرض عام، أو حلول بدون أرقام، أو انتقاد الشركة الحالية.`,
+  "en": `I've been asked to present for [LENGTH] in an interview for [TITLE] about [TOPIC: a 90-day plan / a problem / a case study].
+Give me the structure:
+1. Slide 1: the problem or opportunity in one sentence.
+2. Three slides: my analysis, then the solution, then how we'd measure success.
+3. A final slide: the first three steps in the first 30 days.
+4. What I say on each slide (not the text on it).
+5. Five likely questions after the presentation and how to answer them.
+6. How to compress it if I get five minutes instead.
+7. What to avoid (too many bullets, complicated English, pretending to know internals).
+Forbidden: a generic deck, solutions with no numbers, or criticizing the current company.`
+},
+{
+  "id": "career-mentor",
+  "section": "career",
+  "title_ar": "طلب مرشد في مجالك",
+  "title_en": "Asking someone to mentor you",
+  "desc_ar": "برومبت يكتب رسالة طلب إرشاد تاخد رد مش تجاهل.",
+  "desc_en": "Writes a mentorship ask that gets an answer, not silence.",
+  "tags_ar": ["إرشاد", "شبكات", "رسائل", "تطوير"],
+  "tags_en": ["mentorship", "networking", "messages", "growth"],
+  "ar": `عايز أطلب من [شخص/نوع الشخص] في [المجال] إنه يبقى مرشد ليا.
+اكتبلي رسالة:
+1. مين أنا في سطر (بدون سيرة كاملة).
+2. ليه بختاره هو تحديدًا (حاجة عملها وقرأتها/شوفتها).
+3. الطلب محدد: جلسة 30 دقيقة مرة في الشهر لمدة 3 شهور، ولا سؤال واحد بس.
+4. إيه اللي هجيبه للجلسة (أسئلة، خطة، تحديثات) عشان وقته ما يضيعش.
+5. خاتمة قصيرة تسهل الرفض.
+كمان: اكتب رسالة متابعة لو مردش بعد أسبوعين، ورسالة شكر بعد أول جلسة.
+ممنوع: رسالة طويلة، أو طلب "أي نصيحة" بدون تحديد، أو إلحاح.`,
+  "en": `I want to ask [PERSON / TYPE OF PERSON] in [FIELD] to mentor me.
+Write the message:
+1. Who I am in one line (no full resume).
+2. Why them specifically (something they made that I read or saw).
+3. A specific ask: a 30-minute call monthly for three months, or just one question.
+4. What I'll bring to each session (questions, a plan, updates) so their time isn't wasted.
+5. A short close that makes declining easy.
+Also: a follow-up if there's no reply in two weeks, and a thank-you after the first session.
+Forbidden: a long message, asking for "any advice" with no specifics, or pestering.`
+},
+{
+  "id": "career-personal-brand",
+  "section": "career",
+  "title_ar": "حضور مهني متسق",
+  "title_en": "A consistent professional presence",
+  "desc_ar": "برومبت يوحّد شكلك المهني عبر لينكدإن والسيرة والبورتفوليو.",
+  "desc_en": "Makes your professional presence consistent across LinkedIn, resume and portfolio.",
+  "tags_ar": ["علامة شخصية", "لينكدإن", "سيرة", "بورتفوليو"],
+  "tags_en": ["personal brand", "linkedin", "resume", "portfolio"],
+  "ar": `عايز حضوري المهني يبقى متسق في [الأماكن: لينكدإن / السيرة / البورتفوليو / تويتر].
+اعملي:
+1. جملة واحدة تحدد تخصصي وقيمتي (تتكرر في كل مكان بصيغ مختلفة).
+2. 3 كلمات مفتاحية تظهر في كل بروفايل.
+3. تنسيق موحد: نفس الصورة، نفس العنوان، نفس النبذة القصيرة.
+4. إيه اللي يتغير حسب المنصة وإيه اللي ثابت.
+5. 5 منشورات أولى تبني نفس الصورة.
+6. إزاي أراجع حساباتي القديمة وأشيل اللي مش متسق.
+ممنوع: نبرة مختلفة في كل منصة، أو كلام عام زي "أحب التحديات".`,
+  "en": `I want a consistent professional presence across [PLACES: LinkedIn / resume / portfolio / X].
+Give me:
+1. One sentence defining my specialty and value (repeated everywhere in different phrasings).
+2. Three keywords that appear in every profile.
+3. Consistent presentation: same photo, same headline, same short bio.
+4. What changes per platform and what stays fixed.
+5. Five first posts that build the same picture.
+6. How to audit old accounts and remove what doesn't match.
+Forbidden: a different voice on each platform, or lines like "I love challenges".`
+},
+{
+  "id": "career-employment-contract",
+  "section": "career",
+  "title_ar": "مراجعة عقد عمل",
+  "title_en": "Reviewing an employment contract",
+  "desc_ar": "برومبت يقرأ عقد العمل ويطلّع البنود اللي محتاجة سؤال قبل التوقيع.",
+  "desc_en": "Reads an employment contract and surfaces the clauses worth questioning before signing.",
+  "tags_ar": ["عقود", "وظائف", "قانوني", "مراجعة"],
+  "tags_en": ["contracts", "jobs", "legal", "review"],
+  "ar": `هبعتلك عقد عمل، وعايز أفهمه قبل ما أوقّع.
+اعملي:
+1. ملخص في 8 نقاط: المسمى، الراتب، المدة، فترة الاختبار، ساعات العمل، الإجازات، الإشعار، السرية.
+2. البنود اللي محتاجة توضيح أو تفاوض، وليه.
+3. البنود اللي ممكن تقيّدني بعد ما أمشي (عدم منافسة، ملكية أعمال).
+4. الأسئلة اللي أسألها للشركة قبل التوقيع (5 أسئلة محددة).
+5. الحاجات اللي لازم تكون مكتوبة ومش موجودة.
+6. علامات إن العقد غير متوازن.
+مهم: ده فهم عام مش استشارة قانونية، وأي بند كبير راجعه مع محامي.
+ممنوع: تفسير بنود مش واضحة على إنها مؤكدة.`,
+  "en": `I'll send an employment contract and I want to understand it before signing.
+Give me:
+1. An eight-point summary: title, salary, term, probation, hours, leave, notice, confidentiality.
+2. Clauses that need clarification or negotiation, and why.
+3. Clauses that could restrict me after I leave (non-compete, IP ownership).
+4. Questions to ask the company before signing (five specific ones).
+5. What should be in writing and isn't.
+6. Signs the contract is one-sided.
+Important: this is general understanding, not legal advice; have a lawyer review anything major.
+Forbidden: presenting an unclear clause as settled.`
+}
+);
