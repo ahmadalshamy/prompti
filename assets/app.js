@@ -247,6 +247,122 @@
     toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 2000);
   }
 
+  /* ---------- فورم «اطلب برومبت» ---------- */
+  (function () {
+    var modal = document.getElementById("requestModal");
+    var openBtn = document.getElementById("requestBtn");
+    var form = document.getElementById("requestForm");
+    var doneBox = document.getElementById("reqDone");
+    var errBox = document.getElementById("reqError");
+    var submitBtn = document.getElementById("reqSubmit");
+    var promptField = document.getElementById("reqPrompt");
+    var detailsField = document.getElementById("reqDetails");
+    var emailField = document.getElementById("reqEmail");
+    var reqCfg = cfg.requestForm || {};
+    if (!modal || !openBtn || !form) return;
+
+    var lastFocus = null;
+    var busy = false;
+
+    function openModal() {
+      lastFocus = document.activeElement;
+      form.hidden = false;
+      doneBox.hidden = true;
+      errBox.hidden = true;
+      modal.hidden = false;
+      document.body.classList.add("modal-open");
+      setTimeout(function () { if (promptField) promptField.focus(); }, 50);
+    }
+
+    function closeModal() {
+      if (busy) return;
+      modal.hidden = true;
+      document.body.classList.remove("modal-open");
+      if (lastFocus && lastFocus.focus) { try { lastFocus.focus(); } catch (e) {} }
+    }
+
+    function showError(msg) {
+      errBox.textContent = msg;
+      errBox.hidden = false;
+    }
+
+    openBtn.addEventListener("click", openModal);
+
+    Array.prototype.forEach.call(modal.querySelectorAll("[data-close-request]"), function (el) {
+      el.addEventListener("click", closeModal);
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !modal.hidden) closeModal();
+    });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (busy) return;
+      errBox.hidden = true;
+
+      var prompt = (promptField.value || "").trim();
+      var details = (detailsField.value || "").trim();
+      var email = (emailField.value || "").trim();
+
+      if (prompt.length < 4) {
+        showError("اكتب البرومبت اللي محتاجه الأول.");
+        promptField.focus();
+        return;
+      }
+      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+        showError("الإيميل شكله مش مظبوط. صحّحه أو سيب الخانة فاضية.");
+        emailField.focus();
+        return;
+      }
+      if (!reqCfg.accessKey) {
+        showError("الفورم لسه مش متظبط. جرّب تاني بعد شوية.");
+        return;
+      }
+
+      var payload = {
+        access_key: reqCfg.accessKey,
+        subject: "طلب برومبت جديد من الموقع",
+        from_name: "مكتبة برومبتات",
+        "البرومبت المطلوب": prompt,
+        "تفاصيل إضافية": details || "-",
+        "إيميل للرد": email || "مش متاح"
+      };
+      if (email) payload.replyto = email;
+
+      busy = true;
+      submitBtn.disabled = true;
+      submitBtn.textContent = "بيتبعت…";
+
+      fetch(reqCfg.endpoint || "https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(payload)
+      })
+        .then(function (r) {
+          return r.json().then(function (d) { return { ok: r.ok, data: d }; });
+        })
+        .then(function (res) {
+          if (!res.ok || !res.data || res.data.success !== true) {
+            throw new Error((res.data && res.data.message) || "send failed");
+          }
+          form.reset();
+          form.hidden = true;
+          errBox.hidden = true;
+          doneBox.hidden = false;
+          showToast("وصل طلبك، شكراً!");
+        })
+        .catch(function () {
+          showError("مقدرتش أبعت الطلب دلوقتي. جرّب تاني بعد شوية.");
+        })
+        .then(function () {
+          busy = false;
+          submitBtn.disabled = false;
+          submitBtn.textContent = "ابعت الطلب";
+        });
+    });
+  })();
+
   /* ---------- العرض ---------- */
   function appendCards(list) {
     var frag = document.createDocumentFragment();

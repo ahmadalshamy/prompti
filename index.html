@@ -30,6 +30,12 @@
     </a>
     <nav class="nav-chips" id="navChips" aria-label="الأقسام"></nav>
     <span class="header-note" data-site-tagline>مكتبة برومبتات جاهزة</span>
+    <button class="btn-request" id="requestBtn" type="button" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 5v14M5 12h14"/>
+      </svg>
+      <span>اطلب برومبت</span>
+    </button>
   </div>
 </header>
 
@@ -77,6 +83,44 @@
     <span class="visits" id="visits" hidden>زيارات الصفحة <b id="visitCount">0</b></span>
   </div>
 </footer>
+
+<div class="modal" id="requestModal" hidden>
+  <div class="modal-backdrop" data-close-request></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="requestTitle">
+    <button class="modal-close" type="button" data-close-request aria-label="إغلاق">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <h2 id="requestTitle">اطلب برومبت</h2>
+    <p class="modal-sub">مش لاقي اللي بتدور عليه؟ اكتب اللي محتاجه، وأنا أضيفه للمكتبة.</p>
+
+    <form id="requestForm" novalidate>
+      <label class="field">
+        <span>البرومبت المطلوب</span>
+        <textarea id="reqPrompt" name="prompt_requested" rows="4" required placeholder="مثال: برومبت لكتابة وصف منتج لمتجر ملابس على إنستجرام"></textarea>
+      </label>
+      <label class="field">
+        <span>تفاصيل إضافية <em>(اختياري)</em></span>
+        <textarea id="reqDetails" name="extra_details" rows="3" placeholder="اللغة، الأسلوب، أمثلة، أي حاجة تساعد"></textarea>
+      </label>
+      <label class="field">
+        <span>إيميلك <em>(اختياري، لو عايز رد)</em></span>
+        <input id="reqEmail" name="reply_email" type="email" inputmode="email" autocomplete="email" dir="ltr" placeholder="name@example.com">
+      </label>
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="form-error" id="reqError" role="alert" hidden></p>
+      <button class="btn-submit" id="reqSubmit" type="submit">ابعت الطلب</button>
+      <p class="form-note">الطلب بيوصل لصاحب المكتبة على طول.</p>
+    </form>
+
+    <div class="form-done" id="reqDone" hidden>
+      <span class="ok" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4.5 4.5L19 7"/></svg>
+      </span>
+      <p>وصل طلبك، شكراً!<br>هنضيفه للمكتبة في أقرب وقت.</p>
+      <button class="btn-ghost" type="button" data-close-request>تمام</button>
+    </div>
+  </div>
+</div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
