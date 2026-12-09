@@ -415,5 +415,269 @@ Rules:
 - Keep the meaning and technical detail intact.
 Output: the cleaned text, then the five most important literal renderings you changed with the replacement.
 Finally: mark any sentence you are unsure about so I can check it against the source.`
+},
+{
+  "id": "writing-newsletter-issue",
+  "section": "writing",
+  "title_ar": "عدد نشرة بريدية كامل",
+  "title_en": "One full newsletter issue",
+  "desc_ar": "بناء عدد من فكرة واحدة: مقدمة، فقرة قيمة، وطلب واحد.",
+  "desc_en": "One issue from one idea: intro, value, one ask.",
+  "tags_ar": [
+    "نشرة",
+    "إيميل",
+    "محتوى",
+    "اشتراك"
+  ],
+  "tags_en": [
+    "newsletter",
+    "email",
+    "content",
+    "subscribers"
+  ],
+  "ar": "اكتب عدد نشرة بريدية لجمهور [الجمهور]، الفكرة الأساسية [الفكرة]، والهدف [الهدف].\nالهيكل:\n1. سطر الموضوع: 5 كلمات، ومش إعلاني.\n2. أول سطرين: سبب إن الرسالة دي تفتح، بدون «أهلاً بيكم في العدد الجديد».\n3. الفكرة الأساسية في 3 فقرات قصيرة، كل فقرة فكرة واحدة، وفيهم مثال أو موقف حقيقي.\n4. جزء عملي: خطوة واحدة يعملها القارئ بعد القراءة.\n5. خاتمة: سؤال واحد يرد عليه، أو دعوة واحدة.\nالقواعد: 400 كلمة كحد أقصى، بدون فقرات طويلة، وبدون كلام عن نفسك أكتر من سطرين، وكل رابط له وصف يقول إيه اللي جواه.\nالإخراج: العدد كامل + سطرين يتحطوا كـpreview في الإيميل + 3 عناوين بديلة.",
+  "en": "Write one newsletter issue for [AUDIENCE], the core idea is [IDEA], and the goal is [GOAL].\nStructure:\n1. Subject line: five words, not promotional.\n2. First two lines: a reason to open, without a welcome-to-this-issue opener.\n3. The core idea in three short paragraphs, one idea each, with a real example or moment.\n4. A practical part: one step the reader takes after reading.\n5. Closing: one question to reply to, or one ask.\nRules: 400 words max, no long paragraphs, no more than two lines about yourself, and every link has a description of what is inside.\nOutput: the full issue, a two-line preview text for the inbox, and three alternative subject lines."
+},
+{
+  "id": "writing-press-release",
+  "section": "writing",
+  "title_ar": "بيان صحفي",
+  "title_en": "A press release",
+  "desc_ar": "بيان بصيغة تقليدية، بس باللي يهم الصحفي مش باللي يهم الشركة.",
+  "desc_en": "A conventional release written for the journalist, not the company.",
+  "tags_ar": [
+    "بيان صحفي",
+    "إعلام",
+    "إطلاق",
+    "PR"
+  ],
+  "tags_en": [
+    "press release",
+    "media",
+    "launch",
+    "pr"
+  ],
+  "ar": "اكتب بيان صحفي عن [الخبر: إطلاق / شراكة / توسع / نتيجة].\nالبيانات: الشركة [الاسم]، بيعمل إيه، الحدث [التفاصيل]، التاريخ، المتحدث باسمها [الدور].\nالتكوين:\n1. عنوان: 10 كلمات كحد أقصى، الخبر نفسه مش اسم الشركة.\n2. سطر تحت العنوان: الحدث + المكان + التاريخ في سطر واحد.\n3. الفقرة الأولى: مين، عمل إيه، لمين، وامتى (20–30 كلمة).\n4. فقرة ثانية: التفاصيل اللي تهم القارئ (سعر، توفير، مكان، أرقام) بدون كلام تسويقي.\n5. اقتباس واحد من المتحدث، بجملة طبيعية مش شعار.\n6. عن الشركة: 3 أسطر بس.\n7. بيانات الاتصال وأي مادة صحفية متاحة.\nممنوع: «رائد»، «الأول من نوعه» من غير دليل، وعلامات تعجب.\nالإخراج: البيان كامل + نسخة قصيرة 100 كلمة للواتساب/الإيميل.",
+  "en": "Write a press release about [NEWS: launch / partnership / expansion / result].\nFacts: the company [NAME], what it does, the event [DETAILS], the date, and the spokesperson [ROLE].\nStructure:\n1. Headline: ten words max, about the news rather than the company name.\n2. Subhead: the event plus place and date in one line.\n3. First paragraph: who, did what, for whom, when (20–30 words).\n4. Second paragraph: the details a reader cares about (price, savings, location, numbers) with no marketing language.\n5. One quote from the spokesperson in a natural sentence, not a slogan.\n6. About the company: three lines only.\n7. Contact details and any press materials available.\nForbidden: leading, first of its kind without proof, exclamation marks.\nOutput: the full release plus a 100-word short version for WhatsApp or email."
+},
+{
+  "id": "writing-blog-outline",
+  "section": "writing",
+  "title_ar": "مخطط مقال قبل الكتابة",
+  "title_en": "An article outline before writing",
+  "desc_ar": "هيكل كامل بعنوان كل جزء واللي هيقول فيه، قبل ما تكتب سطر.",
+  "desc_en": "A full structure with each section's claim, before you write a line.",
+  "tags_ar": [
+    "مقال",
+    "مخطط",
+    "هيكل",
+    "تحرير"
+  ],
+  "tags_en": [
+    "article",
+    "outline",
+    "structure",
+    "editing"
+  ],
+  "ar": "عايز مقال عن [الموضوع] لجمهور [الجمهور]، والهدف [تعليم / إقناع / شرح / مقارنة].\nاعمل مخطط قبل الكتابة:\n1. الزاوية: جملة واحدة تقول إيه الجديد في المقال ده، مش نفس اللي مكتوب في أول نتيجة بحث.\n2. العنوان: 3 اختيارات، وكل واحد يوضح فايدة القارئ مش الموضوع بس.\n3. هيكل: من 5 لـ 8 أجزاء، لكل جزء عنوان + الجملة الأساسية اللي بيقولها + الدليل اللي هيدعمها (مثال، رقم، تجربة، مقارنة).\n4. الأجزاء اللي مش محتاجة: قولي إيه الحاجات المعتادة اللي المفروض متتكتبش هنا (مقدمة تاريخية، حشو، تعريفات بديهية).\n5. الخاتمة: إيه القرار أو الخطوة اللي القارئ يخرج بيها.\nالإخراج: المخطط + عدد الكلمات المقترح لكل جزء + قائمة 5 أسئلة القارئ عايز إجابة عليها في المقال ده.",
+  "en": "I want an article about [TOPIC] for [AUDIENCE], with the goal of [TEACH / PERSUADE / EXPLAIN / COMPARE].\nBuild an outline before any writing:\n1. Angle: one sentence saying what is new here, not the same as the first search result.\n2. Title: three options, each promising the reader a benefit rather than naming the topic.\n3. Structure: five to eight sections, each with a heading, the one claim it makes, and the evidence that supports it (example, number, experience, comparison).\n4. What to leave out: name the usual filler that should not appear here (historical intro, padding, obvious definitions).\n5. Ending: what decision or next step the reader leaves with.\nOutput: the outline, a suggested word count per section, and the five questions the reader wants answered in this article."
+},
+{
+  "id": "writing-two-audiences",
+  "section": "writing",
+  "title_ar": "نفس الرسالة لجمهورين مختلفين",
+  "title_en": "The same message for two audiences",
+  "desc_ar": "نسختين من نفس الخبر: واحدة للمتخصص وواحدة للمبتدئ.",
+  "desc_en": "Two versions of one update: one for experts, one for beginners.",
+  "tags_ar": [
+    "جمهور",
+    "تحرير",
+    "تكييف",
+    "رسالة"
+  ],
+  "tags_en": [
+    "audience",
+    "editing",
+    "adaptation",
+    "message"
+  ],
+  "ar": "عندي الرسالة دي:\n[الصق النص].\nاكتب منها نسختين:\n1. للمتخصص ([وصف الجمهور]): افترض إنه فاهم الأساسيات، فشيل التعريفات وركّز على التفاصيل والفرق والأرقام، واذكر أي افتراض تقني بدون شرحه.\n2. للمبتدئ ([وصف الجمهور]): اشرح أي مصطلح في نص الجملة، وابدأ بالنتيجة اللي بتهمه قبل التفاصيل، واستخدم مثال من حياته.\nالقواعد: نفس الحقائق في النسختين، مفيش معلومة تتحذف، ومفيش معلومة جديدة تتحط، والنسختين بنفس الطول التقريبي.\nالإخراج: النسختين، وبعدهم 3 أسطر بتوضح إيه اللي اتغير في كل نسخة وليه، وأي جزء في الأصل كان مبهم للجمهورين.",
+  "en": "Here is my message:\n[PASTE TEXT].\nWrite two versions:\n1. For an expert ([AUDIENCE DESCRIPTION]): assume they know the basics, so drop definitions and focus on detail, difference, and numbers, naming any technical assumption without explaining it.\n2. For a beginner ([AUDIENCE DESCRIPTION]): explain any term inside the sentence, lead with the result that matters to them before the detail, and use an example from their own life.\nRules: the same facts in both, nothing removed and nothing new added, and roughly the same length.\nOutput: both versions, then three lines on what changed in each and why, and which part of the original was unclear to both audiences."
+},
+{
+  "id": "writing-faq-from-messages",
+  "section": "writing",
+  "title_ar": "أسئلة شائعة من رسائل العملاء",
+  "title_en": "An FAQ from real customer messages",
+  "desc_ar": "يستخرج الأسئلة المتكررة من محادثات حقيقية ويكتب إجابات تستاهل النشر.",
+  "desc_en": "Mines recurring questions from real chats and answers them well.",
+  "tags_ar": [
+    "أسئلة شائعة",
+    "عملاء",
+    "دعم",
+    "محتوى"
+  ],
+  "tags_en": [
+    "faq",
+    "customers",
+    "support",
+    "content"
+  ],
+  "ar": "دي رسائل عملاء حقيقية عندي:\n[الصق الرسائل أو الملاحظات].\n1. استخرج الأسئلة المتكررة، واجمع الأسئلة اللي بتسأل نفس الحاجة بصيغ مختلفة تحت سؤال واحد.\n2. رتبهم حسب عدد المرات اللي اتسألوا فيها، وقولي كام مرة تقريباً لكل سؤال.\n3. اكتب لكل سؤال إجابة:\n- تبدأ بالجواب المباشر في أول جملة (أه/لأ/الرقم).\n- بعدها التفاصيل والاستثناءات.\n- بعدها إيه اللي يعمله لو حالته مختلفة.\n4. خلي كل إجابة 60 كلمة كحد أقصى، وبلغة العميل نفسه مش لغة الشركة.\nالإخراج: صفحة الأسئلة الشائعة كاملة + 5 أسئلة محتاجة قرار مني (سياسة مش واضحة) + قولي أي سؤال بيتكرر ومالوش إجابة في أي مكان.",
+  "en": "Here are real customer messages I have:\n[PASTE MESSAGES OR NOTES].\n1. Extract the recurring questions, and merge the ones asking the same thing in different words under one question.\n2. Order them by how often they came up, and give the rough count for each.\n3. Write an answer for each:\n- The direct answer in the first sentence (yes, no, the number).\n- Then the details and exceptions.\n- Then what to do if their case is different.\n4. Keep each answer to 60 words max, in the customer's language rather than company language.\nOutput: the full FAQ page, the five questions that need a decision from me because the policy is unclear, and any recurring question that has no answer anywhere."
+},
+{
+  "id": "writing-plain-terms",
+  "section": "writing",
+  "title_ar": "شروط العقد بكلام مفهوم",
+  "title_en": "Contract terms in plain words",
+  "desc_ar": "شرح للعميل بجملة واحدة لكل بند، بدون ما تغيّر المعنى القانوني.",
+  "desc_en": "A customer-facing summary of each clause, without changing its meaning.",
+  "tags_ar": [
+    "عقد",
+    "شروط",
+    "تبسيط",
+    "عميل"
+  ],
+  "tags_en": [
+    "contract",
+    "terms",
+    "plain language",
+    "client"
+  ],
+  "ar": "دي شروط/عقد عندي:\n[الصق النص].\nاعمل نسخة مفهومة للعميل:\n1. لكل بند: جملة واحدة تقول إيه اللي بيتغير على العميل عملياً، وجملة تانية للاستثناء لو موجود.\n2. الأرقام والمواعيد: اذكرها زي ما هي بالظبط (مدة، إشعار، رسوم) ومتحوّلهاش لكلام عام.\n3. الأجزاء اللي فيها التزام على العميل: علّمها بوضوح، ومتخليهاش تبان أسهل مما هي.\n4. الأجزاء الغامضة أو اللي فيها كلام قانوني مش واضح: اذكرها في قائمة منفصلة وقول إيه اللي محتاج توضيح من المحامي.\n5. حط سطر في الأول: دي نسخة توضيحية مش بديل عن النص القانوني.\nالإخراج: الجدول (بند / المعنى العملي / الالتزام) + قائمة الغامض + أهم 3 بنود لازم العميل يقراها بنفسه.",
+  "en": "Here are my terms or contract:\n[PASTE TEXT].\nProduce a customer-friendly version:\n1. For each clause: one sentence on what actually changes for the customer, plus a second sentence for any exception.\n2. Numbers and deadlines: state them exactly as written (durations, notice periods, fees) and do not soften them into generalities.\n3. Obligations on the customer: mark them clearly and do not make them sound easier than they are.\n4. Vague or unclear legal phrasing: list those separately and say what needs clarifying with a lawyer.\n5. Put one line at the top: this is a plain-language summary, not a replacement for the legal text.\nOutput: a table (clause / practical meaning / obligation), the unclear list, and the three clauses the customer must read themselves."
+},
+{
+  "id": "writing-followup-thanks",
+  "section": "writing",
+  "title_ar": "رسالة شكر ومتابعة بعد لقاء",
+  "title_en": "A thank-you and follow-up after a meeting",
+  "desc_ar": "رسالة قصيرة بتثبت إنك سمعت، وبتحدد الخطوة الجاية.",
+  "desc_en": "A short note that proves you listened and names the next step.",
+  "tags_ar": [
+    "متابعة",
+    "شكر",
+    "تواصل",
+    "اجتماع"
+  ],
+  "tags_en": [
+    "follow-up",
+    "thank you",
+    "communication",
+    "meeting"
+  ],
+  "ar": "اكتب رسالة متابعة بعد [اجتماع / مكالمة / مقابلة] مع [الاسم والدور].\nاللي اتكلمنا فيه: [النقاط].\nاللي أنا وافقت عليه: [التزاماتي].\nاللي هو وافق عليه: [التزاماته].\nالخطوة الجاية: [إيه وامتى ومين].\nالقواعد:\n- سطر واحد شكر محدد (اذكر حاجة قالها هو، مش شكر عام).\n- 3 نقاط قصيرة تلخّص المتفق عليه بلغتك، عشان لو فيه فهم غلط يبان.\n- سطر واضح بالخطوة الجاية والموعد.\n- 100 كلمة كحد أقصى، بدون مجاملات زيادة.\nاعطني نسختين: إيميل ورسالة واتساب قصيرة (3 أسطر).",
+  "en": "Write a follow-up message after [MEETING / CALL / INTERVIEW] with [NAME AND ROLE].\nWhat we discussed: [POINTS].\nWhat I committed to: [MY COMMITMENTS].\nWhat they committed to: [THEIR COMMITMENTS].\nNext step: [WHAT, WHEN, WHO].\nRules:\n- One line of specific thanks (mention something they actually said, not generic gratitude).\n- Three short bullets summarizing what was agreed in my words, so a misunderstanding shows up now.\n- One clear line with the next step and date.\n- 100 words max, no extra pleasantries.\nGive me two versions: an email and a three-line WhatsApp message."
+},
+{
+  "id": "writing-my-voice",
+  "section": "writing",
+  "title_ar": "اكتب بأسلوبي أنا",
+  "title_en": "Write in my own voice",
+  "desc_ar": "يستخرج أسلوبك من نصوصك ويكتب الجديد بنفس النبرة.",
+  "desc_en": "Extracts your style from your own writing and keeps it.",
+  "tags_ar": [
+    "أسلوب",
+    "نبرة",
+    "صوت",
+    "كتابة"
+  ],
+  "tags_en": [
+    "style",
+    "voice",
+    "tone",
+    "writing"
+  ],
+  "ar": "دي نصوص أنا كتبتها:\n[الصق 3–5 نماذج من كتاباتك].\n1. حلّل أسلوبي: طول الجملة، المفردات، استخدام العامية أو الفصحى، علامات الترقيم، إيقاع الفقرات، الحاجات اللي بتكررها، والحاجات اللي عمرك ما بتكتبها.\n2. اكتب قائمة بـ8 قواعد قصيرة تصف الأسلوب ده بشكل ينفع أطبقه أو أدّيه لحد تاني.\n3. اكتب النص الجديد ده بنفس الأسلوب: [الموضوع والمطلوب].\n4. علّم على أي جملة حسّيت إنها بعيدة عن أسلوبي وقولي ليه.\nممنوع: تقليد علامات أسلوب مش موجودة في نماذجي، أو تحويل النص لصوت واحد عام.\nالإخراج: التحليل + القواعد + النص + ملاحظاتك عليه.",
+  "en": "Here are texts I wrote myself:\n[PASTE 3–5 SAMPLES].\n1. Analyze my style: sentence length, vocabulary, colloquial versus formal, punctuation, paragraph rhythm, habits I repeat, and things I never write.\n2. Write a list of eight short rules that describe this style so I can apply it or hand it to someone else.\n3. Write the following in that style: [TOPIC AND WHAT IS NEEDED].\n4. Flag any sentence that drifts from my voice and say why.\nForbidden: inventing style markers that are not in my samples, or flattening the text into a generic voice.\nOutput: the analysis, the rules, the text, and your notes on it."
+},
+{
+  "id": "writing-intro-variants",
+  "section": "writing",
+  "title_ar": "خمس مقدمات لمقال",
+  "title_en": "Five openings for an article",
+  "desc_ar": "بدايات مختلفة تختار منها بدل المقدمة التقليدية.",
+  "desc_en": "Different openings to choose from instead of the usual intro.",
+  "tags_ar": [
+    "مقدمة",
+    "مقال",
+    "بداية",
+    "تحرير"
+  ],
+  "tags_en": [
+    "intro",
+    "article",
+    "opening",
+    "editing"
+  ],
+  "ar": "المقال عن [الموضوع]، والجمهور [الجمهور]، وأول جزء في المقال هيتكلم عن [الفكرة الأولى].\nاكتب 5 مقدمات مختلفة:\n1. موقف محدد بشخص وزمان ومكان (مش قصة عامة).\n2. سؤال بيلاحق القارئ في حياته اليومية.\n3. رقم أو مفارقة بتفاجئ، مع تفسيرها في سطرين.\n4. اعتراض القارئ بصوته، وبعدين ليه المقال هيرد عليه.\n5. جملة قصيرة قوية، وبعدها سياق في 3 سطور.\nالقواعد: كل مقدمة 60–90 كلمة، مفيش «في عالم اليوم» ولا «من المعروف أن»، وكل واحدة تنتهي بجملة تدفع للجزء اللي بعدها.\nالإخراج: المقدمات الخمس + أنهي واحدة تناسب المقال ده وليه في سطرين.",
+  "en": "The article is about [TOPIC] for [AUDIENCE], and the first section covers [FIRST IDEA].\nWrite five different openings:\n1. A specific scene with a person, time, and place (not a generic story).\n2. A question that follows the reader into their day.\n3. A surprising number or contradiction, explained in two lines.\n4. The reader's objection in their own voice, then why the article answers it.\n5. One strong short sentence, then context in three lines.\nRules: 60–90 words each, no in today's world or it is well known, and each ends on a line that pulls into the next section.\nOutput: the five openings plus which one suits this article and why, in two lines."
+},
+{
+  "id": "writing-fact-check",
+  "section": "writing",
+  "title_ar": "تدقيق أرقام ومصادر النص",
+  "title_en": "Fact-check a draft",
+  "desc_ar": "يفصل الحقائق عن الرأي ويعلّم الأرقام اللي محتاجة مصدر.",
+  "desc_en": "Separates fact from opinion and flags every number needing a source.",
+  "tags_ar": [
+    "تدقيق",
+    "مصادر",
+    "أرقام",
+    "تحرير"
+  ],
+  "tags_en": [
+    "fact check",
+    "sources",
+    "numbers",
+    "editing"
+  ],
+  "ar": "دي مسودة نص عندي:\n[الصق النص].\nراجعها كمدقق:\n1. اطلع كل جملة فيها ادعاء يقدر يتأكد أو يتكذب (رقم، تاريخ، اسم، إحصائية، دراسة، سياسة، سعر).\n2. لكل جملة: صنّفها (حقيقة / رأي / ادعاء يحتاج مصدر / مبالغة).\n3. الأرقام: قولي إيه اللي محتاج مصدر، وإيه اللي مش منطقي رياضياً أو متناقض مع رقم تاني في نفس النص.\n4. الاقتباسات: أي جملة منسوبة لشخص محتاج تأكيد إنه قالها باللفظ.\n5. الادعاءات اللي فيها كلمة «أول» أو «الأفضل» أو «الوحيد»: قولي إيه اللي يلزم لإثباتها.\nممنوع: تخترع مصدر أو رقم بديل. لو مش متأكد قول كده.\nالإخراج: جدول (الجملة / التصنيف / اللي محتاجه) + أهم 5 حاجات تتحقق قبل النشر + صياغة بديلة آمنة لكل ادعاء مش مثبت.",
+  "en": "Here is my draft:\n[PASTE TEXT].\nReview it as a fact-checker:\n1. Pull out every sentence with a claim that can be verified or falsified (number, date, name, statistic, study, policy, price).\n2. For each: classify it (fact / opinion / needs a source / exaggeration).\n3. Numbers: say which need a source, and which are mathematically implausible or contradict another number in the same text.\n4. Quotes: any line attributed to a person needs confirmation that they said it in those words.\n5. Claims using first, best, or only: say what would be required to prove them.\nForbidden: inventing a source or a replacement number. If unsure, say so.\nOutput: a table (sentence / classification / what it needs), the five checks to run before publishing, and a safe rewording for each unproven claim."
+},
+{
+  "id": "writing-ar-en-translate",
+  "section": "writing",
+  "title_ar": "ترجمة عربي وإنجليزي طبيعية",
+  "title_en": "Arabic to English and back, naturally",
+  "desc_ar": "ترجمة تحافظ على المعنى والنبرة بدل الترجمة الحرفية.",
+  "desc_en": "Translation that keeps meaning and tone instead of word order.",
+  "tags_ar": [
+    "ترجمة",
+    "عربي",
+    "إنجليزي",
+    "نبرة"
+  ],
+  "tags_en": [
+    "translation",
+    "arabic",
+    "english",
+    "tone"
+  ],
+  "ar": "اترجم النص ده من [العربي للإنجليزي / الإنجليزي للعربي]:\n[الصق النص].\nالجمهور: [الجمهور]. النبرة: [رسمية / ودودة / تسويقية / تقنية]. الغرض: [إيه اللي القارئ يعمله].\nالقواعد:\n- المعنى أولاً: لو الترجمة الحرفية هتبان غريبة، اكتب اللي معناه بالظبط بلغة طبيعية.\n- النبرة: حافظ على نفس درجة الرسمية، ولو النص الأصلي فيه عامية متحوّلهاش لفصحى جافة.\n- المصطلحات: وحّد كل مصطلح بكلمة واحدة، وقولي أي مصطلح تقني سيبته بالإنجليزي وليه.\n- الأسماء والأرقام والتواريخ: زي ما هي، واكتب التاريخ بالشكل المعتاد في اللغة الهدف.\n- الجمل الدينية أو الأمثال: ابحث عن المقابل اللي بيأدي نفس الوظيفة.\nالإخراج: الترجمة + 3 ملاحظات عن قرارات ترجمة مهمة + أي جزء في الأصل غامض ومحتاج توضيح مني.",
+  "en": "Translate this from [ARABIC TO ENGLISH / ENGLISH TO ARABIC]:\n[PASTE TEXT].\nAudience: [AUDIENCE]. Tone: [formal / friendly / marketing / technical]. Purpose: [what the reader should do].\nRules:\n- Meaning first: if a literal translation reads oddly, write what it actually means in natural language.\n- Tone: keep the same level of formality, and if the source uses casual speech, do not flatten it into stiff formal language.\n- Terms: one term per concept, and tell me which technical terms you kept in English and why.\n- Names, numbers, and dates: as they are, with dates in the target language's usual format.\n- Religious phrases or idioms: find the equivalent that does the same job.\nOutput: the translation, three notes on significant choices, and any part of the original that is ambiguous and needs my clarification."
+},
+{
+  "id": "writing-speech",
+  "section": "writing",
+  "title_ar": "كلمة قصيرة في مناسبة",
+  "title_en": "A short speech for an occasion",
+  "desc_ar": "كلمة 3 دقايق تُقال، مش مقال يُقرأ.",
+  "desc_en": "A three-minute speech to be said, not an essay to be read.",
+  "tags_ar": [
+    "كلمة",
+    "خطاب",
+    "مناسبة",
+    "إلقاء"
+  ],
+  "tags_en": [
+    "speech",
+    "talk",
+    "occasion",
+    "delivery"
+  ],
+  "ar": "اكتب كلمة مدتها 3 دقايق في [المناسبة: زفاف / تكريم / افتتاح / تخرج / تأبين]، المتكلم [دورك]، والحضور [مين].\nالمحتوى اللي لازم يظهر: [الاسم / القصة / الحاجة اللي عايز تتقال].\nالقواعد:\n- تُقال بالصوت، فكل جملة قصيرة وقابلة للنطق في نفس واحد.\n- افتتحة بموقف أو جملة محددة، مش «يسعدني أن أكون معكم اليوم».\n- فكرة واحدة أساسية بس، وباقي الكلمة بيدور حولها.\n- 2 لـ 3 لحظات إنسانية (قصة قصيرة، تفصيل صغير، ذكرى) بدل الكلام العام.\n- خاتمة في 3 جمل: الفكرة، الامتنان، والدعوة أو التمني.\n- علّم على الأماكن اللي تاخد وقفة أو تغيّر فيها النبرة.\nالإخراج: الكلمة كاملة (450 كلمة كحد أقصى) + ملاحظات إلقاء + نسخة مختصرة دقيقة واحدة لو الوقت اتقصّر.",
+  "en": "Write a three-minute speech for [OCCASION: wedding / award / opening / graduation / memorial], speaker is [YOUR ROLE], audience is [WHO].\nWhat must be in it: [NAME / STORY / WHAT YOU WANT SAID].\nRules:\n- It is spoken, so keep every sentence short and breathable.\n- Open on a specific moment or line, not it is my pleasure to be here today.\n- One main idea only; the rest of the speech circles it.\n- Two or three human moments (a short story, a small detail, a memory) instead of general sentiment.\n- Close in three sentences: the idea, the thanks, and a wish or call.\n- Mark where to pause or shift tone.\nOutput: the full speech (450 words max), delivery notes, and a one-minute version in case time gets cut."
 }
 );

@@ -331,5 +331,269 @@ Deliver:
 4. No financial incentive for a review, and no asking for a specific star rating.
 5. When to send it (day and hour) so it feels natural.
 Finally: a very short WhatsApp version, and one line on why a useful review matters more than star count.`
+},
+{
+  "id": "commerce-size-guide",
+  "section": "commerce",
+  "title_ar": "دليل مقاسات يقلل الاستبدال",
+  "title_en": "A size guide that cuts returns",
+  "desc_ar": "جدول مقاسات وكلام يخلي العميل يختار صح من أول مرة.",
+  "desc_en": "A size table and wording that helps the customer pick right once.",
+  "tags_ar": [
+    "مقاسات",
+    "ملابس",
+    "إرجاع",
+    "متجر"
+  ],
+  "tags_en": [
+    "sizes",
+    "clothing",
+    "returns",
+    "store"
+  ],
+  "ar": "ببيع [نوع المنتج] ومشكلة المقاسات عندي إن [المشكلة: استبدال كتير / أسئلة كتير / مقاسات مختلفة من موردين].\nاعمل دليل مقاسات:\n1. الجدول: الأعمدة اللي محتاجة (المقاس، الصدر/الوسط/الطول بالسنتيمتر، ومحيط الكتف لو مهم)، وقولي إزاي تتأكد من الأرقام قبل النشر.\n2. طريقة القياس: 3 خطوات بسيطة للعميل يقيس بيها نفسه (فين يحط الشريط بالظبط)، ونصيحة عن الفرق بين القياس على الجسم والقياس على الهدوم.\n3. التوصية: لكل نوع جسم أو حالة (طويل، عريض شوية، بين مقاسين) — أنهي مقاس يختار وليه.\n4. الملابس الضيقة: تحذير واضح لو المنتج بيجي أصغر من المقاس، وقولي إزاي تتكتب بدون ما تخوف العميل.\n5. جدول الموردين: لو المقاسات بتختلف بين الموديلات، إزاي توضح ده في صفحة المنتج.\n6. الأسئلة: 5 أسئلة شائعة عن المقاسات بإجاباتها.\nالإخراج: الدليل كامل + نسخة مختصرة تحطها في صفحة المنتج + رسالة رد جاهزة على «أنا بين مقاسين، آخد إيه؟».",
+  "en": "I sell [PRODUCT TYPE] and my size problem is [TOO MANY EXCHANGES / TOO MANY QUESTIONS / DIFFERENT SIZES FROM SUPPLIERS].\nBuild a size guide:\n1. The table: the columns needed (size, chest or waist, length in cm, shoulder if relevant), and how to confirm the numbers before publishing.\n2. How to measure: three simple steps for the customer (exactly where the tape goes), and the difference between body measurements and garment measurements.\n3. Recommendation: for each body type or case (tall, broader, between sizes), which size to pick and why.\n4. Runs small: a clear warning if the item runs small, worded so it does not scare the customer away.\n5. Supplier variation: if sizing differs between models, how to show that on the product page.\n6. Questions: five common size questions with answers.\nOutput: the full guide, a short version for the product page, and a ready reply to I am between two sizes, which one?"
+},
+{
+  "id": "commerce-order-status",
+  "section": "commerce",
+  "title_ar": "رد على «فين أوردري»",
+  "title_en": "Reply to where is my order",
+  "desc_ar": "رد بيقول الحقيقة والموعد، وبيقلل الرسائل المتكررة.",
+  "desc_en": "A reply with the real status and date that cuts repeat messages.",
+  "tags_ar": [
+    "طلبات",
+    "شحن",
+    "خدمة عملاء",
+    "متابعة"
+  ],
+  "tags_en": [
+    "orders",
+    "shipping",
+    "support",
+    "follow-up"
+  ],
+  "ar": "العميل بيسأل عن أوردر متأخر: [تفاصيل الحالة: اتطلب امتى، اتبعت امتى، شركة الشحن، آخر تحديث].\n1. الرد: أول سطر يقول الحالة الحقيقية بدون لف، وبعده الموعد الجديد المتوقع (بتاريخ محدد، مش «قريباً»).\n2. المسؤولية: لو التأخير مننا، قول كده بوضوح؛ لو من شركة الشحن، قول كده بدون ما ترمي المسؤولية بالكامل.\n3. الخطوة: إيه اللي أنت بتعمله دلوقتي (تتبع، استفسار عند الشحن، بديل)، وإمتى هيرد عليه تاني.\n4. الخيارات: لو التأخير طويل، اعرض خيارين (استمرار بخصم بسيط / إلغاء واسترجاع) بشرط تكون قادر فعلاً على الاتنين.\n5. التوقعات: موعد محدد للرد الجاي، والتزام بيه.\n6. الوقاية: نص رسالة تأكيد الطلب اللي تقلل السؤال ده من الأول (بيقول إمتى يشحن، وإمتى يوصل، وإزاي يتتبع).\nممنوع: وعود بمواعيد مش متأكد منها، ولوم العميل.\nالإخراج: الرد كامل + نسخة واتساب قصيرة + رسالة تحديث لو الشحنة اتأخرت تاني.",
+  "en": "The customer is asking about a delayed order: [DETAILS: ORDERED WHEN, SHIPPED WHEN, CARRIER, LAST UPDATE].\n1. Reply: the first line states the real status plainly, then the new expected date (a specific date, not soon).\n2. Responsibility: if the delay is ours, say so clearly; if it is the carrier's, say that without dumping all blame.\n3. Action: what you are doing right now (tracking, a carrier inquiry, a replacement), and when they hear from you again.\n4. Options: for a long delay, offer two (continue with a small discount, or cancel and refund), only if you can truly do both.\n5. Expectation: a specific date for the next update, and keep it.\n6. Prevention: the wording of the order confirmation that reduces this question (ships when, arrives when, how to track).\nForbidden: promising dates you are unsure of, and blaming the customer.\nOutput: the full reply, a short WhatsApp version, and an update message if the shipment slips again."
+},
+{
+  "id": "commerce-whatsapp-catalog",
+  "section": "commerce",
+  "title_ar": "كتالوج واتساب مختصر",
+  "title_en": "A WhatsApp catalog",
+  "desc_ar": "وصف منتج في 3 أسطر ينفع للكتالوج وللرسالة، بلا حشو.",
+  "desc_en": "A three-line product blurb for the catalog and the chat, no filler.",
+  "tags_ar": [
+    "واتساب",
+    "كتالوج",
+    "منتج",
+    "وصف"
+  ],
+  "tags_en": [
+    "whatsapp",
+    "catalog",
+    "product",
+    "description"
+  ],
+  "ar": "عندي [عدد] منتج، وعايز أعمل كتالوج واتساب للعميل اللي بيسأل «عندك إيه؟».\nلكل منتج اكتب:\n1. سطر واحد: اسم المنتج + أهم فايدة (مش أهم مواصفة).\n2. سطر تاني: المقاس أو الكمية أو المكون الأساسي — الحاجة اللي بتفرق في القرار.\n3. سطر تالت: السعر + إيه اللي بياخده (الكمية/العلبة/الضمان).\n4. كلمة واحدة تصنيف للبحث في الكتالوج (زي: عناية، هدايا، مطبخ).\n5. صورة: إيه اللي لازم يبان في الصورة لهذا المنتج بالظبط.\nالقواعد: مفيش كلام تسويقي («جودة عالية»)، مفيش إيموجي أكتر من واحد في السطر، وكل رسالة تقف في 60 كلمة.\nالإخراج: الكتالوج كامل بصيغة تنسخها في واتساب + رسالة تعريف بالكتالوج + 3 قوالب رد على الأسئلة المتكررة (السعر، التوصيل، المقاس).",
+  "en": "I have [NUMBER] products and want a WhatsApp catalog for the customer who asks what do you have.\nFor each product write:\n1. One line: product name plus the main benefit (not the main spec).\n2. Second line: size, quantity, or the key ingredient, the thing that decides the purchase.\n3. Third line: price plus what they get (quantity, box, warranty).\n4. One classification word for searching the catalog (like care, gifts, kitchen).\n5. Image: exactly what must be visible for this product.\nRules: no marketing talk (high quality), no more than one emoji per line, and each message under 60 words.\nOutput: the full catalog in a WhatsApp-ready format, an intro message for the catalog, and three reply templates (price, delivery, size)."
+},
+{
+  "id": "commerce-preorder",
+  "section": "commerce",
+  "title_ar": "بيع بالطلب المسبق",
+  "title_en": "Selling on preorder",
+  "desc_ar": "شروط واضحة للطلب المسبق تحمي المتجر والعميل.",
+  "desc_en": "Clear preorder terms that protect the store and the buyer.",
+  "tags_ar": [
+    "طلب مسبق",
+    "إطلاق",
+    "شروط",
+    "متجر"
+  ],
+  "tags_en": [
+    "preorder",
+    "launch",
+    "terms",
+    "store"
+  ],
+  "ar": "هنفتح طلب مسبق لمنتج [الاسم]، والتسليم هيبدأ [التاريخ]، والكمية المتاحة [العدد].\nاكتب:\n1. صفحة الطلب المسبق: إيه اللي بيتحجز، إمتى يتسلم بالظبط، وإيه اللي يحصل لو التأخير حصل.\n2. الشروط: هل الدفع كامل ولا عربون؟ هل السعر ثابت ولا ممكن يتغير؟ إمتى يحق للعميل يلغي ويسترد؟ (اكتبها كقواعد واضحة).\n3. نص فوق زرار الشراء في 3 أسطر: إنه طلب مسبق، تاريخ التسليم، وإيه اللي لو اتأخر.\n4. رسالة تأكيد الطلب: بتعيد تأكيد التاريخ، وتقول إزاي يتابع، وإيه اللي يحصل لو حصل تأخير.\n5. رسالة التأخير: لو التسليم اتأخر، نص يوضح السبب، التاريخ الجديد، وحق العميل في الاسترداد.\n6. الحماية: إيه اللي لازم يكون جاهز قبل ما تاخد فلوس (شريك تصنيع، تاريخ مؤكد، سياسة استرداد).\nالإخراج: النصوص الستة + قائمة المخاطر اللي ممكن تخليك ملزم بحاجة مش قادر عليها + نسخة قصيرة للسوشيال.",
+  "en": "We are opening a preorder for [PRODUCT], delivery starts [DATE], with [QUANTITY] available.\nWrite:\n1. The preorder page: what is being reserved, exactly when it ships, and what happens if it is delayed.\n2. Terms: full payment or deposit? Is the price locked? When may the customer cancel and get a refund? Write these as clear rules.\n3. A three-line note above the buy button: this is a preorder, the delivery date, and what happens if it slips.\n4. Order confirmation: restates the date, says how to follow up, and what happens on a delay.\n5. Delay message: the reason, the new date, and the customer's right to a refund.\n6. Protection: what must be in place before taking money (a manufacturer, a confirmed date, a refund policy).\nOutput: the six texts, a list of the risks that could leave you obligated to something you cannot deliver, and a short social version."
+},
+{
+  "id": "commerce-out-of-stock",
+  "section": "commerce",
+  "title_ar": "رد لما المنتج يخلص",
+  "title_en": "When the item is out of stock",
+  "desc_ar": "تحوّل الرفض لطلب مسبق بدل ما تخسر العميل.",
+  "desc_en": "Turns a no into a waitlist instead of losing the customer.",
+  "tags_ar": [
+    "مخزون",
+    "قائمة انتظار",
+    "بدائل",
+    "متجر"
+  ],
+  "tags_en": [
+    "stock",
+    "waitlist",
+    "alternatives",
+    "store"
+  ],
+  "ar": "المنتج [الاسم] خلص من المخزون، والعميل بيسأل عنه.\nاكتب رد:\n1. أول سطر: إنه خلص فعلاً، والموعد المتوقع للتوفر (لو معروف ومؤكد، وإلا متقولش تاريخ).\n2. البديل: بديلين حقيقيين متوفرين (منتج تاني بنفس الفايدة، أو مقاس/لون مختلف)، مع فرق واحد واضح لكل بديل.\n3. قائمة الانتظار: إزاي العميل يسجل، وإيه اللي هيوصله (رسالة واحدة بس لما يتوفر، مش سلسلة تسويق).\n4. لو الكمية جاية قليلة: قول كده بصراحة، واقترح الحجز لو النظام بيسمح.\n5. الحفاظ على العلاقة: مفيش «للأسف غير متوفر» وينتهي الرد.\nالإخراج: الرد كامل + نص رسالة قائمة الانتظار + نص إشعار التوفر + نسخة لصفحة المنتج توضح حالة المخزون.",
+  "en": "[PRODUCT] is out of stock and the customer is asking about it.\nWrite the reply:\n1. First line: it is genuinely out, and the expected restock date (only if known and confirmed, otherwise no date).\n2. Alternative: two real in-stock options (a different product with the same benefit, or another size or color), with one clear difference each.\n3. Waitlist: how to sign up, and what they get (one message when it lands, not a marketing sequence).\n4. Low incoming quantity: say so plainly and offer a reservation if the system allows.\n5. Keep the relationship: no sorry it is unavailable and nothing else.\nOutput: the full reply, the waitlist message, the restock notification, and product-page wording showing stock status."
+},
+{
+  "id": "commerce-cod-followup",
+  "section": "commerce",
+  "title_ar": "متابعة طلبات الدفع عند الاستلام",
+  "title_en": "Following up on cash-on-delivery orders",
+  "desc_ar": "تأكيد الطلب قبل الشحن، وتقليل المرتجعات والرفض.",
+  "desc_en": "Confirm before shipping and cut refusals and returns.",
+  "tags_ar": [
+    "دفع عند الاستلام",
+    "شحن",
+    "تأكيد",
+    "متجر"
+  ],
+  "tags_en": [
+    "cod",
+    "shipping",
+    "confirmation",
+    "store"
+  ],
+  "ar": "ببيع بالدفع عند الاستلام، ونسبة الرفض عند التوصيل [النسبة].\nاعمل نظام متابعة:\n1. رسالة تأكيد قبل الشحن: 4 أسطر بتأكد المنتج والمقاس والعنوان والسعر الإجمالي، وبتطلب رد بـ«تأكيد» أو «تعديل».\n2. رسالة الشحن: رقم التتبع، الموعد المتوقع، وإيه اللي محتاج يكون معاه (المبلغ بالظبط، رقم للتواصل).\n3. رسالة قبل التوصيل بيوم: تذكير بسيط، وتأكيد إن حد موجود.\n4. لو العميل مردش على التأكيد: محاولة تانية بموعد، وبعدها إلغاء الطلب باحترام وبدون لوم.\n5. تقليل الرفض: 5 أسباب شائعة للرفض (السعر، المقاس، التوقع مختلف، التأخير، إنه اتغير رأيه) وإزاي تمنع كل واحد منهم من الأول.\n6. الممنوع: مكالمات كتير، رسائل تهديد، أو إرسال طلب غير مؤكد عشان «نجرب». \nالإخراج: الرسائل الأربعة + سيناريو القرار (إمتى تشحن وإمتى تلغي) + جدول يوضح النسبة المتوقعة بعد التطبيق.",
+  "en": "I sell cash on delivery and my refusal rate on delivery is [PERCENT].\nBuild a follow-up system:\n1. Pre-ship confirmation: four lines confirming product, size, address, and total, asking for a reply of confirm or change.\n2. Shipping message: tracking number, expected date, and what they need on hand (the exact amount, a reachable number).\n3. Day-before message: a light reminder and a check that someone will be there.\n4. No reply to confirmation: one more attempt with a time, then cancel politely with no blame.\n5. Cutting refusals: five common reasons (price, size, different expectation, delay, changed their mind) and how to prevent each up front.\n6. Forbidden: too many calls, threatening messages, or shipping unconfirmed orders just to try.\nOutput: the four messages, the decision rule (when to ship, when to cancel), and the expected rate after applying it."
+},
+{
+  "id": "commerce-warranty",
+  "section": "commerce",
+  "title_ar": "سياسة ضمان مفهومة",
+  "title_en": "A warranty policy people understand",
+  "desc_ar": "إيه اللي مغطى وإيه اللي لأ، وإزاي يطالب، في صفحة واحدة.",
+  "desc_en": "What is covered, what is not, and how to claim, on one page.",
+  "tags_ar": [
+    "ضمان",
+    "سياسة",
+    "خدمة بعد البيع",
+    "متجر"
+  ],
+  "tags_en": [
+    "warranty",
+    "policy",
+    "after-sales",
+    "store"
+  ],
+  "ar": "عندي متجر [نوع المنتجات]، وعايز سياسة ضمان.\n1. المدة: كام شهر/سنة، ومن إمتى تبدأ (من الشراء ولا من الاستلام)، وهل بتتجدد مع الاستبدال.\n2. المغطى: قائمة واضحة (عيوب تصنيع، مكون تالف من غير سبب)، مع أمثلة عملية لكل حالة.\n3. غير المغطى: استخدام خاطئ، تلف من السقوط، إصلاح عند حد تاني، الاستهلاك الطبيعي — بصياغة مفهومة مش قانونية.\n4. المطلوب للضمان: إيه اللي العميل يقدمه (فاتورة، صورة، رقم طلب)، وإزاي يقدمه (نموذج، واتساب، فرع).\n5. الخطوات: من الطلب للقرار في كام يوم، ومين بيفحص، وإيه الخيارات (إصلاح، استبدال، استرداد) وامتى كل واحد.\n6. الاستثناءات الزمنية: بعد كام يوم يتحول من استبدال لإصلاح، وبعد كام يوم يخلص الضمان.\nالإخراج: السياسة كاملة + نسخة مختصرة (5 نقاط) تحطها في صفحة المنتج + رسالة رد جاهزة على «هل في ضمان؟».",
+  "en": "I have a [PRODUCT TYPE] store and want a warranty policy.\n1. Period: how many months or years, when it starts (purchase or delivery), and whether it renews on replacement.\n2. Covered: a clear list (manufacturing defects, a part failing with no cause), with a practical example per case.\n3. Not covered: misuse, drop damage, repair elsewhere, normal wear, worded plainly rather than legally.\n4. What to provide: invoice, photo, order number, and how to submit (form, WhatsApp, branch).\n5. Steps: from claim to decision in how many days, who inspects, and the options (repair, replace, refund) with when each applies.\n6. Time limits: after how many days replacement becomes repair, and when coverage ends.\nOutput: the full policy, a five-point short version for the product page, and a ready reply to is there a warranty?"
+},
+{
+  "id": "commerce-loyalty",
+  "section": "commerce",
+  "title_ar": "برنامج نقاط للعملاء",
+  "title_en": "A points program for regulars",
+  "desc_ar": "نقاط بسيطة ومكافأة مفهومة، بتخلي العميل يرجع بدون خصم دائم.",
+  "desc_en": "Simple points and a clear reward that brings people back without a permanent discount.",
+  "tags_ar": [
+    "ولاء",
+    "نقاط",
+    "عملاء",
+    "مكافأة"
+  ],
+  "tags_en": [
+    "loyalty",
+    "points",
+    "customers",
+    "reward"
+  ],
+  "ar": "عندي متجر [النوع]، متوسط الطلب [المبلغ]، والهامش [النسبة]. اعمل برنامج نقاط.\n1. القاعدة: كام نقطة لكل [مبلغ]، وقيمة النقطة، بحيث التكلفة تفضل أقل من [نسبة] من الهامش — احسبها بأرقام.\n2. المكافأة: إيه اللي العميل ياخده (خصم، منتج صغير، شحن مجاني، خدمة)، وقولي أنهي واحد تكلفته أقل وإحساسه أكبر.\n3. المستويات: هل محتاج مستويات؟ لو أيوة، 3 بس، وكل مستوى: الشرط، الميزة، وكم عميل هيدخل فيه تقريباً.\n4. الشروط: مدة صلاحية النقاط، هل تنفع مع العروض التانية، وإيه اللي يحصل لو رجع طلب.\n5. التواصل: إمتى تقول للعميل رصيده (بعد الشراء، في عيد ميلاده، لما يقرب من مكافأة)، ورسالة لكل حالة.\n6. القياس: مؤشرين بس (نسبة التكرار، متوسط قيمة الطلب)، وإزاي تعرف إن البرنامج مش بيخسرك فلوس.\nالإخراج: البرنامج كامل + حساب التكلفة + 3 رسائل جاهزة + متى توقف البرنامج لو مش نافع.",
+  "en": "I have a [TYPE] store, average order [AMOUNT], margin [PERCENT]. Build a points program.\n1. The rule: points per [AMOUNT] and the value of a point, keeping the cost under [PERCENT] of margin, with the numbers worked out.\n2. The reward: what they get (a discount, a small product, free shipping, a service), and which costs least while feeling biggest.\n3. Tiers: do we need them? If yes, three only, each with the condition, the benefit, and roughly how many customers land in it.\n4. Terms: points expiry, whether they stack with other offers, and what happens on a return.\n5. Communication: when to tell the customer their balance (after purchase, on their birthday, near a reward), with a message for each.\n6. Measurement: two metrics only (repeat rate, average order value), and how to tell the program is not losing money.\nOutput: the full program, the cost math, three ready messages, and when to shut it down if it does not work."
+},
+{
+  "id": "commerce-wholesale-quote",
+  "section": "commerce",
+  "title_ar": "عرض سعر بالجملة",
+  "title_en": "A wholesale quote",
+  "desc_ar": "سعر بالكمية وشروط واضحة، بدل رد عائم على طلب الجملة.",
+  "desc_en": "Tiered pricing and clear terms instead of a vague bulk reply.",
+  "tags_ar": [
+    "جملة",
+    "عرض سعر",
+    "B2B",
+    "تسعير"
+  ],
+  "tags_en": [
+    "wholesale",
+    "quote",
+    "b2b",
+    "pricing"
+  ],
+  "ar": "عميل بيطلب [المنتج] بكمية كبيرة. سعر التجزئة [السعر]، وسعر التكلفة [التكلفة].\nاعمل عرض سعر:\n1. الشرائح: 3 شرائح كمية بأسعار مختلفة، بحيث السعر يقل مع الكمية لكن يفضل فوق التكلفة بـ[نسبة] على الأقل — احسبها.\n2. الشروط: أقل كمية، مدة صلاحية العرض، طريقة الدفع (مقدم/عند التسليم/تحويل)، ومدة التسليم من تاريخ الدفع.\n3. اللي مش داخل السعر: التوصيل، التركيب، التغليف الخاص، الضرائب — اذكرها بوضوح.\n4. المرونة: إيه اللي ممكن يتفاوض عليه (سعر، مدة دفع، كمية) وإيه اللي ثابت، عشان تعرف تقف فين.\n5. النص: عرض سعر مكتوب في صفحة واحدة (مقدمة، الشرائح، الشروط، الخطوة الجاية).\n6. الحدود: إمتى تقول لأ (كمية أقل من التكلفة، عميل بيسأل عن حاجات بره نطاقك).\nالإخراج: العرض + حساب الربح لكل شريحة + رسالة إيميل مختصرة + رد جاهز لو طلب خصم أكتر.",
+  "en": "A customer wants [PRODUCT] in a large quantity. Retail price is [PRICE], cost is [COST].\nBuild a quote:\n1. Tiers: three quantity tiers at different prices, with price falling as quantity rises but staying at least [PERCENT] above cost, worked out.\n2. Terms: minimum quantity, quote validity, payment terms (deposit / on delivery / transfer), and lead time from payment.\n3. Not included: delivery, installation, custom packaging, taxes, all stated plainly.\n4. Room to move: what can be negotiated (price, payment terms, quantity) and what is fixed, so you know where to stand.\n5. The document: a one-page quote (intro, tiers, terms, next step).\n6. Limits: when to say no (quantity below cost, a buyer asking for things outside your scope).\nOutput: the quote, the profit per tier, a short email version, and a ready reply if they push for more discount."
+},
+{
+  "id": "commerce-supplier-inquiry",
+  "section": "commerce",
+  "title_ar": "استفسار لمورد",
+  "title_en": "A supplier inquiry",
+  "desc_ar": "رسالة تجيب سعر وموعد وشروط من غير 10 إيميلات متبادلة.",
+  "desc_en": "A message that gets price, timing, and terms without ten emails.",
+  "tags_ar": [
+    "موردين",
+    "شراء",
+    "استفسار",
+    "B2B"
+  ],
+  "tags_en": [
+    "suppliers",
+    "sourcing",
+    "inquiry",
+    "b2b"
+  ],
+  "ar": "محتاج أشتري [المنتج] بكمية [العدد] شهرياً، من موردين في [السوق/البلد].\nاكتب رسالة استفسار أولى:\n1. التعريف في سطر واحد: أنا مين، ببيع إيه، وحجم الطلب المتوقع (بالأرقام).\n2. المطلوب: المواصفات بدقة (المقاس، المادة، اللون، التغليف)، الكمية للطلب الأول والكمية الشهرية.\n3. الشروط اللي محتاج أعرفها في أول رد: سعر الكمية، أقل كمية، مدة الإنتاج، شروط الدفع، تكلفة الشحن، وهل ممكن عينة.\n4. العينة: إزاي تطلب عينة، وكام تدفع فيها، وكم تستغرق.\n5. المصداقية: سؤالين يبينوا إنهم موردين حقيقيين (عملاء سابقين، شهادات، مصنع ولا وسيط).\n6. الممنوع: رسالة طويلة، أو طلب سعر من غير مواصفات واضحة.\nالإخراج: الرسالة كاملة + جدول مقارنة للموردين (السعر، المدة، الشروط) + 5 أسئلة أسألها بعد الرد الأول + علامات المورد المشبوه.",
+  "en": "I need to buy [PRODUCT] at [QUANTITY] per month from suppliers in [MARKET / COUNTRY].\nWrite a first inquiry:\n1. One line of introduction: who I am, what I sell, and the expected order volume, in numbers.\n2. The ask: exact specs (size, material, color, packaging), first order quantity, and monthly quantity.\n3. What I need in the first reply: unit price at volume, minimum order, production time, payment terms, shipping cost, and whether samples are possible.\n4. Sample: how to request one, what it costs, and how long it takes.\n5. Credibility: two questions that show whether they are real (past clients, certificates, factory or middleman).\n6. Forbidden: a long message, or asking for a price without clear specs.\nOutput: the full message, a supplier comparison table (price, lead time, terms), five questions to ask after the first reply, and the signs of a questionable supplier."
+},
+{
+  "id": "commerce-photo-brief",
+  "section": "commerce",
+  "title_ar": "بريف صور منتجات للمصور",
+  "title_en": "A product photo brief for a photographer",
+  "desc_ar": "قائمة اللقطات المطلوبة والستايل، عشان تستلم صور جاهزة للمتجر.",
+  "desc_en": "The shot list and style, so what comes back is ready for the store.",
+  "tags_ar": [
+    "صور منتجات",
+    "بريف",
+    "مصور",
+    "متجر"
+  ],
+  "tags_en": [
+    "product photos",
+    "brief",
+    "photographer",
+    "store"
+  ],
+  "ar": "عايز بريف تصوير لـ[عدد] منتج من [الفئة]، والصور هتستخدم في [الموقع / إنستجرام / إعلانات].\n1. قائمة اللقطات لكل منتج: أمامية، خلفية، تفصيل، مع الاستخدام، ولقطة جماعية — وحدد أنهي لقطات أساسية وأنهي إضافية.\n2. الستايل: خلفية (لون/مادة)، الإضاءة (ناعمة/قوية، اتجاه)، الظل (طبيعي/بدون)، ومزاج الصور.\n3. المقاسات: لكل لقطة النسبة (1:1، 4:5، 16:9) والدقة، ومساحة التنفس حوالين المنتج.\n4. التفاصيل اللي لازم تبان: النص المطبوع، الخياطة، الملمس، أو اللون الحقيقي — قولي لكل منتج إيه اللي مينفعش يطلع غلط.\n5. اللي ممنوع: تعديل شكل المنتج، فلتر يغيّر اللون، إضافة عناصر مش موجودة.\n6. التسليم: عدد الصور، صيغة الملفات، الأسماء، وموعد التسليم، ومراجعة واحدة بس قبل التسليم النهائي.\nالإخراج: البريف كامل + جدول لقطات قابل للطباعة + نموذج موافقة على الستايل قبل التصوير.",
+  "en": "I need a photo brief for [NUMBER] products in [CATEGORY], to be used on [WEBSITE / INSTAGRAM / ADS].\n1. Shot list per product: front, back, detail, in use, and group shot, marking which are essential and which are extra.\n2. Style: background (color or material), lighting (soft or hard, direction), shadow (natural or none), and the mood.\n3. Sizes: per shot, the ratio (1:1, 4:5, 16:9) and resolution, plus the breathing room around the product.\n4. Details that must show: printed text, stitching, texture, or true color, with what must not go wrong per product.\n5. Forbidden: reshaping the product, a filter that shifts color, adding elements that are not there.\n6. Delivery: number of images, file format, naming, due date, and one review round before final delivery.\nOutput: the full brief, a printable shot table, and a style approval sheet to sign before the shoot."
+},
+{
+  "id": "commerce-refund-reply",
+  "section": "commerce",
+  "title_ar": "رد على طلب استرجاع",
+  "title_en": "Reply to a refund request",
+  "desc_ar": "قرار واضح بمعلومة، وبديل لو مش من حقه استرجاع.",
+  "desc_en": "A clear decision with reasons, and an option when a refund is not due.",
+  "tags_ar": [
+    "استرجاع",
+    "استرداد",
+    "شكوى",
+    "متجر"
+  ],
+  "tags_en": [
+    "refund",
+    "returns",
+    "complaint",
+    "store"
+  ],
+  "ar": "عميل بيطلب استرجاع: [تفاصيل: إيه اللي اشتراه، امتى، السبب، وحالة المنتج].\nالسياسة: [الصق شروط الاسترجاع].\n1. القرار: استرجاع كامل / استرجاع جزئي / استبدال / رفض — بناءً على السياسة والحالة، مع السبب.\n2. الرد: أول سطر القرار، بعده السبب في سطر، بعدها الخطوات اللي هو يعملها (وإمتى فلوسه ترجع، وكام يوم).\n3. لو الرفض: اشرح السبب بجملة محترمة، واعرض بديل (استبدال، رصيد، خصم على الطلب الجاي) لو ممكن.\n4. لو الخطأ مننا: اعترف بسرعة، ومتطلبش منه مجهود زيادة (متخليهوش يصور أو يبعت حاجة تانية لو مش لازم).\n5. الحالات الحدّية: المنتج مستخدم، التغليف مفتوح، فاتورة مش موجودة — قولي إيه القرار في كل حالة وليه.\n6. الممنوع: ردود قوالب باردة، تأخير بدون تفسير، أو وعود باسترداد مش هيتنفذ.\nالإخراج: الرد كامل + نسخة قصيرة للواتساب + نص تعديل للسياسة لو فيها ثغرة ظهرت من الحالة دي.",
+  "en": "A customer is asking for a refund: [WHAT THEY BOUGHT, WHEN, THE REASON, ITEM CONDITION].\nPolicy: [PASTE REFUND TERMS].\n1. Decision: full refund / partial / exchange / decline, based on the policy and the case, with the reason.\n2. Reply: the decision first, the reason in one line, then the steps they take, when the money returns, and how many days.\n3. If declining: explain the reason in one respectful sentence and offer an alternative (exchange, store credit, a discount on the next order) where possible.\n4. If the fault is ours: admit it fast and do not make them do extra work (no photos or another message if unnecessary).\n5. Edge cases: item used, packaging opened, no invoice, with the decision and reason for each.\n6. Forbidden: cold template replies, unexplained delays, or promising a refund that will not happen.\nOutput: the full reply, a short WhatsApp version, and a policy edit if this case exposed a gap."
 }
 );

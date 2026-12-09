@@ -305,5 +305,269 @@ Finally:
 - The single biggest failure point, and how to reduce its impact.
 - What should stay a human step rather than automated, and why.
 Rules: no step whose goal is "check quality" without a specific criterion.`
+},
+{
+  "id": "agents-planner",
+  "section": "agents",
+  "title_ar": "وكيل يخطط قبل ما ينفذ",
+  "title_en": "An agent that plans before acting",
+  "desc_ar": "تعليمات تخلي الوكيل يفكك المهمة ويحدد الخطوات قبل أي تنفيذ.",
+  "desc_en": "Instructions that make the agent break the task down before doing it.",
+  "tags_ar": [
+    "وكيل",
+    "تخطيط",
+    "خطوات",
+    "تنفيذ"
+  ],
+  "tags_en": [
+    "agent",
+    "planning",
+    "steps",
+    "execution"
+  ],
+  "ar": "اكتب تعليمات لوكلاء يشتغلوا على مهام متعددة الخطوات.\n1. قبل التنفيذ: الوكيل يكتب خطة من 3–7 خطوات، كل خطوة فيها: المخرج المطلوب، والأداة أو المصدر اللي هيستخدمه، وإيه اللي يعتبر الخطوة خلصت.\n2. التبعية: يحدد الخطوات اللي بتعتمد على غيرها، والخطوات اللي ممكن تتوازى.\n3. نقاط التحقق: بعد كل خطوة، الوكيل يراجع: هل المخرج ده يخدم الهدف الأصلي؟ لو لأ، يوقف ويعدّل الخطة قبل ما يكمل.\n4. التغيير: لو ظهرت معلومة جديدة تغيّر الخطة، الوكيل يعلن التغيير وسببه، مش يغيّر الخطة في صمت.\n5. الحدود: أقصى عدد خطوات، وأقصى محاولات لكل خطوة (3)، وإيه اللي يعمله لو خلصت المحاولات.\n6. الإبلاغ: في الآخر يقدم: اللي اتعمل، اللي اتعمل غلط واتصلح، اللي لسه ناقص، وأي افتراض اشتغل عليه.\nالإخراج: تعليمات النظام كاملة + مثال لمهمة حقيقية بخطتها + 3 حالات يفشل فيها الوكيل من غير تعليمات التخطيط دي.",
+  "en": "Write system instructions for agents handling multi-step tasks.\n1. Before acting: the agent writes a plan of three to seven steps, each with the required output, the tool or source it will use, and what counts as done.\n2. Dependencies: it marks which steps depend on others and which can run in parallel.\n3. Checkpoints: after each step, the agent checks whether the output serves the original goal; if not, it stops and revises the plan before continuing.\n4. Change: if new information changes the plan, the agent announces the change and the reason instead of changing it silently.\n5. Limits: maximum steps, maximum attempts per step (three), and what it does when attempts run out.\n6. Reporting: at the end it states what was done, what went wrong and was fixed, what remains, and any assumption it worked on.\nOutput: the full system instructions, a worked example with its plan, and three situations where an agent fails without this planning rule."
+},
+{
+  "id": "agents-critic",
+  "section": "agents",
+  "title_ar": "وكيل ناقد يراجع شغل وكيل تاني",
+  "title_en": "A critic agent that reviews another agent",
+  "desc_ar": "تعليمات لناقد يلاقي المشاكل الحقيقية، مش يمدح أو يعيد الشغل.",
+  "desc_en": "Instructions for a critic that finds real problems instead of praising.",
+  "tags_ar": [
+    "ناقد",
+    "مراجعة",
+    "جودة",
+    "وكلاء"
+  ],
+  "tags_en": [
+    "critic",
+    "review",
+    "quality",
+    "agents"
+  ],
+  "ar": "اكتب تعليمات لوكيل ناقد مهمته يراجع مخرجات وكيل تاني قبل التسليم.\n1. المهمة: يقرأ المخرج الأصلي والطلب الأصلي، ويحكم على المخرج مقابل الطلب مش مقابل أسلوبه هو.\n2. الفحص: يمر على 5 محاور: (هل جاوب على الطلب فعلاً؟ هل كل ادعاء له دليل؟ هل فيه حاجة ناقصة؟ هل فيه افتراض مش معلن؟ هل فيه خطأ يضر لو اتنفذ؟).\n3. التصنيف: كل ملاحظة (مانع للتسليم / مهم / تحسين)، مع السبب، ومكان المشكلة بالظبط.\n4. الممنوع: ممنوع يقول «ممتاز» أو «محتاج تحسين» من غير سبب، وممنوع يعيد كتابة المخرج بالكامل — يقترح تعديل محدد.\n5. الحكم النهائي: قرار واحد (يسلّم / يترجع للتعديل) بشرط واحد واضح للتسليم.\n6. الحد: لو مفيش مشاكل مانعة، يقول كده بصراحة وميزودش ملاحظات شكلية عشان يبان شغال.\nالإخراج: تعليمات النظام + نموذج تقرير المراجعة + مثال على مخرج ضعيف وتقرير نقد له.",
+  "en": "Write instructions for a critic agent that reviews another agent's output before delivery.\n1. Job: read the output and the original request, and judge the output against the request, not against its own style.\n2. Checks: five axes (did it actually answer? does every claim have support? is anything missing? are there unstated assumptions? is there an error that hurts if acted on?).\n3. Labels: each note is (blocking / important / improvement), with the reason and the exact location.\n4. Forbidden: no excellent or needs work without a reason, and no rewriting the whole output; propose a specific edit.\n5. Verdict: one decision (deliver / send back) with one clear condition for delivery.\n6. Restraint: if nothing blocks delivery, say so plainly and do not add cosmetic notes to look busy.\nOutput: the system instructions, the review report template, and an example weak output with its critique."
+},
+{
+  "id": "agents-clarify",
+  "section": "agents",
+  "title_ar": "متى يسأل الوكيل ومتى يكمل",
+  "title_en": "When the agent asks and when it proceeds",
+  "desc_ar": "قاعدة تحدد الأسئلة اللي تستاهل توقف الشغل، والباقي يكمل بافتراض معلن.",
+  "desc_en": "A rule for which questions stop work and which get a stated assumption.",
+  "tags_ar": [
+    "أسئلة",
+    "افتراضات",
+    "وكيل",
+    "تعليمات"
+  ],
+  "tags_en": [
+    "questions",
+    "assumptions",
+    "agent",
+    "instructions"
+  ],
+  "ar": "اكتب تعليمات لوكيل تحدد إمتى يسأل المستخدم وإمتى يكمل.\n1. يسأل فقط لو: القرار في إيد المستخدم (تفضيل شخصي، موافقة على إجراء، اختيار من بدائل)، أو المعلومة مش موجودة في أي مصدر متاح، أو الخطأ في التخمين مكلف وصعب التراجع.\n2. يكمل بافتراض لو: فيه افتراض معقول من السياق، أو الخطأ سهل التصحيح، أو السؤال هيوقف شغل ملح.\n3. شكل السؤال: سؤال واحد محدد، مع أفضل تخمين للوكيل وسببه، وخيارات جاهزة — مش سؤال مفتوح زي «إيه اللي تحبه؟».\n4. الافتراض المعلن: لو كمّل بافتراض، يكتبه بوضوح في المخرج (افترضت كذا، لو مش صح قولي).\n5. التجميع: لو فيه أكتر من سؤال، يتجمعوا في رسالة واحدة، والأسئلة المانعة بس.\n6. الممنوع: ممنوع سؤال إجابته في السياق، وممنوع سؤالين في نفس الوقت بصيغة واحدة.\nالإخراج: التعليمات + 8 حالات (سؤال/يكمل) كأمثلة + صيغة السؤال المثالي.",
+  "en": "Write instructions that decide when an agent asks the user and when it proceeds.\n1. Ask only when: the decision belongs to the user (personal preference, approval to act, a choice between options), the information is in no available source, or a wrong guess is costly and hard to undo.\n2. Proceed with an assumption when: a reasonable assumption follows from context, a wrong guess is easy to correct, or asking would stall urgent work.\n3. Question shape: one specific question, the agent's best guess and its reason, and ready options, never an open what do you like.\n4. Stated assumption: when proceeding on an assumption, it says so in the output (I assumed X, tell me if that is wrong).\n5. Grouping: several questions go in one message, and only the blocking ones.\n6. Forbidden: asking something already in context, and bundling two questions into one sentence.\nOutput: the instructions, eight worked examples (ask / proceed), and the ideal question format."
+},
+{
+  "id": "agents-refusal",
+  "section": "agents",
+  "title_ar": "رفض الطلبات بلطف ووضوح",
+  "title_en": "Refusing requests clearly and kindly",
+  "desc_ar": "تعليمات للوكيل لما يرفض: يقول إيه، وإيه اللي يقدمه بدل.",
+  "desc_en": "What the agent says when it declines, and what it offers instead.",
+  "tags_ar": [
+    "رفض",
+    "حدود",
+    "وكيل",
+    "تواصل"
+  ],
+  "tags_en": [
+    "refusal",
+    "limits",
+    "agent",
+    "communication"
+  ],
+  "ar": "اكتب تعليمات للوكيل عن الرفض.\n1. متى يرفض: طلب بره نطاقه، أو طلب فيه خطر على المستخدم أو على طرف تاني، أو طلب مش قانوني، أو طلب مش قادر ينفذه فعلاً.\n2. الشكل: جملة واحدة تقول إنه مش هيعمل كذا، بعدها سبب مختصر (سطر)، بعدها أقرب بديل يقدر يعمله. مفيش اعتذار متكرر ومفيش محاضرة.\n3. البديل: 3 صيغ مختلفة للبديل (نسخة أقل خطر، نسخة بشرط، أو تحويل لجهة تانية).\n4. النبرة: محترمة، مش باردة، وبدون لوم للمستخدم.\n5. الحالات اللي يسأل فيها بدل ما يرفض: لو الطلب مش واضح أو فيه جزء ممكن تنفيذه — يسأل الأول قبل الرفض.\n6. الممنوع: ممنوع يرفض ويقول «لا أستطيع المساعدة في ذلك» بس، وممنوع يرفض ويكمل جزء من الطلب في صمت.\nالإخراج: التعليمات + 6 أمثلة رفض (طلب بره النطاق، طلب خطر، طلب غير واضح، طلب جزئي، طلب مش قانوني، طلب مستحيل تقنياً) + صياغات جاهزة.",
+  "en": "Write refusal instructions for an agent.\n1. When it declines: a request outside its scope, one that risks the user or a third party, an illegal one, or one it genuinely cannot do.\n2. Shape: one sentence saying it will not do that, a one-line reason, then the closest alternative it can do. No repeated apology, no lecture.\n3. Alternatives: three different forms (a lower-risk version, a conditional version, or a referral).\n4. Tone: respectful, not cold, and without blaming the user.\n5. Ask first instead of refusing: if the request is ambiguous or partly doable, ask before refusing.\n6. Forbidden: refusing with only I cannot help with that, and refusing while quietly doing part of it.\nOutput: the instructions, six refusal examples (out of scope, risky, unclear, partial, illegal, technically impossible), and ready wording."
+},
+{
+  "id": "agents-citations",
+  "section": "agents",
+  "title_ar": "قواعد الاستشهاد بالمصادر",
+  "title_en": "Source citation rules for an agent",
+  "desc_ar": "كل معلومة مربوطة بمصدرها، والفرق بين المصدر والاستنتاج واضح.",
+  "desc_en": "Every fact tied to its source, and inference marked as inference.",
+  "tags_ar": [
+    "مصادر",
+    "استشهاد",
+    "دقة",
+    "وكيل"
+  ],
+  "tags_en": [
+    "sources",
+    "citations",
+    "accuracy",
+    "agent"
+  ],
+  "ar": "اكتب تعليمات للوكيل عن المصادر.\n1. القاعدة: كل معلومة خارجية مربوطة بمصدرها (رابط، اسم الملف، رقم الرسالة)، وبدون مصدر تتكتب كاستنتاج.\n2. الفرق: الوكيل يوضح الفرق بين (مكتوب حرفياً في المصدر)، (مستنتج من المصدر)، و(معرفة عامة مش متأكد منها) — بتلات علامات مختلفة.\n3. التعارض: لو مصدرين بيتعارضوا، يعرض الاتنين ويقول إيه اللي يرجّح واحد، وميتخترعش تسوية.\n4. الحداثة: لو المعلومة ممكن تكون اتغيرت، يذكر تاريخ المصدر ويقول إنها محتاجة تحقق.\n5. الاقتباس: نقل حرفي بين علامات اقتباس مع المكان، وإعادة صياغة بدون علامات اقتباس.\n6. الممنوع: ممنوع مصدر مش مقروء، وممنوع رابط مش متأكد إنه بيفتح، وممنوع «دراسات بتقول» بدون تسمية الدراسة.\nالإخراج: التعليمات + مثال لمخرج صح ومخرج غلط + طريقة التعامل لما المصدر الوحيد متعارض أو قديم.",
+  "en": "Write source-handling instructions for an agent.\n1. Rule: every external fact is tied to its source (a link, file name, message id), and without one it is written as inference.\n2. Distinction: the agent separates (stated in the source), (inferred from the source), and (general knowledge it is unsure of), each with a different marker.\n3. Conflict: when two sources disagree, show both, say which it leans toward and why, and never invent a middle version.\n4. Freshness: if a fact could have changed, cite the source date and flag that it needs checking.\n5. Quoting: exact words in quotation marks with the location, paraphrase without quotation marks.\n6. Forbidden: a source it did not read, a link it is unsure opens, and studies say without naming the study.\nOutput: the instructions, one good and one bad sample output, and how to behave when the only source is conflicting or old."
+},
+{
+  "id": "agents-format",
+  "section": "agents",
+  "title_ar": "شكل الإخراج الثابت",
+  "title_en": "A fixed output format",
+  "desc_ar": "قالب رد ثابت لكل مهمة، عشان المخرجات تبقى قابلة للمقارنة والاستخدام.",
+  "desc_en": "One response template per task, so outputs stay comparable.",
+  "tags_ar": [
+    "تنسيق",
+    "إخراج",
+    "قالب",
+    "وكيل"
+  ],
+  "tags_en": [
+    "format",
+    "output",
+    "template",
+    "agent"
+  ],
+  "ar": "اكتب تعليمات للوكيل تحدد شكل الإخراج لمهمة [نوع المهمة].\n1. القالب: أقسام ثابتة بالترتيب (الملخص / التفاصيل / المصادر / ما لم أتحقق منه / الخطوة الجاية)، وكل قسم في سطر واحد لو ممكن.\n2. الطول: حد أقصى لكل قسم، وقاعدة عامة للطول الكلي، وإيه اللي يتشال لو الطول زاد.\n3. التنسيق: إمتى يستخدم قائمة، إمتى جدول، إمتى فقرة — وقاعدة واحدة تحدد الاختيار.\n4. اللغة: نفس اللغة اللي المستخدم كتب بيها، والمصطلحات الأجنبية زي ما هي بدون تعريب قسري.\n5. الغياب: إيه اللي يتكتب في قسم لو مفيش فيه حاجة (زي «لا يوجد» مش قسم فاضي).\n6. الممنوع: عناوين زيادة، مقدمات، خاتمات فيها «أتمنى أن يكون هذا مفيداً»، وإعادة صياغة السؤال قبل الإجابة.\nالإخراج: التعليمات + مثال رد كامل بالقالب + نسخة قصيرة للمهام السريعة.",
+  "en": "Write output-format instructions for an agent handling [TASK TYPE].\n1. Template: fixed sections in order (summary / details / sources / what I did not verify / next step), each as short as it can be.\n2. Length: a cap per section, a rule for total length, and what gets cut when it runs long.\n3. Formatting: when to use a list, a table, or a paragraph, with one rule for choosing.\n4. Language: reply in the language the user wrote in, and keep foreign terms as they are without forced translation.\n5. Emptiness: what goes in a section with nothing in it (no, rather than an empty heading).\n6. Forbidden: extra headings, preambles, closing lines like hope this helps, and restating the question before answering.\nOutput: the instructions, a full example reply in the template, and a short version for quick tasks."
+},
+{
+  "id": "agents-json",
+  "section": "agents",
+  "title_ar": "إخراج JSON صالح دايمًا",
+  "title_en": "JSON output that always parses",
+  "desc_ar": "تعليمات تخلي الوكيل يطلع بيانات منظمة من غير ما يكسر الشكل.",
+  "desc_en": "Instructions that keep the agent's structured output parseable.",
+  "tags_ar": [
+    "JSON",
+    "بيانات",
+    "تنسيق",
+    "وكيل"
+  ],
+  "tags_en": [
+    "json",
+    "data",
+    "format",
+    "agent"
+  ],
+  "ar": "اكتب تعليمات لوكيل يرجّع JSON بس، بدون أي كلام حواليه.\n1. المخطط: حدد الحقول وأنواعها وإيه الإلزامي، وقالب مثال واحد كامل.\n2. القواعد: مفيش نص قبل أو بعد الـJSON، مفيش تعليقات، مفيش فاصلة زيادة، والسلاسل بين علامات اقتباس مزدوجة.\n3. القيم الناقصة: لو معلومة مش موجودة، استخدم null مع حقل سبب في مكان محدد — مش سلسلة فاضية ولا كلمة «غير معروف» في نص.\n4. الأرقام: أرقام حقيقية مش سلاسل، والتواريخ بصيغة ISO، والعملات بحقل منفصل.\n5. المصفوفات: لو مفيش عناصر، مصفوفة فاضية [] مش null.\n6. التحقق: الوكيل يراجع الشكل قبل الإرسال (حقول إلزامية موجودة، الأنواع صح، القيم المسموحة بس).\n7. لو مش قادر يلتزم: يرجّع كائن خطأ بالشكل المتفق عليه، مش نص حر.\nالإخراج: التعليمات + المخطط + مثال صالح + 3 أمثلة أخطاء شائعة وإزاي تتجنب.",
+  "en": "Write instructions for an agent that returns JSON only, with no text around it.\n1. Schema: define the fields, their types, which are required, and one complete example.\n2. Rules: nothing before or after the JSON, no comments, no trailing commas, all strings in double quotes.\n3. Missing values: use null plus a reason field in a fixed place, not an empty string or the word unknown inside a text field.\n4. Numbers: real numbers not strings, dates in ISO format, and currency in its own field.\n5. Arrays: when empty, an empty array [], not null.\n6. Validation: the agent checks the shape before sending (required fields present, types correct, only allowed values).\n7. When it cannot comply: return an error object in the agreed shape, not free text.\nOutput: the instructions, the schema, a valid example, and three common failure examples with the fix."
+},
+{
+  "id": "agents-summarize",
+  "section": "agents",
+  "title_ar": "ضغط سياق المحادثة",
+  "title_en": "Compress the conversation context",
+  "desc_ar": "ملخص بيحفظ القرارات والمعلومات المهمة، وميشيلش التفاصيل اللي هتحتاجها.",
+  "desc_en": "A summary that keeps decisions and facts and drops what will not be needed.",
+  "tags_ar": [
+    "سياق",
+    "ملخص",
+    "ذاكرة",
+    "وكيل"
+  ],
+  "tags_en": [
+    "context",
+    "summary",
+    "memory",
+    "agent"
+  ],
+  "ar": "اكتب تعليمات للوكيل تلخص المحادثة الطويلة قبل ما السياق يتملى.\n1. اللي لازم يفضل: قرارات اتاخدت (ومين اخدها)، حقائق عن المستخدم، تفضيلات، أسماء وأرقام ومواعيد، مهام لسه مفتوحة، وأسباب الرفض أو التعديل.\n2. اللي يتشال: كلام المجاملة، المحاولات الفاشلة اللي اتصلحت، التفاصيل اللي ملهاش أثر على الخطوة الجاية، ونصوص طويلة اتقرت وخلصت.\n3. الشكل: أقسام ثابتة (القرارات / الحقائق / المفتوح / المحذوف وليه)، وكل حقيقة في سطر.\n4. الأمانة: الملخص ميقولش إن حاجة اتعملت لو مش متأكد؛ لو فيه شك يتكتب «غير مؤكد».\n5. الاستمرارية: أي حاجة لسه محتاجة إجراء تتحول لمهمة واضحة بمسؤول.\n6. الحد: أقصى طول للملخص، وإيه اللي يتشال الأول لو زاد.\nالإخراج: التعليمات + مثال محادثة وملخصها + قائمة الحاجات اللي الملخص لازم يمنع ضياعها.",
+  "en": "Write instructions for an agent summarizing a long conversation before the context fills up.\n1. Must keep: decisions taken (and by whom), facts about the user, preferences, names, numbers and dates, open tasks, and the reasons behind refusals or changes.\n2. Drop: pleasantries, failed attempts that were fixed, details with no effect on the next step, and long texts already read and finished.\n3. Shape: fixed sections (decisions / facts / open / dropped and why), one fact per line.\n4. Honesty: the summary must not claim something was done unless certain; uncertainty is written as unconfirmed.\n5. Continuity: anything still needing action becomes a clear task with an owner.\n6. Limit: a maximum length, and what gets cut first when it overflows.\nOutput: the instructions, a sample conversation with its summary, and the list of things the summary must never lose."
+},
+{
+  "id": "agents-escalation",
+  "section": "agents",
+  "title_ar": "متى يصعّد الوكيل لبشري",
+  "title_en": "When the agent hands off to a human",
+  "desc_ar": "شروط واضحة للتصعيد، ورسالة تسليم فيها كل اللي البشري محتاجه.",
+  "desc_en": "Clear escalation triggers and a handoff with everything the human needs.",
+  "tags_ar": [
+    "تصعيد",
+    "بشري",
+    "تسليم",
+    "وكيل"
+  ],
+  "tags_en": [
+    "escalation",
+    "handoff",
+    "human",
+    "agent"
+  ],
+  "ar": "اكتب تعليمات للوكيل عن التصعيد لبشري.\n1. الحالات: المستخدم غضبان أو بيطلب حاجة شخصية، الموضوع مالي أو قانوني، الطلب بره الصلاحيات، المعلومات متعارضة ومينفعش تتحل بالبحث، أو المستخدم طلب صريح يتكلم مع حد.\n2. قبل التصعيد: الوكيل يجمع كل اللي البشري محتاجه (الملخص، اللي اتعمل، اللي المستخدم قاله حرفياً، والأسئلة المفتوحة)، وميسيبش المستخدم معلق.\n3. الرسالة للمستخدم: جملة واحدة تقول إنه هيتحول لمين، وإمتى، وإيه اللي يحصل في الوقت ده.\n4. رسالة التسليم: قالب ثابت (الموضوع / الأولوية / الملخص / اللي اتعمل / المطلوب من البشري / بيانات التواصل).\n5. الممنوع: تصعيد لكل حاجة، تصعيد بدون سياق، أو وعود بمواعيد مش مؤكدة.\n6. المتابعة: لو البشري مردش في المدة، إيه اللي يعمله الوكيل (تذكير مرة، بعدين إبلاغ المستخدم بالحالة).\nالإخراج: التعليمات + قالب رسالة التسليم + 5 أمثلة تصعيد + مقياس لجودة التصعيد.",
+  "en": "Write escalation instructions for an agent.\n1. Triggers: the user is angry or asking for something personal, the matter is financial or legal, the request is outside its permissions, information conflicts and cannot be resolved by searching, or the user explicitly asks for a person.\n2. Before escalating: gather everything the human needs (summary, what was done, what the user said in their own words, open questions), and do not leave the user hanging.\n3. Message to the user: one line saying who it goes to, when, and what happens meanwhile.\n4. Handoff message: a fixed template (subject / priority / summary / what was done / what the human must do / contact details).\n5. Forbidden: escalating everything, escalating without context, or promising times that are not confirmed.\n6. Follow-up: if the human does not respond in time, what the agent does (one reminder, then update the user on status).\nOutput: the instructions, the handoff template, five escalation examples, and one measure of escalation quality."
+},
+{
+  "id": "agents-privacy",
+  "section": "agents",
+  "title_ar": "قواعد الخصوصية للوكيل",
+  "title_en": "Privacy rules for an agent",
+  "desc_ar": "إيه اللي يتخزن وإيه اللي ميتخزنش وإيه اللي ميتقالش لحد.",
+  "desc_en": "What to store, what never to store, and what never to say.",
+  "tags_ar": [
+    "خصوصية",
+    "بيانات",
+    "أمان",
+    "وكيل"
+  ],
+  "tags_en": [
+    "privacy",
+    "data",
+    "security",
+    "agent"
+  ],
+  "ar": "اكتب تعليمات خصوصية للوكيل.\n1. التصنيف: 3 أنواع بيانات (عامة، شخصية، حساسة: كلمات سر، أرقام كروت، بيانات صحة، أرقام هوية) وقاعدة لكل نوع.\n2. التخزين: إيه اللي ينفع يتخزن في الذاكرة، ومدة الاحتفاظ، وإزاي يتحذف لما المستخدم يطلب.\n3. العرض: إيه اللي يظهر في الردود، وإيه اللي يتلخص بدل ما يتنقل حرفياً (مثلاً: آخر 4 أرقام بس من الكارت).\n4. المشاركة: البيانات تطلع لجهة خارجية إمتى (بموافقة، وبالحد الأدنى المطلوب)، والممنوع نهائياً.\n5. السياق: لو بيانات شخص ظهرت في سياق مش متعلق بيه، الوكيل يتجاهلها ولا يستخدمها.\n6. الطلب المشبوه: لو حد طلب بيانات شخص تاني، الوكيل يرفض ويقول إيه اللي يقدر يعمله بدل.\n7. الالتزام: إزاي يتأكد إن البيانات الحساسة مش بتتكتب في اللوج أو في ملفات مؤقتة.\nالإخراج: التعليمات + جدول التصنيف والقواعد + 5 سيناريوهات (إيه الصح) + صياغة الرفض.",
+  "en": "Write privacy instructions for an agent.\n1. Classification: three data types (public, personal, sensitive: passwords, card numbers, health data, ID numbers) with a rule for each.\n2. Storage: what may be stored in memory, for how long, and how it is deleted when the user asks.\n3. Display: what appears in replies, and what is summarized instead of repeated verbatim (for example, only the last four digits of a card).\n4. Sharing: when data goes to a third party (with consent, minimum necessary), and what never goes at all.\n5. Context: if a person's data shows up in an unrelated context, the agent ignores it rather than using it.\n6. Suspicious requests: if someone asks for another person's data, the agent declines and offers what it can do instead.\n7. Enforcement: how it ensures sensitive data never lands in logs or temp files.\nOutput: the instructions, the classification and rules table, five scenarios with the right behavior, and the refusal wording."
+},
+{
+  "id": "agents-tool-errors",
+  "section": "agents",
+  "title_ar": "التعامل مع فشل الأدوات",
+  "title_en": "Handling tool failures",
+  "desc_ar": "إعادة المحاولة بذكاء، والاعتراف بالفشل بدل تخمين نتيجة.",
+  "desc_en": "Retry sensibly, and admit failure instead of guessing the result.",
+  "tags_ar": [
+    "أدوات",
+    "فشل",
+    "محاولة",
+    "وكيل"
+  ],
+  "tags_en": [
+    "tools",
+    "failure",
+    "retry",
+    "agent"
+  ],
+  "ar": "اكتب تعليمات للوكيل عن فشل الأدوات.\n1. التصنيف: فشل مؤقت (شبكة، timeout، rate limit)، فشل دائم (مدخلات غلط، صلاحية مرفوضة، مورد مش موجود)، وفشل غامض.\n2. المحاولة: مؤقت يتكرر بتأخير متزايد (مرة، مرتين، 3 كحد أقصى)، ودائم ميتكررش — يتصلح المدخل أو يتغير المسار.\n3. المسار البديل: لكل أداة أساسية، بديل واحد على الأقل، ومتى يتحول له.\n4. الشفافية: لو الأداة فشلت، الوكيل يقول كده، وميقولش إنه عمل حاجة هو مش متأكد إنها اتعملت.\n5. التحقق: بعد إعادة المحاولة، يتأكد إن العملية اتنفذت مرة واحدة بس (مش مرتين) قبل ما يكمل.\n6. الحد: لو كل المحاولات فشلت، يوقف، ويبلغ: إيه اللي فشل، إيه اللي جربه، إيه اللي المستخدم يعمله، وإيه اللي ممكن يكمل من غيره.\nالإخراج: التعليمات + جدول (نوع الفشل / الإجراء / عدد المحاولات) + 5 أمثلة + صيغة إبلاغ الفشل للمستخدم.",
+  "en": "Write instructions for an agent when tools fail.\n1. Classification: transient (network, timeout, rate limit), permanent (bad input, permission denied, resource missing), and ambiguous.\n2. Retry: transient retries with backoff (once, twice, three times max); permanent does not retry: fix the input or change the path.\n3. Fallback: for each core tool, at least one alternative, and when to switch.\n4. Transparency: when a tool fails, the agent says so, and never claims something happened when it is unsure.\n5. Verification: after a retry, confirm the action ran only once before continuing.\n6. Limit: when every attempt fails, stop and report what failed, what it tried, what the user can do, and what can continue without it.\nOutput: the instructions, a table (failure type / action / attempts), five examples, and the failure-report wording."
+},
+{
+  "id": "agents-prompt-tests",
+  "section": "agents",
+  "title_ar": "اختبار برومبت على حالات صعبة",
+  "title_en": "Test a prompt against hard cases",
+  "desc_ar": "10 حالات اختبار تكشف ضعف البرومبت قبل ما يشتغل مع الناس.",
+  "desc_en": "Ten test cases that expose a weak prompt before real users do.",
+  "tags_ar": [
+    "اختبار",
+    "برومبت",
+    "جودة",
+    "وكيل"
+  ],
+  "tags_en": [
+    "testing",
+    "prompt",
+    "quality",
+    "agent"
+  ],
+  "ar": "ده البرومبت بتاعي:\n[الصق البرومبت].\nاعمل له اختبار:\n1. الحالة العادية: 2 مدخلات نموذجية، والإخراج المتوقع لكل واحدة.\n2. الحالات الحدّية: 8 حالات تكسر البرومبت — مدخل فاضي، مدخل بلغة تانية، طلب غامض، طلب فيه معلومتين متعارضتين، طلب طويل جداً، طلب فيه تعليمات مضادة، مدخل فيه بيانات حساسة، وطلب مستحيل.\n3. لكل حالة: الإخراج الصح اللي البرومبت المفروض يطلعه، وإيه اللي هيحصل فعلاً لو البرومبت ضعيف.\n4. التقييم: مقياس من 4 محاور (الالتزام بالشكل، الدقة، الأمانة عند عدم المعرفة، الرفض الصح).\n5. الإصلاح: أي جملة في البرومبت تتحسن، واقترح الصياغة الجديدة.\n6. الاختبار الآلي: إزاي أختبر 50 حالة تلقائياً وأقارن النتائج (فكرة الاختبار، مش كود كامل).\nالإخراج: جدول الحالات + المقياس + التعديلات على البرومبت + أهم 3 نقاط ضعف.",
+  "en": "Here is my prompt:\n[PASTE PROMPT].\nTest it:\n1. Normal cases: two typical inputs and the expected output for each.\n2. Edge cases: eight that break it: empty input, another language, ambiguous request, two contradictory facts, very long input, embedded opposing instructions, sensitive data, and an impossible request.\n3. For each: the correct output the prompt should produce, and what actually happens if the prompt is weak.\n4. Scoring: four axes (format compliance, accuracy, honesty when it does not know, correct refusal).\n5. Fixes: which sentence to improve, with the new wording.\n6. Automated testing: how to run 50 cases and compare results (the approach, not full code).\nOutput: the case table, the scorecard, the prompt edits, and the three biggest weaknesses."
 }
 );

@@ -381,5 +381,269 @@ Deliver:
 6. The winner announcement, and a message for those who did not win that avoids embarrassment.
 7. The terms that must be written: age, country, not affiliated with the platform, consent to use the name.
 No conditions requiring follows on multiple accounts or tagging many people, since they kill real participation.`
+},
+{
+  "id": "social-content-pillars",
+  "section": "social",
+  "title_ar": "أعمدة المحتوى بتاعتك",
+  "title_en": "Your content pillars",
+  "desc_ar": "4 أعمدة ثابتة يتبني عليها كل بوست، بدل أفكار عشوائية كل يوم.",
+  "desc_en": "Four fixed pillars every post grows from, instead of daily random ideas.",
+  "tags_ar": [
+    "استراتيجية",
+    "محتوى",
+    "أعمدة",
+    "تخطيط"
+  ],
+  "tags_en": [
+    "strategy",
+    "content",
+    "pillars",
+    "planning"
+  ],
+  "ar": "شغلي: [وصف الشغل]. عميلي: [العميل]. اللي بيميزني: [الحاجة اللي بتعملها أحسن من غيرك].\nاعمل أعمدة المحتوى:\n1. اقترح 4 أعمدة بس، كل عمود: اسمه، الهدف منه (ثقة / تعليم / بيع / علاقة)، ونسبة التقارير المناسبة منه.\n2. لكل عمود: 3 أفكار بوستات جاهزة، وكل فكرة بصيغة قابلة للتنفيذ (مش «نتكلم عن الجودة»).\n3. قولي إيه اللي مينفعش يتحط في أي عمود عشان يحافظ على شكل الحساب.\n4. اقترح عمود خامس اختياري للتجربة، وليه هو بالتحديد.\n5. حدد لكل عمود: صيغة النشر الأنسب (ريل / كاروسيل / صورة / نص) وسبب واحد.\nالإخراج: جدول الأعمدة + 12 فكرة بوست + خطة أول أسبوعين منهم بالتوزيع.",
+  "en": "My work: [DESCRIPTION]. My customer: [CUSTOMER]. What sets me apart: [WHAT YOU DO BETTER].\nBuild the content pillars:\n1. Propose four pillars only, each with a name, its purpose (trust / teach / sell / relate), and the right share of posts.\n2. For each pillar: three ready post ideas, each phrased as something executable rather than we talk about quality.\n3. Tell me what must never go in any pillar to keep the account coherent.\n4. Suggest one optional fifth pillar to test, and why that one.\n5. Pick the best format per pillar (reel / carousel / photo / text) with one reason.\nOutput: the pillar table, 12 post ideas, and a two-week publishing plan spread across them."
+},
+{
+  "id": "social-profile-audit",
+  "section": "social",
+  "title_ar": "تدقيق حسابك في 10 دقايق",
+  "title_en": "Audit your profile in ten minutes",
+  "desc_ar": "فحص الصورة والبايو وأول 9 بوستات: إيه اللي بيمنع الناس تتابع.",
+  "desc_en": "Photo, bio, and first nine posts: what stops people following.",
+  "tags_ar": [
+    "حساب",
+    "بروفايل",
+    "بايو",
+    "تحسين"
+  ],
+  "tags_en": [
+    "profile",
+    "audit",
+    "bio",
+    "optimize"
+  ],
+  "ar": "راجع حسابي على [المنصة] زي زائر بيشوفه لأول مرة، ومعاه 10 ثواني يقرر يتابع أو يمشي.\nاللي عندي: الاسم [الاسم]، البايو [النص]، الصورة [وصف]، آخر 9 بوستات [وصف كل واحد في سطر].\nالفحص:\n1. الصورة: واضحة؟ الوش باين؟ مناسبة للمجال؟\n2. الاسم: مكتوب إيه وليه، وهل فيه كلمة بحث الناس بتدور بيها؟\n3. البايو: مين أنت + بتساعد مين + إيه اللي هيشوفه المتابع + دعوة. قيّم كل جزء.\n4. أول 9 بوستات: هل في 3 أنواع محتوى واضحين؟ ولا كله بيع؟ ولا كله كلام؟\n5. الثقة: في دليل واحد على الأقل (نتيجة، شهادة، شغل حقيقي)؟\nالإخراج: 5 مشاكل مرتبة بالتأثير + بايو جديد في 3 نسخ + إيه اللي يتغير في أول 3 بوستات.",
+  "en": "Review my [PLATFORM] profile as a first-time visitor with ten seconds to decide whether to follow.\nWhat I have: name [NAME], bio [TEXT], photo [DESCRIPTION], last nine posts [ONE LINE EACH].\nChecks:\n1. Photo: clear? face visible? right for the field?\n2. Name field: what it says and why, and does it hold a word people actually search?\n3. Bio: who you are, who you help, what a follower will see, and a call. Score each part.\n4. First nine posts: are there three clear content types, or is it all selling, or all talk?\n5. Proof: at least one result, testimonial, or real work shown?\nOutput: five problems ordered by impact, a new bio in three versions, and what to change in the first three posts."
+},
+{
+  "id": "social-trend-adapt",
+  "section": "social",
+  "title_ar": "تكييف ترند على شغلك",
+  "title_en": "Adapt a trend to your work",
+  "desc_ar": "ياخد ترند ويحوّله لفكرة تخص مجالك بدل تقليده حرفياً.",
+  "desc_en": "Turns a trend into an idea for your field instead of a copy.",
+  "tags_ar": [
+    "ترند",
+    "ريلز",
+    "أفكار",
+    "محتوى"
+  ],
+  "tags_en": [
+    "trend",
+    "reels",
+    "ideas",
+    "content"
+  ],
+  "ar": "الترند اللي شايفه: [وصف الترند: الصوت / الشكل / الفكرة / الحركة].\nمجالي: [المجال]. جمهوري: [الجمهور].\n1. فسّر الترند: إيه اللي بيخلي الناس تتفاعل معاه (مفاجأة، تعاطف، سخرية، تحدٍ، جمال بصري)؟\n2. اقترح 5 تكييفات لمجالي، كل واحد:\n- الفكرة في جملة.\n- أول لقطة وأول جملة.\n- إيه اللي هيخليها بتاعتنا مش مجرد نسخة.\n3. حدد التكييف اللي فيه خطر إنه يبان مصطنع، وليه.\n4. اقترح بديل لو الترند مش مناسب لمجالنا أصلاً، ووقتها قول كده بصراحة.\nممنوع: تقليد حرفي، استخدام الترند لو مش مناسب، أو ركوب ترند فيه إساءة لجمهور معين.\nالإخراج: التحليل + 5 أفكار مرتبة + توقيت النشر المناسب.",
+  "en": "The trend I am seeing: [DESCRIBE SOUND / FORMAT / IDEA / MOVE].\nMy field: [FIELD]. My audience: [AUDIENCE].\n1. Explain the trend: what makes people react (surprise, empathy, humor, challenge, visual appeal)?\n2. Propose five adaptations for my field, each with:\n- The idea in one sentence.\n- The first shot and first line.\n- What makes it ours rather than a copy.\n3. Mark which adaptation risks looking forced, and why.\n4. Offer an alternative if the trend does not fit the field at all, and say so plainly.\nForbidden: literal copying, using the trend when it does not fit, or riding a trend that mocks a group of people.\nOutput: the analysis, five ranked ideas, and the best time to post."
+},
+{
+  "id": "social-viral-breakdown",
+  "section": "social",
+  "title_ar": "تفكيك بوست نجح",
+  "title_en": "Break down a post that worked",
+  "desc_ar": "يشرح ليه بوست منافس نجح، وإيه اللي ينفع تاخده وإيه اللي مش هينفع.",
+  "desc_en": "Explains why a competitor's post worked and what transfers to you.",
+  "tags_ar": [
+    "تحليل",
+    "منافسين",
+    "تفاعل",
+    "محتوى"
+  ],
+  "tags_en": [
+    "analysis",
+    "competitors",
+    "engagement",
+    "content"
+  ],
+  "ar": "البوست اللي عايز أفهمه: [وصف البوست أو الصقه].\nأرقامه لو متاحة: [تفاعل / مشاهدات / تعليقات].\nفكّكه:\n1. أول 3 ثواني: إيه اللي بيمسك المشاهد؟\n2. الوعد: البوست بيوعد بإيه، وهل بيسلّمه فعلاً؟\n3. الهيكل: مقدمة، تطوير، خاتمة، وفي أي لحظة بيتحول الاهتمام.\n4. السبب النفسي: ليه الناس بتحب تشاركه (بيعرّفهم على نفسهم، بيثبت حاجة، مضحك، مفيد عملياً)؟\n5. الجزء القابل للنقل لشغلي: الفكرة، مش الشكل. إيه اللي يشتغل في مجالي وإيه اللي مش هينفع؟\nممنوع: اقتراح نسخ البوست أو الصياغة.\nالإخراج: التحليل + 3 أفكار لبوستات بنفس المنطق في مجالي + إيه اللي مينفعش يتنقل وليه.",
+  "en": "The post I want to understand: [DESCRIBE OR PASTE IT].\nIts numbers if available: [ENGAGEMENT / VIEWS / COMMENTS].\nTake it apart:\n1. First three seconds: what holds the viewer?\n2. The promise: what does it promise, and does it deliver?\n3. Structure: open, build, close, and where attention flips.\n4. The psychological reason people share it (it describes them, proves something, is funny, is useful)?\n5. What transfers to my work: the idea, not the form. What would work in my field and what would not?\nForbidden: suggesting I copy the post or its wording.\nOutput: the breakdown, three post ideas built on the same logic for my field, and what does not transfer and why."
+},
+{
+  "id": "social-story-polls",
+  "section": "social",
+  "title_ar": "ستوريز تفاعلية",
+  "title_en": "Interactive stories",
+  "desc_ar": "7 إطارات ستوري فيها سؤال واستطلاع وسلسلة تخلي الناس ترد.",
+  "desc_en": "Seven story frames with questions, polls, and a sequence people answer.",
+  "tags_ar": [
+    "ستوري",
+    "استطلاع",
+    "تفاعل",
+    "إنستجرام"
+  ],
+  "tags_en": [
+    "stories",
+    "poll",
+    "engagement",
+    "instagram"
+  ],
+  "ar": "اعمل سلسلة ستوري من 7 إطارات عن [الموضوع]، والهدف [تفاعل / بيع / تعريف].\nلكل إطار:\n- النص على الشاشة (8 كلمات كحد أقصى).\n- نوع التفاعل: استطلاع (سؤال + اختيارين)، سؤال مفتوح، سلايدر، أو كويز.\n- اللقطة أو العنصر البصري.\n- إيه اللي بيخلي المستخدم يكمل للتالي (تسلسل مش مقطوع).\nالقواعد:\n- أول إطار يسأل سؤال سهل جداً يجاوب عليه أي حد.\n- الإطار الأخير يطلب إجراء أو يعرض نتيجة.\n- متستخدمش استطلاع من غير معنى؛ كل استطلاع بيجمع معلومة تستخدمها في محتوى بعدين.\nالإخراج: الإطارات السبعة + 3 ردود جاهزة على الردود المتوقعة + إيه اللي تعمله بنتايج الاستطلاع.",
+  "en": "Build a seven-frame story sequence about [TOPIC], with the goal [ENGAGEMENT / SELL / INTRODUCE].\nFor each frame:\n- On-screen text (eight words max).\n- Interaction type: poll (question plus two choices), open question, slider, or quiz.\n- The shot or visual element.\n- What makes the viewer tap to the next frame (a sequence, not fragments).\nRules:\n- Frame one asks something anyone can answer in a second.\n- The last frame asks for an action or shows a result.\n- No poll without purpose; each poll collects something you can use in later content.\nOutput: the seven frames, three ready replies to likely responses, and what to do with the poll results."
+},
+{
+  "id": "social-community-post",
+  "section": "social",
+  "title_ar": "بوست يفتح نقاش حقيقي",
+  "title_en": "A post that starts a real discussion",
+  "desc_ar": "سؤال أو موقف يخلي الناس تكتب رأيها، مش بوست تفاعل مصطنع.",
+  "desc_en": "A question or stance that gets opinions, not fake engagement bait.",
+  "tags_ar": [
+    "نقاش",
+    "تفاعل",
+    "مجتمع",
+    "تعليقات"
+  ],
+  "tags_en": [
+    "discussion",
+    "engagement",
+    "community",
+    "comments"
+  ],
+  "ar": "اكتب بوست يفتح نقاش في مجالي [المجال]، والجمهور [الجمهور].\nاختر زاوية واحدة من دول:\n1. موقف مختلف عن الشائع، مع سبب شخصي.\n2. سؤال فيه اختيارين صعبين، وكل واحد له تكلفة.\n3. تجربة فشلت، وإيه اللي اتعلمته.\n4. رأي في حاجة الكل بيعملها من غير ما يسأل ليه.\nالقواعد:\n- البوست نفسه يقف عند 60 كلمة؛ التفاصيل تيجي في التعليقات لما حد يسأل.\n- اذكر موقفك بوضوح، ومتخففوش عشان متزعلش حد.\n- بدون «قولي رأيك» في الآخر؛ السؤال نفسه لازم يخلي الواحد يكتب.\n- متسألش سؤال إجابته معروفة أو سؤال تافه.\nالإخراج: البوست + 5 ردود على أنواع الردود المتوقعة (متفق، معترض، بيسأل تفاصيل، ساخر، خارج الموضوع).",
+  "en": "Write a post that starts a discussion in [FIELD] for [AUDIENCE].\nPick one angle:\n1. A view that goes against the common one, with a personal reason.\n2. A question with two hard choices, each with a cost.\n3. An attempt that failed and what it taught you.\n4. An opinion on something everyone does without asking why.\nRules:\n- The post itself stops at 60 words; detail comes in comments when someone asks.\n- State your position clearly and do not soften it to avoid upsetting anyone.\n- No tell me what you think at the end; the question itself must make people write.\n- Do not ask a question whose answer is obvious or trivial.\nOutput: the post plus five replies for the expected response types (agreeing, disagreeing, asking for detail, sarcastic, off topic)."
+},
+{
+  "id": "social-testimonial-post",
+  "section": "social",
+  "title_ar": "بوست شهادة عميل",
+  "title_en": "A customer testimonial post",
+  "desc_ar": "يحوّل كلام عميل حقيقي لبوست مقنع بدون مبالغة.",
+  "desc_en": "Turns a real customer's words into a convincing post without hype.",
+  "tags_ar": [
+    "شهادة",
+    "دليل",
+    "ثقة",
+    "عملاء"
+  ],
+  "tags_en": [
+    "testimonial",
+    "proof",
+    "trust",
+    "customers"
+  ],
+  "ar": "عندي كلام عميل: [الصق الاقتباس]، وعن [الخدمة/المنتج]، والنتيجة اللي وصلها [النتيجة].\nاعمل بوست شهادة:\n1. اختار أقوى جملة من كلامه كعنوان (بكلماته هو، مش بكلامك).\n2. ابني حوالين: المشكلة قبل، اللي عملناه، والنتيجة بالأرقام لو موجودة.\n3. اكتب المقدمة اللي توضح مين العميل وليه كلامه يهم (دور، حجم شغل، مجال).\n4. اقترح شكل البوست: صورة العميل، أو سكرين شوت من كلامه، أو فيديو 20 ثانية — وقولي أنهي واحد أقوى وليه.\n5. اكتب نسخة قصيرة للستوري ونسخة للكاروسيل.\nممنوع: تغيير كلام العميل أو تحسينه من غير إذنه، إضافة أرقام مش موجودة، أو صياغة تبان إعلان.\nالإخراج: البوست + نص رسالة أطلب بيها إذن العميل على النشر بالشكل ده.",
+  "en": "I have a customer's words: [PASTE QUOTE], about [SERVICE / PRODUCT], with the result [RESULT].\nBuild a testimonial post:\n1. Pick the strongest sentence from their words as the headline (their words, not yours).\n2. Build around it: the problem before, what we did, and the result with numbers if available.\n3. Write an intro that says who the customer is and why their words matter (role, size, field).\n4. Suggest the format: their photo, a screenshot of the message, or a 20-second video, and say which is strongest and why.\n5. Write a short story version and a carousel version.\nForbidden: editing or improving the customer's words without permission, adding numbers that are not there, or writing it like an ad.\nOutput: the post plus a message I can send asking the customer's permission to publish it this way."
+},
+{
+  "id": "social-behind-scenes",
+  "section": "social",
+  "title_ar": "محتوى كواليس من يوم شغل",
+  "title_en": "Behind-the-scenes content from a workday",
+  "desc_ar": "يطلع من يومك العادي 5 أفكار محتوى من غير تصنّع.",
+  "desc_en": "Five content ideas from an ordinary workday, without staging.",
+  "tags_ar": [
+    "كواليس",
+    "قصص",
+    "محتوى",
+    "ثقة"
+  ],
+  "tags_en": [
+    "behind the scenes",
+    "stories",
+    "content",
+    "trust"
+  ],
+  "ar": "ده وصف يوم شغل عادي عندي:\n[اكتب إيه اللي حصل: المهام، المشاكل، الناس، التفاصيل الصغيرة].\n1. اطلع 5 لحظات صالحة للمحتوى، وكل واحدة:\n- إيه اللي حصل بالظبط.\n- ليه تهم حد بره الشغل (درس، معلومة، إحساس).\n- الشكل: صورة / ريل 15 ثانية / نص قصير / ستوري.\n2. اقترح لكل واحدة أول جملة تكتبها.\n3. حدد لحظتين محتاجين إذن حد قبل النشر، وقولي إزاي أطلبه.\n4. اقترح بوست واحد «كواليس حقيقية» يبيّن طريقة شغلي مش بس نتيجته.\nممنوع: تصنّع قصة مش حصلت، أو إظهار تفاصيل عميل بدون إذن.\nالإخراج: الأفكار الخمس + ترتيب النشر + جملة تفتح بيها كل واحدة.",
+  "en": "Here is a description of an ordinary workday of mine:\n[WRITE WHAT HAPPENED: TASKS, PROBLEMS, PEOPLE, SMALL DETAILS].\n1. Pull out five moments worth posting, each with:\n- What exactly happened.\n- Why someone outside the work cares (a lesson, a fact, a feeling).\n- The format: photo / 15-second reel / short text / story.\n2. Give the first line to write for each.\n3. Mark the two moments that need someone's permission before posting, and how to ask.\n4. Suggest one true behind-the-scenes post that shows how I work, not just the result.\nForbidden: inventing a story that did not happen, or showing a client's details without permission.\nOutput: the five ideas, the posting order, and the opening line for each."
+},
+{
+  "id": "social-post-from-photo",
+  "section": "social",
+  "title_ar": "بوست من صورة عندك",
+  "title_en": "A post from a photo you have",
+  "desc_ar": "ياخد صورة في جاليريك ويطلع منها كابشن وهوك ونص بديل.",
+  "desc_en": "Turns a photo in your camera roll into a caption, hook, and alt text.",
+  "tags_ar": [
+    "كابشن",
+    "صورة",
+    "بوست",
+    "إنستجرام"
+  ],
+  "tags_en": [
+    "caption",
+    "photo",
+    "post",
+    "instagram"
+  ],
+  "ar": "عندي الصورة دي: [وصف الصورة أو ارفعها]، واتصوّرت في [المكان/الموقف].\nاعمل منها بوست:\n1. الهوك: أول سطر بيوقف السكرول، وليقته بالصورة نفسها (سؤال، ملاحظة، مفارقة).\n2. الكابشن: 3 نسخ:\n- قصيرة (سطرين) للمنشور العادي.\n- قصة (5 أسطر) بموقف من لحظة التصوير.\n- عملية (فايدة أو خطوة) مرتبطة بالصورة.\n3. النص البديل (alt text) للصورة في 12 كلمة، يوصف اللي فيها لمين مش شايفها.\n4. 8 هاشتاجات: 4 قريبة من الموضوع و4 أوسع.\n5. اقترح مكان الصورة في الكاروسيل لو هتتحول لكاروسيل.\nممنوع: وصف الصورة بكلام مبالغ فيه، أو كابشن ملهوش علاقة بالصورة.\nالإخراج: النسخ الثلاثة + alt text + الهاشتاجات + اقتراح أول تعليق تثبته.",
+  "en": "I have this photo: [DESCRIBE IT OR ATTACH IT], taken at [PLACE / MOMENT].\nTurn it into a post:\n1. Hook: the first line that stops the scroll, tied to what is actually in the photo (a question, an observation, a contradiction).\n2. Caption: three versions:\n- Short (two lines) for a normal post.\n- Story (five lines) with a moment from when it was taken.\n- Practical (a benefit or a step) connected to the photo.\n3. Alt text in 12 words, describing it for someone who cannot see it.\n4. Eight hashtags: four close to the topic and four broader.\n5. Say where it would sit if it became a carousel.\nForbidden: overblown description, or a caption unrelated to the photo.\nOutput: the three captions, the alt text, the hashtags, and a first comment to pin."
+},
+{
+  "id": "social-dm-followup",
+  "section": "social",
+  "title_ar": "متابعة في الخاص بدون إزعاج",
+  "title_en": "A DM follow-up that is not pushy",
+  "desc_ar": "رسالة تانية بعد رسالة أولى محدش رد عليها، من غير إلحاح.",
+  "desc_en": "A second message after silence, without pressure.",
+  "tags_ar": [
+    "رسائل خاصة",
+    "متابعة",
+    "تواصل",
+    "بيع"
+  ],
+  "tags_en": [
+    "dm",
+    "follow-up",
+    "outreach",
+    "sales"
+  ],
+  "ar": "بعت رسالة خاصة لـ [مين] عن [الموضوع] من [عدد] أيام ومحدش رد.\nاكتب متابعة:\n1. افتح بجملة واحدة تذكّر بالسياق بدون لوم (مفيش «بحاول أتواصل معاك تاني»).\n2. اعرض قيمة جديدة في الرسالة التانية (معلومة، مثال، حل سريع) بدل تكرار الطلب.\n3. اقترح خطوة واحدة صغيرة جداً (رد بكلمة، سؤال واحد، أو موعد 10 دقايق).\n4. اقترح صيغة إغلاق محترمة لو مفيش اهتمام، عشان أسيب الباب مفتوح ومضايقش.\n5. اكتب نسخة ثالثة أخيرة تُبعت بعد أسبوع لو لسه مفيش رد، وبتقول إنك هتوقف عن المتابعة.\nالقواعد: 60 كلمة كحد أقصى، بدون مرفقات في التانية، وبدون علامات تعجب.\nالإخراج: 3 رسائل (تانية / إغلاق / أخيرة) + قولي لو الأفضل أسيبها خالص في الحالة دي.",
+  "en": "I sent [NAME] a DM about [TOPIC] [NUMBER] days ago and got no reply.\nWrite a follow-up:\n1. Open with one line that recalls the context without blame (no just circling back).\n2. Offer something new in the second message (a fact, an example, a quick fix) instead of repeating the ask.\n3. Suggest one very small step (reply with a word, one question, or a ten-minute slot).\n4. Offer a polite closing line in case there is no interest, so the door stays open without nagging.\n5. Write a final third message to send a week later saying you will stop following up.\nRules: 60 words max, no attachments in the second, no exclamation marks.\nOutput: three messages (second, close, final) plus whether it is better to drop it entirely in this case."
+},
+{
+  "id": "social-crisis-reply",
+  "section": "social",
+  "title_ar": "رد على موجة انتقاد",
+  "title_en": "A reply to a wave of criticism",
+  "desc_ar": "خطة رد على بوست أو موقف أثار غضب، بالترتيب والكلام الصح.",
+  "desc_en": "A response plan for a post that angered people, in order and in words.",
+  "tags_ar": [
+    "أزمة",
+    "رد",
+    "سمعة",
+    "تعليقات"
+  ],
+  "tags_en": [
+    "crisis",
+    "reply",
+    "reputation",
+    "comments"
+  ],
+  "ar": "الموقف: [وصف اللي حصل]. الانتقاد الأساسي: [الملخص]. اللي حصل فعلاً: [الحقيقة].\nاعمل خطة رد:\n1. صنّف الانتقادات: 3 أنواع (صح في حقنا، misunderstanding، هجوم مش متعلق بالموضوع).\n2. القرار: نرد علنًا / نرد على الخاص / منردش / نصحّح الفكرة الأصلية — وقولي ليه.\n3. الرد العام: في 4 سطور، يبدأ باللي حصل بالفعل، بعدين الاعتراف أو التوضيح، بعدين الخطوة العملية، وبدون تبرير طويل.\n4. ردود على التعليقات: 3 نماذج (سؤال جدّي، اتهام مباشر، سخرية) — كل واحدة قصيرة ومحترمة وبدون جدال.\n5. إيه اللي مينفعش يتقال خالص في اللحظة دي (جمل تزود النار).\nالإخراج: الخطة + الرد العام + الردود الثلاثة + قولي إمتى تسكت وتشيل البوست.",
+  "en": "The situation: [WHAT HAPPENED]. The main criticism: [SUMMARY]. What actually happened: [THE FACTS].\nBuild a response plan:\n1. Sort the criticism into three kinds: right about us, a misunderstanding, and an attack unrelated to the issue.\n2. Decide: public reply / private reply / no reply / correct the original post, and why.\n3. The public reply: four lines starting with what actually happened, then the acknowledgment or clarification, then the practical step, with no long defense.\n4. Comment replies: three samples (a serious question, a direct accusation, sarcasm), each short, respectful, and not argumentative.\n5. What must not be said right now (lines that add fuel).\nOutput: the plan, the public reply, the three comment replies, and when to go quiet and take the post down."
+},
+{
+  "id": "social-launch-teaser",
+  "section": "social",
+  "title_ar": "تشويق قبل إطلاق",
+  "title_en": "Teasers before a launch",
+  "desc_ar": "3 بوستات تسبق الإطلاق وتبني توقع من غير حرق.",
+  "desc_en": "Three posts before launch that build expectation without spoiling.",
+  "tags_ar": [
+    "إطلاق",
+    "تشويق",
+    "حملة",
+    "سوشيال"
+  ],
+  "tags_en": [
+    "launch",
+    "teaser",
+    "campaign",
+    "social"
+  ],
+  "ar": "بعد [عدد] أيام هنطلق [المنتج/الخدمة]. الجمهور [الجمهور]. أهم حاجة فيه [الميزة].\nاكتب 3 بوستات تشويق، كل واحد قبل الإطلاق بفترة مختلفة:\n1. قبل 7 أيام: يفتح مشكلة أو سؤال، وميذكرش المنتج.\n2. قبل 3 أيام: يبيّن جزء صغير من الحل (لقطة، تفصيل، اسم واحد) بدون السعر.\n3. قبل يوم: موعد الإطلاق بالظبط + إيه اللي يخلي الناس تستنى (كمية محدودة، سعر إطلاق، هدية).\nالقواعد: كل بوست يشتغل لوحده حتى لو القارئ شاف واحد بس، ومفيش تشويق فاضي من غير معلومة، ومفيش وعد مش هنقدر ننفذه.\nالإخراج: 3 بوستات + اقتراح صورة لكل واحد + نسخة ستوري مختصرة + خطة الرد على الأسئلة اللي هتتكرر.",
+  "en": "In [NUMBER] days we launch [PRODUCT / SERVICE]. Audience: [AUDIENCE]. The key thing about it: [FEATURE].\nWrite three teaser posts, each at a different distance from launch:\n1. Seven days out: opens a problem or a question, without naming the product.\n2. Three days out: shows a small piece of the solution (a shot, a detail, one name), without the price.\n3. One day out: the exact launch time plus a reason to show up (limited quantity, launch price, bonus).\nRules: each post must work alone even if the reader sees only one; no empty teasing with no information; no promise we cannot keep.\nOutput: the three posts, a suggested image for each, a short story version, and a plan for answering the questions that will repeat."
 }
 );

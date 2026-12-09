@@ -307,5 +307,269 @@ Write a handoff document covering:
 6. Open questions that must be decided before build.
 7. What is out of scope for this handoff.
 Finally: a 6-point developer checklist to compare against the design before saying it is done.`
+},
+{
+  "id": "design-palette",
+  "section": "design",
+  "title_ar": "لوحة ألوان قابلة للاستخدام",
+  "title_en": "A palette you can actually use",
+  "desc_ar": "ألوان أساسية وثانوية بتباين مقروء، مش مجموعة ألوان حلوة على الشاشة بس.",
+  "desc_en": "Primary and secondary colors with readable contrast, not just pretty swatches.",
+  "tags_ar": [
+    "ألوان",
+    "لوحة",
+    "تباين",
+    "هوية"
+  ],
+  "tags_en": [
+    "colors",
+    "palette",
+    "contrast",
+    "identity"
+  ],
+  "ar": "اعمل لوحة ألوان لمشروع [اسم المشروع] في مجال [المجال]، والإحساس المطلوب [هادئ / جاد / مرح / فاخر / تقني].\n1. لون أساسي واحد + لون ثانوي واحد + 3 ألوان محايدة (فاتح، وسط، غامق) + لون تنبيه واحد للنجاح/الخطأ لو محتاج.\n2. لكل لون: الكود HEX وRGB، واستخدامه الأساسي (خلفية، نص، زر، حالة).\n3. التباين: احسب نسبة التباين بين كل نص وخلفيته، وقولي أي تركيبة بتفشل في معيار WCAG AA (4.5:1 للنص العادي، 3:1 للنص الكبير) واقترح بديل.\n4. نسخة فاتحة ونسخة غامقة: إيه اللي بيتغير في كل وضع.\n5. محاكاة عمى الألوان: قولي أي تركيبة بتتلخبط (أحمر/أخضر مثلاً) وإزاي تفرق بشكل تاني غير اللون.\nالإخراج: جدول الألوان + 5 أمثلة استخدام جاهزة + 3 تحذيرات عملية.",
+  "en": "Build a color palette for [PROJECT] in [FIELD], with the feel [calm / serious / playful / premium / technical].\n1. One primary, one secondary, three neutrals (light, mid, dark), and one alert color for success and error if needed.\n2. For each color: HEX and RGB, and its main use (background, text, button, state).\n3. Contrast: calculate the ratio for each text-on-background pair, flag any combination failing WCAG AA (4.5:1 for body text, 3:1 for large), and propose a replacement.\n4. Light and dark versions: what changes in each mode.\n5. Color blindness: which pairs confuse (red and green for example) and how to separate them by something other than color.\nOutput: the color table, five ready usage examples, and three practical warnings."
+},
+{
+  "id": "design-type-scale",
+  "section": "design",
+  "title_ar": "مقياس خطوط وتسلسل هرمي",
+  "title_en": "A type scale and hierarchy",
+  "desc_ar": "أحجام ثابتة لكل مستوى نص، عشان الصفحة تبان مرتبة من غير تفكير.",
+  "desc_en": "Fixed sizes for every text level so pages stay tidy without decisions.",
+  "tags_ar": [
+    "خطوط",
+    "تايبوغرافي",
+    "تسلسل",
+    "واجهة"
+  ],
+  "tags_en": [
+    "typography",
+    "type scale",
+    "hierarchy",
+    "ui"
+  ],
+  "ar": "محتاج مقياس خطوط لواجهة [موقع / تطبيق / عرض تقديمي] بلغة [عربي / إنجليزي / الاثنين].\n1. الخط: اقترح خط أساسي للنصوص وخط للعناوين، بشرط إن الاتنين يدعموا العربي لو محتاجين، واذكر بديل احتياطي.\n2. المقياس: حدد أحجام لكل مستوى (H1، H2، H3، نص أساسي، نص صغير، تسمية، رقم كبير)، بنسبة واضحة (1.25 أو 1.333) وليس أرقام عشوائية.\n3. المسافة بين السطور: نسبة لكل مستوى، ومتى تزودها (نص عربي طويل).\n4. الأوزان: أنهي وزن لكل مستوى، وقولي إمتى تستخدم العريض بدل تغيير الحجم.\n5. الطول: أقصى عرض للسطر (بالأحرف) للنص الطويل، ومتى تقسم الفقرة.\n6. موبايل: إيه اللي بيتصغر وإيه اللي يفضل زي ما هو.\nالإخراج: جدول كامل (المستوى / الحجم ديسكتوب / الحجم موبايل / الوزن / المسافة / الاستخدام) + مثال تطبيقي على قسم واحد.",
+  "en": "I need a type scale for a [WEBSITE / APP / DECK] in [ARABIC / ENGLISH / BOTH].\n1. Typeface: suggest one for body and one for headings, both supporting Arabic if needed, with a fallback.\n2. Scale: sizes for each level (H1, H2, H3, body, small, label, big number) on a clear ratio (1.25 or 1.333), not arbitrary numbers.\n3. Line height: a ratio per level, and when to increase it (long Arabic text).\n4. Weights: which weight per level, and when to use bold instead of a bigger size.\n5. Measure: max line width in characters for long text, and when to break a paragraph.\n6. Mobile: what shrinks and what stays the same.\nOutput: a full table (level / desktop size / mobile size / weight / line height / use) plus one applied example section."
+},
+{
+  "id": "design-poster",
+  "section": "design",
+  "title_ar": "بوست أو ملصق لحدث",
+  "title_en": "An event poster",
+  "desc_ar": "معلومة واحدة أساسية، والباقي يقرأ في ترتيب واضح.",
+  "desc_en": "One main message, the rest read in a clear order.",
+  "tags_ar": [
+    "بوست",
+    "ملصق",
+    "حدث",
+    "تخطيط"
+  ],
+  "tags_en": [
+    "poster",
+    "event",
+    "layout",
+    "print"
+  ],
+  "ar": "صمّم بوست لـ[الحدث]، والمقاس [A4 / A3 / مربع للسوشيال].\n1. المعلومة الأساسية: حاجة واحدة بس (اسم الحدث أو الفايدة)، وأكبر عنصر في التصميم.\n2. الترتيب البصري: من أول حاجة العين تشوفها لحد آخر حاجة، في 4 خطوات واضحة.\n3. باقي المعلومات: التاريخ، المكان، الوقت، السعر، طريقة الحجز — بحجم يقرأ من مسافة [متر]، ومجموعة في مكان واحد.\n4. الصورة أو الجرافيك: عنصر واحد قوي، وقولي إيه اللي يتشال منها عشان ما تزحمش النص.\n5. الألوان: خلفية ولون نص وتباين، مع مراعاة الطباعة لو التصميم للطبع.\n6. مساحة فاضية: حدد نسبة المساحة الفاضية المطلوبة، وقولي فين مهمة بالظبط.\nممنوع: أكتر من خطين، أكتر من 3 أحجام نص، أو معلومات مكررة.\nالإخراج: وصف التصميم كامل بالقياسات + نسخة للسوشيال بنسبة 4:5 + قولي إيه أهم حاجة الناس هتشوفها لو شافت البوست ثانية واحدة.",
+  "en": "Design a poster for [EVENT], size [A4 / A3 / square for social].\n1. The main message: one thing only (the event name or the benefit), and the largest element in the design.\n2. Visual order: what the eye hits first through fourth, in four clear steps.\n3. The rest: date, place, time, price, how to book, sized to read from [METERS] away and grouped in one place.\n4. Image or graphic: one strong element, and what to remove from it so it does not crowd the text.\n5. Color: background, text color, contrast, and print-safe choices if it is going to print.\n6. Negative space: the share of empty space needed, and exactly where it matters.\nForbidden: more than two typefaces, more than three text sizes, or repeated information.\nOutput: the full design described with measurements, a 4:5 social version, and what people will actually see in the first second."
+},
+{
+  "id": "design-menu",
+  "section": "design",
+  "title_ar": "قائمة مطعم أو كافيه",
+  "title_en": "A restaurant or cafe menu",
+  "desc_ar": "تنظيم الأصناف والأسعار عشان العين تلاقي بسرعة وتطلب أسهل.",
+  "desc_en": "Organizes items and prices so the eye finds things fast.",
+  "tags_ar": [
+    "قائمة",
+    "مطعم",
+    "كافيه",
+    "تخطيط"
+  ],
+  "tags_en": [
+    "menu",
+    "restaurant",
+    "cafe",
+    "layout"
+  ],
+  "ar": "صمّم قائمة لـ[مطعم / كافيه] اسمها [الاسم]، وفيها [عدد] صنف، والمقاس [A4 / A3 / قائمة يد].\n1. الأقسام: رتب الأصناف في 4–6 أقسام منطقية، وحط كل قسم في مكان واضح، والأكثر ربحية في مكان العين بتروح له أول.\n2. التسلسل: اسم الصنف، وصف في 6 كلمات كحد أقصى، والسعر. قولي إيه اللي يتشال من الوصف (المكونات الكاملة، الكلام الرومانسي).\n3. الأسعار: شكل موحد (بدون .00)، ومحاذاة واضحة، وإبراز 3 أصناف بس (توصية الشيف / الأكثر طلباً) بعلامة واحدة.\n4. التايبوغرافي: حجم الاسم والسعر والوصف، والمسافة بين الأصناف عشان القارئ ميخلطش بينهم.\n5. الصور: لو فيه صور، كام صورة كحد أقصى وفين تتوضع.\n6. الطباعة: لو هتتطبع، ألوان آمنة ومقاس مقروء في إضاءة المطعم.\nالإخراج: وصف التخطيط + ترتيب الأصناف + ملاحظات تنفيذ للمصمم + نسخة قائمة QR مبسطة.",
+  "en": "Design a menu for [RESTAURANT / CAFE] called [NAME], with [NUMBER] items, size [A4 / A3 / handheld].\n1. Sections: group items into four to six logical sections, each clearly placed, with the most profitable items where the eye lands first.\n2. Order: item name, a description of six words max, and the price. Say what to cut from descriptions (full ingredient lists, flowery writing).\n3. Prices: one format (no .00), clear alignment, and highlight only three items (chef's pick / most ordered) with one marker.\n4. Typography: sizes for name, price, and description, and the spacing between items so lines do not blur together.\n5. Photos: if any, the maximum number and where they go.\n6. Print: if printed, safe colors and a size readable in restaurant lighting.\nOutput: the layout description, the item order, production notes for the designer, and a simplified QR menu version."
+},
+{
+  "id": "design-packaging",
+  "section": "design",
+  "title_ar": "تصميم عبوة منتج",
+  "title_en": "Product packaging design",
+  "desc_ar": "كل وش في العبوة بيقول حاجة، والرف بيقرر في ثانيتين.",
+  "desc_en": "Every panel says something, and the shelf decides in two seconds.",
+  "tags_ar": [
+    "تغليف",
+    "عبوة",
+    "منتج",
+    "طباعة"
+  ],
+  "tags_en": [
+    "packaging",
+    "product",
+    "print",
+    "shelf"
+  ],
+  "ar": "صمّم عبوة لـ[المنتج]، النوع [علبة كرتون / كيس / برطمان / زجاجة]، والسعر [السعر]، والبيع في [سوبرماركت / أونلاين / صيدلية].\n1. الوش الأمامي: اسم المنتج، الفايدة في 3 كلمات، نوع المنتج، والحجم — بترتيب واضح يقرأ من مسافة متر.\n2. العنصر المميز: لون أو شكل واحد يخلي العبوة تتعرف وسط الرف، وقولي إيه اللي منافسينك بيعملوه عشان نتجنبه.\n3. الأوشاش التانية: وش خلفي (المكونات، الاستخدام، التحذيرات)، ووش جانبي (طريقة الاستخدام خطوة بخطوة).\n4. المعلومات الإلزامية: الحجم، بلد الصنع، تاريخ الانتهاء ومكانه، الباركود، وأي بيانات مطلوبة للجهة الرقابية — وحدد مكان كل واحدة.\n5. الطباعة: عدد الألوان، نوع المادة، وإيه اللي بيتغير لو المادة اختلفت (كرتون مطفي vs لامع).\n6. الوضوح: أي نص لازم يكون أكبر من [حجم] عشان يقرأ على الرف.\nالإخراج: وصف كل وش بالمحتوى والترتيب + قائمة معلومات ناقصة محتاجة قرار + 3 ملاحظات تصنيع.",
+  "en": "Design packaging for [PRODUCT], type [carton box / pouch / jar / bottle], price [PRICE], sold in [SUPERMARKET / ONLINE / PHARMACY].\n1. Front panel: product name, benefit in three words, product type, and size, in an order that reads from a meter away.\n2. The distinctive element: one color or shape that makes it findable on a shelf, and what competitors do that we should avoid.\n3. Other panels: back (ingredients, use, warnings) and side (step-by-step use).\n4. Required information: size, country of origin, expiry and where it sits, barcode, and any regulator-required data, with a place for each.\n5. Production: number of colors, material, and what changes if the material changes (matte versus gloss carton).\n6. Legibility: the minimum text size that still reads on a shelf.\nOutput: each panel described with content and order, a list of missing information that needs a decision, and three production notes."
+},
+{
+  "id": "design-business-card",
+  "section": "design",
+  "title_ar": "كارت شخصي أو بطاقة تعريف",
+  "title_en": "A business card",
+  "desc_ar": "الاسم والدور وطريقة تواصل واحدة، والباقي اختياري.",
+  "desc_en": "Name, role, one way to reach you, and nothing competing.",
+  "tags_ar": [
+    "كارت",
+    "بطاقة",
+    "هوية",
+    "طباعة"
+  ],
+  "tags_en": [
+    "business card",
+    "identity",
+    "print",
+    "brand"
+  ],
+  "ar": "صمّم كارت شخصي لـ[الاسم]، [الدور] في [الشركة/المشروع]، والمقاس 9×5 سم.\n1. الوش الأمامي: الاسم (أكبر عنصر)، الدور في سطر واحد، والشعار أو علامة صغيرة. مفيش أي حاجة تانية.\n2. الوش الخلفي: وسيلة تواصل أساسية واحدة بارزة (رقم أو إيميل أو QR)، ومعاها 2 وسائل تانية بحجم أصغر.\n3. QR: لو موجود، حدد حجمه (2×2 سم على الأقل) واختبره من مسافة 20 سم، وقولي إيه اللي يفتح بالظبط.\n4. التايبوغرافي: خط واحد، 3 أحجام بس، ومسافة كافية حوالين الاسم.\n5. الطباعة: مادة الكارت، اللون، والتشطيب (مطفي / لامع / بارز) — وقولي أنهي واحد بيليق بالمجال.\n6. الأخطاء اللي تتجنبها: إيميل شخصي غير مهني، أيقونات كتير، نص على الحرف، ألوان مش متناسقة.\nالإخراج: وصف الوشين بالقياسات + نسخة عربية ونسخة إنجليزية + قائمة المعلومات اللي محتاج أجهزها قبل الطبع.",
+  "en": "Design a business card for [NAME], [ROLE] at [COMPANY / PROJECT], 9x5 cm.\n1. Front: the name as the largest element, the role in one line, and the logo or a small mark. Nothing else.\n2. Back: one primary way to reach you, prominent (phone, email, or QR), with two more at a smaller size.\n3. QR: if used, its size (at least 2x2 cm), tested from 20 cm away, and what it opens.\n4. Typography: one typeface, three sizes only, and enough space around the name.\n5. Production: card stock, color, and finish (matte / gloss / embossed), and which suits the field.\n6. Mistakes to avoid: an unprofessional personal email, too many icons, text at the edge, clashing colors.\nOutput: both sides described with measurements, an Arabic and an English version, and the information I need to prepare before printing."
+},
+{
+  "id": "design-email-template",
+  "section": "design",
+  "title_ar": "قالب إيميل يقرأ على الموبايل",
+  "title_en": "An email template that reads on a phone",
+  "desc_ar": "عمود واحد، عرض ثابت، وأزرار تتحس بالصابع.",
+  "desc_en": "One column, fixed width, buttons a thumb can hit.",
+  "tags_ar": [
+    "إيميل",
+    "قالب",
+    "نشرة",
+    "تصميم"
+  ],
+  "tags_en": [
+    "email",
+    "template",
+    "newsletter",
+    "design"
+  ],
+  "ar": "اعمل قالب إيميل لـ[نشرة / إعلان / رسالة ترحيب]، والجمهور بيفتحه على الموبايل أكتر.\n1. العرض: عمود واحد بعرض 600 بكسل كحد أقصى، ومسافة 20 بكسل من الجناب على الموبايل.\n2. الترتيب: عنوان في 40 حرف كحد أقصى، صورة واحدة بس في الأول (أو ولا حاجة)، نص في فقرات قصيرة، وزرار واحد أساسي.\n3. الزرار: عرض كامل على الموبايل، ارتفاع 44 بكسل على الأقل، ولون يبان مع الخلفية، ونص بيقول إيه اللي هيحصل.\n4. الخط: حجم 16 بكسل للنص الأساسي، 22 للعنوان، ومتباعدش الكلام بمسافات غريبة.\n5. الصور: نسبة ثابتة، ونص بديل لكل صورة، وحجم أقل من 150 كيلوبايت.\n6. الوضع الغامق: إزاي القالب يبان لو العميل بيفتح بـdark mode.\nالإخراج: وصف القالب (سكشن سكشن) + نسخة نصية بسيطة كاحتياط + تشيك ليست قبل الإرسال (روابط، alt text، وزن، اختبار على موبايل).",
+  "en": "Build an email template for [NEWSLETTER / PROMOTION / WELCOME], mostly opened on phones.\n1. Width: single column, 600 px max, with 20 px side padding on mobile.\n2. Order: a headline under 40 characters, one image at most at the top (or none), short paragraphs, and one primary button.\n3. The button: full width on mobile, at least 44 px tall, a color that stands out from the background, and text saying what happens.\n4. Type: 16 px body, 22 px heading, and no odd letter spacing.\n5. Images: fixed ratio, alt text for each, under 150 KB.\n6. Dark mode: how the template reads when the client opens it in dark mode.\nOutput: the template described section by section, a plain-text fallback, and a pre-send checklist (links, alt text, weight, phone test)."
+},
+{
+  "id": "design-wireframe",
+  "section": "design",
+  "title_ar": "ويرفريم صفحة هبوط",
+  "title_en": "A landing page wireframe",
+  "desc_ar": "ترتيب الأقسام والهدف من كل قسم قبل أي تصميم.",
+  "desc_en": "Section order and the job of each, before any visual design.",
+  "tags_ar": [
+    "ويرفريم",
+    "صفحة هبوط",
+    "تخطيط",
+    "تحويل"
+  ],
+  "tags_en": [
+    "wireframe",
+    "landing page",
+    "layout",
+    "conversion"
+  ],
+  "ar": "اعمل ويرفريم لصفحة هبوط لـ[المنتج/الخدمة]، والزائر جايلها من [إعلان / بحث / سوشيال]، والهدف [تسجيل / شراء / اتصال].\n1. ترتيب الأقسام: من أول شاشة لحد آخر قسم، وكل قسم:\n- هدفه في جملة (إيه اللي المفروض يحصل للزائر بعده).\n- العناصر (عنوان، نص، صورة، زرار، دليل).\n- السؤال اللي بيجاوب عليه.\n2. أول شاشة: العنوان، الوعد، الدليل السريع، والزرار — بدون أي حاجة تانية.\n3. مكان الدليل: فين بالظبط يظهر أول شهادة أو رقم، وقولي ليه في المكان ده.\n4. الشك: كل قسم لازم يشيل شك واحد (غالي؟ مش هيشتغل معايا؟ محتاج وقت؟).\n5. الموبايل: أنهي أقسام تتشال أو تتحول لعنصر مختصر على الشاشة الصغيرة.\nالإخراج: الويرفريم مكتوب (سكشن / هدف / عناصر) + طول تقريبي للصفحة + 3 أسئلة محتاج إجابة عليها قبل التصميم.",
+  "en": "Wireframe a landing page for [PRODUCT / SERVICE], with visitors arriving from [AD / SEARCH / SOCIAL], and the goal [SIGNUP / PURCHASE / CALL].\n1. Section order: from the first screen to the last, each with:\n- Its job in one sentence (what should happen to the visitor next).\n- Its elements (headline, text, image, button, proof).\n- The question it answers.\n2. First screen: the headline, the promise, quick proof, and the button, with nothing else.\n3. Proof placement: where the first testimonial or number appears, and why there.\n4. Doubt: each section must remove one doubt (too expensive? will it work for me? too much time?).\n5. Mobile: which sections get cut or collapsed on a small screen.\nOutput: the wireframe written out (section / job / elements), approximate page length, and three questions I need answered before design."
+},
+{
+  "id": "design-app-screens",
+  "section": "design",
+  "title_ar": "شاشات تدفق في التطبيق",
+  "title_en": "Screens for an app flow",
+  "desc_ar": "شاشة لكل خطوة، وحالة لكل احتمال، مش شاشة سعيدة واحدة.",
+  "desc_en": "One screen per step, plus every state, not just the happy path.",
+  "tags_ar": [
+    "تطبيق",
+    "شاشات",
+    "تدفق",
+    "UX"
+  ],
+  "tags_en": [
+    "app",
+    "screens",
+    "flow",
+    "ux"
+  ],
+  "ar": "صمّم شاشات تدفق [اسم التدفق: تسجيل / طلب / دفع] في تطبيق [نوع التطبيق].\n1. الشاشات الأساسية: اذكر كل خطوة بالترتيب، وكل شاشة فيها: العنصر الأساسي، الحقول أو الاختيارات، والزرار.\n2. الحالات: لكل شاشة اكتب الحالات المطلوبة — تحميل، فاضي، خطأ، نجاح، وبدون اتصال — وقولي إيه اللي يظهر في كل حالة.\n3. التحقق: فين تظهر رسائل الخطأ بالظبط (جنب الحقل مش في آخر الشاشة)، وإيه نصها.\n4. الرجوع: إيه اللي يحصل لو المستخدم داس رجوع في كل خطوة، وهل بياناته بتتحفظ.\n5. الخطوات اللي تتشال: أي خطوة أو حقل مش ضروري في التدفق ده، وقولي إيه اللي بيخسره المستخدم لو اتشالت.\n6. الموبايل: مناطق اللمس (44 بكسل على الأقل)، ومكان الزرار الأساسي في متناول الإبهام.\nالإخراج: جدول الشاشات والحالات + قائمة الحقول مع سبب كل حقل + عدّاد الخطوات قبل وبعد التقليل.",
+  "en": "Design the screens for the [FLOW NAME: signup / order / payment] flow in a [APP TYPE].\n1. Core screens: every step in order, with each screen's main element, its fields or choices, and its button.\n2. States: for each screen, the required states (loading, empty, error, success, offline), and what shows in each.\n3. Validation: where error messages appear (beside the field, not at the bottom) and their wording.\n4. Back behavior: what happens if the user hits back at each step, and whether their data is kept.\n5. Steps to remove: any step or field that is not needed, and what the user loses if it goes.\n6. Mobile: touch targets (44 px minimum) and the primary button within thumb reach.\nOutput: the screen and state table, the field list with a reason for each, and the step count before and after trimming."
+},
+{
+  "id": "design-accessibility",
+  "section": "design",
+  "title_ar": "فحص وصول سريع للتصميم",
+  "title_en": "A quick accessibility pass",
+  "desc_ar": "ألوان وخطوط وترتيب وأزرار: 7 فحوص تمنع مشاكل حقيقية.",
+  "desc_en": "Color, type, order, and targets: seven checks that catch real problems.",
+  "tags_ar": [
+    "وصول",
+    "إمكانية استخدام",
+    "تباين",
+    "UX"
+  ],
+  "tags_en": [
+    "accessibility",
+    "usability",
+    "contrast",
+    "ux"
+  ],
+  "ar": "راجع التصميم/الشاشة دي من ناحية الوصول: [وصف الشاشة أو ارفع الصورة].\nافحص 7 حاجات بالترتيب:\n1. التباين: كل نص على خلفيته، وقولي النسبة وأي تركيبة أقل من 4.5:1.\n2. الحجم: أي نص أقل من 14 بكسل، وأي زرار أقل من 44×44 بكسل.\n3. الاعتماد على اللون لوحده: أي معلومة بتوصل باللون بس (خطأ، رابط، حالة) — واقترح بديل (أيقونة، خط، كلمة).\n4. الترتيب المنطقي: لو شلت الألوان والصورة، هل الترتيب لسه مفهوم؟\n5. النصوص البديلة: كل صورة أو أيقونة مهمة لها وصف، والأيقونة الزخرفية تتشال من الترتيب.\n6. التكبير: إيه اللي بيتكسر لو المستخدم كبّر الخط 200%؟\n7. الحركة: أي أنيميشن أطول من 5 ثواني أو بيتكرر بدون إيقاف.\nالإخراج: جدول (المشكلة / الخطورة / الإصلاح) + أهم 3 إصلاحات بتأثر أكبر + قولي أي مشكلة مش قادر أتأكد منها من الوصف.",
+  "en": "Review this screen for accessibility: [DESCRIBE IT OR ATTACH THE IMAGE].\nRun seven checks in order:\n1. Contrast: every text on its background, with the ratio, and any pair under 4.5:1.\n2. Size: any text under 14 px, any button under 44x44 px.\n3. Color-only meaning: any information carried by color alone (error, link, state), with a fix (icon, underline, word).\n4. Logical order: if you remove color and imagery, does the order still make sense?\n5. Alternatives: every meaningful image or icon has a description, and decorative icons are kept out of the reading order.\n6. Zoom: what breaks if the user increases text size by 200%?\n7. Motion: any animation longer than five seconds or looping with no pause.\nOutput: a table (issue / severity / fix), the three fixes with the biggest impact, and any issue you cannot confirm from the description."
+},
+{
+  "id": "design-motion",
+  "section": "design",
+  "title_ar": "قواعد حركة قصيرة",
+  "title_en": "Short motion rules",
+  "desc_ar": "مدة وحركة كل انتقال، عشان الواجهة تحس سريعة مش بطيئة.",
+  "desc_en": "Duration and easing per transition, so the interface feels fast.",
+  "tags_ar": [
+    "حركة",
+    "انتقالات",
+    "أنيميشن",
+    "واجهة"
+  ],
+  "tags_en": [
+    "motion",
+    "transitions",
+    "animation",
+    "ui"
+  ],
+  "ar": "محتاج قواعد حركة لواجهة [تطبيق / موقع]، والإحساس المطلوب [سريع / هادئ / مرح].\n1. المدد: حدد مدة لكل نوع انتقال — ظهور عنصر، فتح قائمة، انتقال شاشة، رسالة خطأ — بشرط ألا يزيد أي انتقال عن 300 مللي ثانية إلا لو في سبب.\n2. التسارع: نوع الـeasing لكل حالة (دخول سريع وخروج أبطأ، حركة طبيعية للعناصر اللي بتتحرك من مكانها).\n3. الحركة من المصدر: العنصر الجديد يطلع من المكان اللي المستخدم داس عليه، وقولي إزاي يتنفذ.\n4. حالات التحميل: skeleton ولا spinner؟ وامتى تستخدم كل واحد.\n5. احترام المستخدم: إيه اللي يحصل لو النظام طالب تقليل الحركة (prefers-reduced-motion).\n6. الممنوعات: أنيميشن بيأخر المستخدم، حركة بتشتغل أكتر من مرة بدون سبب، تأثيرات بتلفت الانتباه عن المهمة.\nالإخراج: جدول (الانتقال / المدة / الـeasing / ملاحظة) + مثال تطبيقي على زرار وفتح نافذة + تشيك ليست للمطور.",
+  "en": "I need motion rules for a [APP / WEBSITE], with the feel [fast / calm / playful].\n1. Durations: pick a duration per transition type (element appear, menu open, screen change, error message), and nothing above 300 ms without a reason.\n2. Easing: the easing per case (fast in, slower out, natural motion for elements moving from a position).\n3. Origin: new elements appear from where the user tapped, and how that is implemented.\n4. Loading: skeleton or spinner, and when to use each.\n5. Respect: what happens when the system asks for reduced motion (prefers-reduced-motion).\n6. Prohibitions: animation that delays the user, motion that replays with no reason, effects that pull attention from the task.\nOutput: a table (transition / duration / easing / note), an applied example for a button and a modal, and a developer checklist."
+},
+{
+  "id": "design-app-icon",
+  "section": "design",
+  "title_ar": "أيقونة تطبيق وكل مقاساتها",
+  "title_en": "An app icon and all its sizes",
+  "desc_ar": "أيقونة تتعرف على شاشة مليانة أيقونات، وملف جاهز للمتاجر.",
+  "desc_en": "An icon that stands out on a crowded home screen, exported for the stores.",
+  "tags_ar": [
+    "أيقونة",
+    "تطبيق",
+    "لوجو",
+    "متجر"
+  ],
+  "tags_en": [
+    "app icon",
+    "app",
+    "logo",
+    "store"
+  ],
+  "ar": "صمّم أيقونة تطبيق لـ[اسم التطبيق]، ووظيفته [الوظيفة]، ومستخدمه [المستخدم].\n1. الفكرة: عنصر واحد بسيط أو حرف واحد، بدون تفاصيل صغيرة، وبدون نص (إلا لو كلمة واحدة قوية جداً).\n2. التمييز: قولي 3 ألوان أو أشكال بتميز التطبيقات المنافسة، ونختار حاجة مختلفة عنهم.\n3. الاختبار: هل تتعرف عليها على 40 بكسل؟ قيّم الفكرة على 3 أحجام: 1024، 180، 40 بكسل.\n4. الخلفية: لون واحد أو تدرج بسيط، وحدود آمنة عشان الأنظمة اللي بتقص الحواف.\n5. النسخ المطلوبة: iOS (1024 بدون شفافية)، Android (512 مع مفتاح)، favicon (32 و16)، وأيقونة سوداء/بيضاء لو محتاجة.\nالإخراج: وصف الأيقونة (الشكل، اللون، المساحة الفاضية) + 3 أفكار بديلة + قائمة الملفات المطلوبة بأحجامها.",
+  "en": "Design an app icon for [APP NAME], which does [FUNCTION], for [USER].\n1. Idea: one simple shape or a single letter, no small detail, no text unless it is one very strong word.\n2. Differentiation: name three colors or shapes competitors use, and pick something different.\n3. Test: does it read at 40 px? Judge the idea at 1024, 180, and 40 px.\n4. Background: one color or a simple gradient, with safe margins for systems that crop the edges.\n5. Required exports: iOS (1024, no transparency), Android (512 with key), favicon (32 and 16), and a black or white version if needed.\nOutput: the icon described (shape, color, negative space), three alternative ideas, and the file list with sizes."
 }
 );

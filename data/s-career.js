@@ -345,5 +345,269 @@ Turn each into an achievement line:
 5. For each line, how I would measure the impact if it is not tracked.
 Finally: the top 5 achievements for the target role [TITLE], and any duty with no clear achievement and how to handle it.
 Rules: no exaggeration, and never claim a team result alone.`
+},
+{
+  "id": "career-portfolio",
+  "section": "career",
+  "title_ar": "بورتفوليو يعرض شغلك صح",
+  "title_en": "A portfolio that shows the work",
+  "desc_ar": "3 مشاريع بس، كل واحد بفكرة وقرار ونتيجة.",
+  "desc_en": "Three projects only, each with the thinking, the decision, the result.",
+  "tags_ar": [
+    "بورتفوليو",
+    "أعمال",
+    "مشاريع",
+    "تقديم"
+  ],
+  "tags_en": [
+    "portfolio",
+    "work",
+    "projects",
+    "showcase"
+  ],
+  "ar": "عايز أعمل بورتفوليو لشغلي كـ[المجال]، ومشاريعي: [اكتب 5–8 مشاريع في سطر لكل واحد].\n1. الاختيار: اختار 3 مشاريع بس، وقولي ليه دول، وإيه اللي يخليهم يبينوا مهارتك أحسن من غيرهم.\n2. لكل مشروع: المشكلة، دوري بالظبط (أنا عملت إيه ومن عمل إيه تاني)، القرار الصعب اللي اتاخد وليه، والنتيجة برقم أو أثر واضح.\n3. الشكل: إيه اللي يظهر في أول شاشة، وكام صورة أو نموذج، وإيه اللي يتشال (العمليات الطويلة، اللقطات اللي مش بتضيف).\n4. الترتيب: أنهي مشروع أول وليه، والترتيب بيعمل إيه في انطباع الزائر.\n5. السرية: لو شغل تحت اتفاقية سرية، إزاي تعرضه (نموذج بدون بيانات، وصف الطريقة بدون العميل، أو رقم النتيجة بس).\n6. الصفحة الشخصية: نبذة في 3 أسطر، وإيه اللي يعمله الزائر بعد ما يشوف الشغل.\nالإخراج: هيكل البورتفوليو + نص كل مشروع + قائمة الصور المطلوبة + نسخة PDF من صفحتين.",
+  "en": "I want a portfolio for my work as [FIELD]. My projects: [LIST 5–8, ONE LINE EACH].\n1. Selection: pick three only, and say why those, and what makes them show your skill better than the rest.\n2. Per project: the problem, my exact role (what I did and what others did), the hard decision and why, and the result as a number or clear effect.\n3. Form: what appears on the first screen, how many images or mockups, and what to cut (long process shots, images that add nothing).\n4. Order: which project goes first and why, and what the order does to the visitor's impression.\n5. Confidentiality: for work under an NDA, how to show it (a mockup without data, the method without the client, or the result number only).\n6. About: a three-line bio, and what the visitor should do after seeing the work.\nOutput: the portfolio structure, the text for each project, the image list, and a two-page PDF version."
+},
+{
+  "id": "career-cv-gap",
+  "section": "career",
+  "title_ar": "شرح فجوة في السيرة",
+  "title_en": "Explain a gap in your CV",
+  "desc_ar": "فجوة سنتين أو تغيير مجال، بصياغة صادقة وقصيرة.",
+  "desc_en": "A two-year gap or a field change, worded honestly and briefly.",
+  "tags_ar": [
+    "سيرة",
+    "فجوة",
+    "مقابلة",
+    "شرح"
+  ],
+  "tags_en": [
+    "cv",
+    "gap",
+    "interview",
+    "explain"
+  ],
+  "ar": "عندي فجوة في السيرة [المدة] بسبب [السبب: دراسة / رعاية أسرة / صحة / بحث عن عمل / سفر / مشروع خاص]، والدور اللي بقدم عليه [الدور].\n1. الصياغة في السيرة: هل تتكتب ولا تتسيب؟ لو تتكتب، إزاي في سطر واحد بدون شرح زيادة.\n2. الإجابة في المقابلة: 3 صيغ مختلفة (مباشرة، مختصرة، مفصلة) وكل واحدة في 30–45 ثانية.\n3. التحويل: إزاي تربط الفترة دي بحاجة إيجابية حقيقية (مهارة اتعلمتها، مشروع، تنظيم وقت) بدون تلفيق.\n4. السؤال المتوقع بعدها: «طب إزاي هتتعامل لو حصل تاني؟» وإجابته.\n5. اللي تتجنبه: الاعتذار الزيادة، الشرح الطويل، الكذب، والتقليل من الفترة.\n6. الدوران: إزاي ترجع تركيز المحادثة على شغلك الحالي خلال جملة واحدة.\nالإخراج: السطر في السيرة + الصيغ الثلاث + الرد على السؤال المتوقع + 3 جمل ممنوعة.",
+  "en": "I have a [DURATION] gap in my CV because of [REASON: STUDY / FAMILY CARE / HEALTH / JOB SEARCH / TRAVEL / OWN PROJECT], and I am applying for [ROLE].\n1. On the CV: include it or not? If yes, how in one line without extra explanation.\n2. In the interview: three versions (direct, short, detailed), each 30–45 seconds.\n3. Reframe: how to connect that period to something genuinely positive (a skill, a project, better organization) without inventing anything.\n4. The follow-up question: how will you handle it if it happens again, with an answer.\n5. Avoid: over-apologizing, long explanations, lying, and diminishing the period.\n6. Redirect: how to bring the conversation back to your current work in one sentence.\nOutput: the CV line, the three versions, the answer to the follow-up, and three lines never to say."
+},
+{
+  "id": "career-change-plan",
+  "section": "career",
+  "title_ar": "خطة تحول مهني",
+  "title_en": "A career change plan",
+  "desc_ar": "من مجال لمجال: المهارات المطلوبة، الفجوة، وأول خطوة واقعية.",
+  "desc_en": "Field to field: the skills needed, the gap, and a realistic first step.",
+  "tags_ar": [
+    "تحول مهني",
+    "خطة",
+    "مهارات",
+    "مسار"
+  ],
+  "tags_en": [
+    "career change",
+    "plan",
+    "skills",
+    "path"
+  ],
+  "ar": "أنا حاليًا [المجال/الدور] وعايز أتحول لـ[المجال/الدور]، وعندي [المدة] أشتغل فيها على التحول، وعندي [الوقت المتاح في الأسبوع].\n1. الفجوة: 8 مهارات مطلوبة في المجال الجديد، وقيّم كل واحدة عندي (موجودة / جزئية / ناقصة) بترتيب أهميتها.\n2. الخطة: 3 مراحل (أساسيات، تطبيق، إثبات)، كل مرحلة فيها: إيه اللي هتعمله، المخرج، ومدة.\n3. الإثبات: 3 مشاريع أو أعمال صغيرة تعملها تثبت إنك قادر، وقولي أنهي واحد يبقى أهم في السيرة.\n4. الجسر: إزاي تستخدم خبرتك القديمة كميزة في المجال الجديد (مش كحاجة تتخبى).\n5. الرفض: إزاي تتكلم عن التحول في المقابلة بدون ما تبان مش متأكد.\n6. الواقعية: إيه اللي مش هتقدر توصله في [المدة]، وإيه اللي يخليك تعيد النظر في الخطة.\nالإخراج: خطة 12 أسبوع + قائمة المهارات والفجوة + المشاريع الثلاثة + صيغة الإجابة على «ليه غيرت مجالك؟».",
+  "en": "I am currently a [CURRENT ROLE] and want to move into [TARGET ROLE]. I have [DURATION] to work on the move and [TIME PER WEEK].\n1. The gap: eight skills required in the new field, each rated (have it / partial / missing), ordered by importance.\n2. The plan: three phases (foundations, application, proof), each with what you do, the output, and the duration.\n3. Proof: three small projects or pieces of work that show you can do it, and which one matters most on the CV.\n4. The bridge: how your old experience becomes an advantage in the new field rather than something to hide.\n5. The pitch: how to talk about the change in an interview without sounding unsure.\n6. Reality: what will not be achievable in [DURATION], and what would make you rethink the plan.\nOutput: a 12-week plan, the skills and gap list, the three projects, and the answer to why did you change fields."
+},
+{
+  "id": "career-follow-up",
+  "section": "career",
+  "title_ar": "إيميل متابعة بعد المقابلة",
+  "title_en": "A follow-up after the interview",
+  "desc_ar": "رسالة قصيرة بتضيف حاجة، مش مجرد «شكرًا على وقتك».",
+  "desc_en": "A short note that adds something, not just thanks for your time.",
+  "tags_ar": [
+    "مقابلة",
+    "متابعة",
+    "إيميل",
+    "وظيفة"
+  ],
+  "tags_en": [
+    "interview",
+    "follow-up",
+    "email",
+    "job"
+  ],
+  "ar": "عملت مقابلة لـ[الوظيفة] يوم [اليوم] مع [الاسم/الدور].\nاللي اتكلمنا فيه: [النقاط].\nالسؤال اللي اتأخرت فيه أو مش جاوبته كويس: [السؤال].\n1. الإيميل: 5 أسطر كحد أقصى — شكر محدد، جملة تربط حاجة اتكلمنا فيها بخبرتك، وإضافة واحدة (إجابة أفضل للسؤال، رابط شغلك، فكرة نفذتها).\n2. التوقيت: إمتى تبعته (خلال 24 ساعة، مش فورًا بعد المقابلة)، وإمتى تعمل متابعة تانية (بعد أسبوع لو مردوش).\n3. المتابعة التانية: 3 أسطر بس، بتراجع الاهتمام وتفتكر بموعد الرد.\n4. لو مردوش: إمتى توقف، وإزاي تحافظ على العلاقة (رسالة واحدة أخيرة، وربط على لينكدإن).\n5. اللي تتجنبه: الإلحاح، تبرير إجابة ضعيفة أكتر من مرة، وطلب قرار.\nالإخراج: الإيميل الأول + المتابعة + رسالة الإغلاق + نسخة واتساب لو التواصل بيحصل عليه.",
+  "en": "I interviewed for [ROLE] on [DAY] with [NAME / ROLE].\nWe discussed: [POINTS].\nThe question I stumbled on: [QUESTION].\n1. The email: five lines max, specific thanks, one line tying something discussed to your experience, and one addition (a better answer, a link to your work, an idea you implemented).\n2. Timing: when to send it (within 24 hours, not right after), and when to follow up again (a week later if no reply).\n3. Second follow-up: three lines only, restating interest and asking about the timeline.\n4. No reply: when to stop, and how to keep the relationship (one final message, a LinkedIn connection).\n5. Avoid: nagging, re-justifying a weak answer more than once, and demanding a decision.\nOutput: the first email, the follow-up, the closing message, and a WhatsApp version if that is the channel."
+},
+{
+  "id": "career-rejection",
+  "section": "career",
+  "title_ar": "الرد على رفض",
+  "title_en": "Answering a rejection",
+  "desc_ar": "رد بيبني علاقة ويجيب سبب مفيد، بدل الصمت أو الغضب.",
+  "desc_en": "A reply that builds a relationship and gets useful feedback.",
+  "tags_ar": [
+    "رفض",
+    "مقابلة",
+    "تواصل",
+    "وظيفة"
+  ],
+  "tags_en": [
+    "rejection",
+    "interview",
+    "communication",
+    "job"
+  ],
+  "ar": "اترفضت في [الوظيفة] بعد [مرحلة: الفرز / المقابلة / المرحلة الأخيرة]، والشركة [الاسم].\n1. الرد: 4 أسطر — شكر، جملة إنك لسه مهتم بالشركة، سؤال واحد عن سبب الرفض أو نصيحة للتطوير، ورغبة في التواصل مستقبلاً.\n2. السؤال الصح: إزاي تسأل عن السبب بطريقة تخليهم يجاوبوا (بدون ما يبقى فيه ضغط أو دفاع).\n3. لو ردوا بسبب واضح: إزاي تاخده كملاحظة عملية، وإيه اللي تعمله خلال 3 شهور.\n4. لو مردوش: إمتى توقف، وإيه اللي تستفيده من التجربة بدون رد.\n5. التحليل: 3 أسباب محتملة للرفض في هذه المرحلة (خبرة، توافق، سعر، توقيت)، وإزاي تفرق بينهم من غير ما تفترض الأسوأ.\n6. الاستمرار: رسالة بسيطة للبقاء على تواصل مع الشخص اللي قابلته بعد شهرين.\nالإخراج: الرد على الرفض + رسالة التواصل اللاحق + ملاحظات تستخدمها في التقديم الجاي.",
+  "en": "I was rejected for [ROLE] after [SCREENING / INTERVIEW / FINAL STAGE] at [COMPANY].\n1. The reply: four lines, thanks, one line that you are still interested in the company, one question about the reason or advice, and a wish to stay in touch.\n2. The right question: how to ask for the reason so they actually answer, without pressure or defensiveness.\n3. If they give a clear reason: how to take it as practical input, and what to do about it in three months.\n4. No reply: when to stop, and what to take from the experience without one.\n5. Analysis: three likely reasons at this stage (experience, fit, price, timing), and how to tell them apart without assuming the worst.\n6. Continuity: a short note to the person you met, two months later.\nOutput: the rejection reply, the later note, and notes to use in your next application."
+},
+{
+  "id": "career-search-plan",
+  "section": "career",
+  "title_ar": "خطة بحث عمل أسبوعية",
+  "title_en": "A weekly job search plan",
+  "desc_ar": "أرقام أسبوعية واقعية بدل التقديم العشوائي.",
+  "desc_en": "Realistic weekly numbers instead of random applying.",
+  "tags_ar": [
+    "بحث عمل",
+    "خطة",
+    "تقديم",
+    "شبكة"
+  ],
+  "tags_en": [
+    "job search",
+    "plan",
+    "applying",
+    "network"
+  ],
+  "ar": "باحث عن عمل في [المجال]، مستواي [المستوى]، وعندي [ساعات] في الأسبوع، ومحتاج أشتغل خلال [المدة].\nاعمل خطة أسبوعية:\n1. الأرقام: كام وظيفة أقدم عليها، كام رسالة تواصل، كام متابعة، كام ساعة تعلّم — بأرقام واقعية مش طموحة زيادة.\n2. الاختيار: 3 أنواع من الفرص (وظائف معلنة، شركات مش معلنة، عمل حر/مؤقت)، وتوزيع الوقت بينهم.\n3. الجودة: الحد الأدنى للتقديم الجيد (تخصيص السيرة، رسالة قصيرة، معرفة شخص في الشركة) — ومتفصلش على الكمية على حساب ده.\n4. التتبع: جدول بسيط (الشركة، التاريخ، المرحلة، الخطوة الجاية، تاريخ المتابعة).\n5. الأيام الصعبة: إيه اللي تعمله في يوم مفيش فيه ردود (تواصل جديد، تحسين ملف، مشروع صغير).\n6. المراجعة: كل أسبوع، 3 أرقام تراجعها، وإيه اللي يتغير لو مفيش تقدم.\nالإخراج: الجدول الأسبوعي + قائمة المهام اليومية + معايير الفرص اللي تستاهل تقديم + خطة 4 أسابيع.",
+  "en": "I am job hunting in [FIELD] at [LEVEL], with [HOURS] a week, and I need to be working within [DURATION].\nBuild a weekly plan:\n1. Numbers: applications, outreach messages, follow-ups, learning hours, with realistic figures rather than aspirational ones.\n2. Sources: three opportunity types (posted jobs, unposted companies, freelance or temporary), and how to split time.\n3. Quality: the minimum for a good application (tailored CV, short note, a contact inside the company), and do not trade this away for volume.\n4. Tracking: a simple table (company, date, stage, next step, follow-up date).\n5. Hard days: what to do on a day with no replies (new outreach, profile improvements, a small project).\n6. Review: three numbers to check weekly, and what changes if there is no progress.\nOutput: the weekly table, daily task list, the criteria for an opportunity worth applying to, and a four-week plan."
+},
+{
+  "id": "career-networking-dm",
+  "section": "career",
+  "title_ar": "رسالة لشخص في شركة تحبها",
+  "title_en": "A message to someone at a company you like",
+  "desc_ar": "رسالة تواصل قصيرة بتجيب رد، مش طلب وظيفة مباشر.",
+  "desc_en": "A short message that earns a reply, not a job request.",
+  "tags_ar": [
+    "شبكة",
+    "لينكدإن",
+    "تواصل",
+    "وظيفة"
+  ],
+  "tags_en": [
+    "networking",
+    "linkedin",
+    "outreach",
+    "job"
+  ],
+  "ar": "عايز أبعت رسالة لـ[الاسم]، [الدور] في [الشركة]، وأنا مهتم بـ[المجال/الوظيفة].\n1. الرسالة الأولى: 4 أسطر كحد أقصى — مين أنا في سطر، ليه بكلمه هو بالتحديد (حاجة في شغله مش كلام عام)، سؤال واحد محدد، ومفيش طلب وظيفة.\n2. السؤال: سؤال يجاوب عليه في دقيقة (عن تجربته، عن أداة بيستخدموها، عن نصيحة في مجاله) — مش «ممكن تحكيلي عن الشركة؟».\n3. لو رد: إزاي تكمل الحوار (سؤال تاني، شكر، وطلب صغير جداً زي 10 دقايق كلام).\n4. لو مردش: متابعة واحدة بعد 10 أيام، بجملة واحدة، وبعدها تسيبها.\n5. الممنوع: رسالة طويلة، سيرة مرفقة في أول رسالة، مجاملة زيادة، وطلب إحالة من أول مرة.\nالإخراج: الرسالة + المتابعة + نسخة لو التواصل على تويتر/إنستجرام + رد شكر بعد أي مساعدة.",
+  "en": "I want to message [NAME], [ROLE] at [COMPANY], and I am interested in [FIELD / ROLE].\n1. First message: four lines max, who I am in one line, why I am writing to them specifically (something in their work, not generic praise), one specific question, and no job request.\n2. The question: one they can answer in a minute (about their experience, a tool they use, advice in the field), not can you tell me about the company.\n3. If they reply: how to continue (one more question, thanks, and a very small ask like ten minutes).\n4. If they do not: one follow-up after ten days, one line, then let it go.\n5. Forbidden: a long message, a CV in the first message, over-complimenting, and asking for a referral the first time.\nOutput: the message, the follow-up, a Twitter or Instagram version, and a thank-you reply for any help."
+},
+{
+  "id": "career-star-stories",
+  "section": "career",
+  "title_ar": "قصص STAR من إنجازاتك",
+  "title_en": "STAR stories from your achievements",
+  "desc_ar": "يحوّل إنجازاتك لقصص جاهزة للمقابلات، بموقف ودور ونتيجة.",
+  "desc_en": "Turns achievements into interview stories with situation, action, result.",
+  "tags_ar": [
+    "مقابلة",
+    "قصص",
+    "STAR",
+    "إنجازات"
+  ],
+  "tags_en": [
+    "interview",
+    "stories",
+    "star",
+    "achievements"
+  ],
+  "ar": "دي إنجازاتي ومواقفي في الشغل:\n[اكتب 5–8 مواقف، كل واحد في 3–4 سطور].\n1. صنّف كل موقف على الكفاءة اللي بيظهرها (قيادة، حل مشكلة، تعامل مع عميل، ضغط وقت، خلاف في فريق، تعلم سريع).\n2. اختر 5 قصص تغطي أكتر كفاءات مطلوبة في [الوظيفة المستهدفة]، وقولي أنهي كفاءة ناقصة ومحتاج موقف ليها.\n3. لكل قصة اكتب STAR كامل: الموقف (سطرين)، المهمة (سطر)، الإجراء (3 أسطر بأفعال أنا مش «إحنا»)، النتيجة (رقم أو أثر واضح).\n4. الطول: كل قصة تتقال في 90 ثانية، وكل قصة لها نسخة 30 ثانية لو الوقت ضيق.\n5. الأسئلة: لكل قصة، 3 أسئلة متابعة ممكنة وإجابتها.\n6. التحقق: أي جزء في القصة مش دقيق أو فيه مبالغة، واقترح الصياغة الصادقة.\nالإخراج: القصص الخمسة + جدول الكفاءات + نسخة مختصرة تحفظها + قائمة الموقف الناقص.",
+  "en": "Here are my achievements and moments at work:\n[WRITE 5–8 SITUATIONS, THREE OR FOUR LINES EACH].\n1. Tag each with the competency it shows (leadership, problem solving, client handling, time pressure, team conflict, fast learning).\n2. Pick five stories covering the competencies most required for [TARGET ROLE], and say which competency is missing a story.\n3. Write the full STAR for each: situation (two lines), task (one line), action (three lines with I, not we), result (a number or clear effect).\n4. Length: each story tells in 90 seconds, with a 30-second version for tight time.\n5. Questions: per story, three likely follow-ups with answers.\n6. Accuracy: flag any part that is not precise or is exaggerated, and give honest wording.\nOutput: the five stories, the competency table, a short memorizable version, and the missing situation."
+},
+{
+  "id": "career-questions-to-ask",
+  "section": "career",
+  "title_ar": "أسئلة تسألها في المقابلة",
+  "title_en": "Questions to ask in the interview",
+  "desc_ar": "أسئلة تكشف الشغل الحقيقي، مش أسئلة تبان فيها مهتم.",
+  "desc_en": "Questions that reveal the real job, not ones that perform interest.",
+  "tags_ar": [
+    "مقابلة",
+    "أسئلة",
+    "تحضير",
+    "وظيفة"
+  ],
+  "tags_en": [
+    "interview",
+    "questions",
+    "prep",
+    "job"
+  ],
+  "ar": "عندي مقابلة لـ[الوظيفة] في [الشركة]، ومعايا [المدة] في آخر المقابلة للأسئلة.\n1. الأسئلة اللي تكشف الشغل الحقيقي: 5 أسئلة عن إيه اللي بيتقاس فيه الأداء، شكل اليوم، أصعب حاجة في الدور، وإيه اللي بيحصل بعد قرار.\n2. الأسئلة اللي تكشف الثقافة: 3 أسئلة (إزاي بتاخدوا قرار، إزاي بتتعاملوا مع الخطأ، إيه اللي بيتغير لما حد يشتغل كويس).\n3. الأسئلة اللي تكشف المستقبل: 2 (إيه اللي متوقع في أول 90 يوم، والدور ده جديد ولا بديل حد).\n4. اللي متسألهاش: الحاجات اللي إجابتها موجودة في البحث، أو أسئلة تبان فيها بتفتش على المشاكل، أو عن الراتب في أول مقابلة.\n5. الترتيب: أنهي سؤال تبدأ بيه، وأنهي واحد تخلص بيه (اللي بيخليهم يفتكروك).\n6. بعد الإجابة: إزاي تسأل سؤال تاني مبني على إجابتهم، عشان يبان إنك بتسمع.\nالإخراج: الأسئلة مرتبة + سؤالين مخصصين للشركة دي (من معلومات عنها) + جملة خاتمة + إيه اللي تعمله لو سألوك «عندك أي أسئلة؟» وإنت مش عارف.",
+  "en": "I have an interview for [ROLE] at [COMPANY], with [DURATION] at the end for questions.\n1. Questions that reveal the real job: five about how performance is measured, what the day looks like, the hardest part, and what happens after a decision.\n2. Culture questions: three (how decisions get made, how mistakes are handled, what changes when someone does well).\n3. Future questions: two (what is expected in the first 90 days, and whether this role is new or a replacement).\n4. Do not ask: things answered by research, questions that sound like hunting for problems, or salary in the first interview.\n5. Order: which to open with and which to close with (the one that makes them remember you).\n6. Follow-ups: how to ask a second question built on their answer, so it shows you are listening.\nOutput: the ranked questions, two specific to this company (from what you know about it), a closing line, and what to do if they ask for questions and you have none."
+},
+{
+  "id": "career-offer-compare",
+  "section": "career",
+  "title_ar": "مقارنة عرضين شغل",
+  "title_en": "Compare two job offers",
+  "desc_ar": "مقارنة بالراتب والوقت والتطور والمخاطر، مش بالرقم بس.",
+  "desc_en": "Compare on pay, time, growth, and risk, not just the number.",
+  "tags_ar": [
+    "عرض عمل",
+    "مقارنة",
+    "قرار",
+    "راتب"
+  ],
+  "tags_en": [
+    "job offer",
+    "comparison",
+    "decision",
+    "salary"
+  ],
+  "ar": "عندي عرضين شغل: [العرض أ: الدور، الشركة، الراتب، المزايا، المكان، ساعات العمل]. [العرض ب: نفس التفاصيل].\n1. الجدول: قارن على 8 معايير (الراتب الأساسي، المزايا، المسافة أو الريموت، ساعات العمل الفعلية، فرصة التطور، استقرار الشركة، المدير المباشر، التعلم).\n2. القيمة الحقيقية: احسب الراتب بعد الضرائب والتأمين والمواصلات لو متاح، وقولي إيه اللي ممكن يتغير من الأرقام دي.\n3. الأولويات: اسألني 5 أسئلة تحدد أولوياتي، ومتقررش بدالي.\n4. المخاطر: 3 مخاطر لكل عرض (شركة صغيرة، مدير جديد، مشروع تحت التأسيس)، وإزاي أعرفها قبل ما أقبل.\n5. السؤال المهم: إيه اللي مش موجود في الورق (شكل المدير، ثقافة الشركة، إيقاع الشغل)، وإزاي أتأكد منه قبل القرار.\n6. السيناريو: إيه اللي هيحصل لو عرض من الاتنين اتحسن 10%، هل القرار بيتغير؟\nالإخراج: الجدول + تحليل القيمة + الأسئلة + توصية واحدة بشرط (لو أولويتك كذا، اختار كذا).",
+  "en": "I have two job offers: [OFFER A: ROLE, COMPANY, SALARY, BENEFITS, LOCATION, HOURS]. [OFFER B: SAME DETAILS].\n1. The table: compare on eight criteria (base pay, benefits, commute or remote, actual hours, growth, company stability, direct manager, learning).\n2. Real value: work out take-home after tax, insurance, and transport where known, and say what could shift those numbers.\n3. Priorities: ask me five questions that surface my priorities, and do not decide for me.\n4. Risk: three risks per offer (small company, new manager, unbuilt project), and how to check each before accepting.\n5. The real question: what is not on paper (the manager, the culture, the pace), and how to verify it before deciding.\n6. Scenario: what happens if one offer improves by 10%, does the decision change?\nOutput: the table, the value analysis, the questions, and one conditional recommendation (if your priority is X, choose Y)."
+},
+{
+  "id": "career-promotion-case",
+  "section": "career",
+  "title_ar": "حالة ترقية بمكتوب",
+  "title_en": "Build the case for a promotion",
+  "desc_ar": "دليل مكتوب إنك بتشتغل على مستوى أعلى بالفعل.",
+  "desc_en": "Written proof you are already working at the next level.",
+  "tags_ar": [
+    "ترقية",
+    "تقييم",
+    "مسار",
+    "إدارة"
+  ],
+  "tags_en": [
+    "promotion",
+    "review",
+    "career path",
+    "management"
+  ],
+  "ar": "عايز أطلب ترقية لـ[المستوى] في [الشركة]، ودوري الحالي [الدور].\n1. المستوى: إيه المتوقع من المستوى الأعلى (5 سلوكيات أو مسؤوليات)، وقولي من فين أجيبها بشكل موثق (وصف وظيفي، تقييم، إعلان وظيفة مشابه).\n2. الدليل: 4 مواقف تثبت إنك بتعمل الشغل ده بالفعل، كل واحد بموقف ونتيجة وشهادة حد.\n3. الفجوة: 2 حاجات ناقصة بصراحة، وخطة لسدها في [المدة].\n4. الطلب: نص الرسالة لمديرك (5 أسطر): اللي بتطلبه، الدليل في سطرين، وإيه اللي محتاج منه.\n5. الحوار: الأسئلة المتوقعة (ميزانية، توقيت، ليه دلوقتي) وإجاباتها، وردك لو قال «مش دلوقتي».\n6. البديل: لو الترقية مش ممكنة، إيه اللي تطلبه بدلها (زيادة، مسؤولية، مسمى، مسار واضح بموعد).\nالإخراج: ملف الترقية + الرسالة + سكريبت الحوار + قائمة الأدلة اللي ناقصة.",
+  "en": "I want to ask for a promotion to [LEVEL] at [COMPANY]. My current role is [ROLE].\n1. The level: what is expected at the next level (five behaviors or responsibilities), and where to find that in writing (job description, review criteria, a similar job post).\n2. Evidence: four moments proving you already do that work, each with the situation, the result, and someone who can confirm it.\n3. Gap: two things honestly missing, with a plan to close them in [DURATION].\n4. The ask: a five-line message to your manager: what you are asking for, the evidence in two lines, and what you need from them.\n5. Conversation: likely questions (budget, timing, why now) with answers, and your reply to not right now.\n6. Alternative: if promotion is not possible, what to ask for instead (pay, responsibility, title, a clear path with a date).\nOutput: the promotion file, the message, the conversation script, and the evidence still missing."
+},
+{
+  "id": "career-ats-check",
+  "section": "career",
+  "title_ar": "فحص السيرة لأنظمة التوظيف",
+  "title_en": "Check your CV against screening systems",
+  "desc_ar": "تنسيق وكلمات مفتاحية تخلي السيرة تتقرأ صح آليًا.",
+  "desc_en": "Format and keywords so the CV parses correctly by machine.",
+  "tags_ar": [
+    "سيرة",
+    "ATS",
+    "تنسيق",
+    "تقديم"
+  ],
+  "tags_en": [
+    "cv",
+    "ats",
+    "format",
+    "application"
+  ],
+  "ar": "دي سيرتي:\n[الصق نص السيرة].\nوالإعلان الوظيفي:\n[الصق الإعلان].\nافحص السيرة:\n1. التحليل الآلي: أي عنصر في التنسيق بيكسر القراءة (جداول، أعمدة، صور، أيقونات، رأس وتذييل، خطوط غريبة) وقولي إزاي يتصلح.\n2. الكلمات المفتاحية: 10 كلمات أساسية من الإعلان، وقولي أي واحدة موجودة في السيرة بنفس الصيغة وأي واحدة ناقصة أو مكتوبة بصيغة تانية.\n3. الأقسام: هل العناوين قياسية (الخبرة، التعليم، المهارات) ولا مبتكرة وصعبة على النظام؟\n4. التواريخ: هل كل فترة لها بداية ونهاية بصيغة واحدة، والفجوات واضحة ولا مخفية؟\n5. الاتصال: هل بيانات التواصل في نص الصفحة مش في الرأس؟\n6. المهارات: هل مكتوبة كقائمة واضحة بأسماء الأدوات اللي النظام بيدور عليها؟\nالإخراج: قائمة المشاكل مرتبة + نسخة نصية نظيفة من السيرة (بدون تصميم) + الكلمات اللي تتحط + تحذير لو الوظيفة متطلبة حاجة مش موجودة فعلاً.",
+  "en": "Here is my CV:\n[PASTE CV TEXT].\nAnd the job ad:\n[PASTE JOB AD].\nCheck the CV:\n1. Parsing: which formatting breaks machine reading (tables, columns, images, icons, headers and footers, unusual fonts), and how to fix each.\n2. Keywords: ten key terms from the ad, and which appear in the CV in the same form, which are missing, and which are written differently.\n3. Sections: are the headings standard (experience, education, skills), or creative and hard to parse?\n4. Dates: does every period have a start and end in one format, and are gaps visible rather than hidden?\n5. Contact: are details in the page body rather than the header?\n6. Skills: listed clearly with the tool names the system looks for?\nOutput: the issues ranked, a clean plain-text version of the CV, the terms to add, and a warning if the role requires something you genuinely lack."
 }
 );

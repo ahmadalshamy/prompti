@@ -381,5 +381,269 @@ Deliver:
 5. The weekly hours required, and whether that is realistic given my commitments: [COMMITMENTS].
 6. What gets measured weekly, and who owns it.
 Rules: if the goal is not achievable in 90 days, say so up front and propose an alternative.`
+},
+{
+  "id": "work-inbox-triage",
+  "section": "work",
+  "title_ar": "فرز صندوق الوارد",
+  "title_en": "Triage your inbox",
+  "desc_ar": "قواعد ثابتة تقرر إيه يترد عليه النهاردة وإيه يتأجل وإيه يتشال.",
+  "desc_en": "Fixed rules deciding what gets a reply today, what waits, what dies.",
+  "tags_ar": [
+    "إيميل",
+    "فرز",
+    "وقت",
+    "إنتاجية"
+  ],
+  "tags_en": [
+    "inbox",
+    "triage",
+    "time",
+    "productivity"
+  ],
+  "ar": "عندي [عدد] إيميل متراكمين، وأقصى وقت عندي للرد [المدة] في اليوم.\nاعمل نظام فرز:\n1. 4 فئات بس: يترد عليه النهاردة، يترد عليه الأسبوع ده، يتنقل لمكان تاني (تفويض/أرشيف)، ويتشال (إعلانات/إشعارات).\n2. لكل فئة: علامة واضحة تحددها من السطر الأول (المرسل، وجود سؤال، وجود موعد، كلمة في الموضوع)، مش إحساس.\n3. الردود السريعة: 3 قوالب (تأكيد استلام، رد على سؤال متكرر، رفض/تأجيل) كل واحد في 3 أسطر، وبلغة محترمة.\n4. نظام الأرشفة: 5 مجلدات بس، وقاعدة تحدد المجلد من غير تفكير.\n5. الفحص: كام مرة في اليوم تشوف الإيميل، وإمتى تقفل التنبيهات.\n6. رسالة حالة: نص جاهز أقوله للفريق يقلل الإيميلات اللي مش محتاجة أنا (مين يكلم مين في إيه).\nالإخراج: القواعد + القوالب + جدول الأولويات + 3 حاجات لازم أقفلها دلوقتي.",
+  "en": "I have [NUMBER] emails backed up and at most [TIME] a day to answer them.\nBuild a triage system:\n1. Four buckets only: reply today, reply this week, route elsewhere (delegate / archive), and delete (promotions / notifications).\n2. For each: a clear signal from the first line (sender, a question present, a deadline present, a keyword in the subject), not a feeling.\n3. Quick replies: three templates (acknowledge receipt, answer a frequent question, decline or defer), each three lines, in respectful language.\n4. Filing: five folders only, with a rule that picks the folder without thinking.\n5. Checks: how many times a day to open email, and when to silence notifications.\n6. A status note: text I can send the team so fewer emails need me (who talks to whom about what).\nOutput: the rules, the templates, the priority table, and three things I should switch off right now."
+},
+{
+  "id": "work-onboarding-doc",
+  "section": "work",
+  "title_ar": "مستند تأهيل شخص جديد",
+  "title_en": "An onboarding doc for a new hire",
+  "desc_ar": "أول أسبوع لشخص جديد: إيه يتعلمه وإيه يتفرج عليه وإيه يعمله بنفسه.",
+  "desc_en": "A new person's first week: what to read, watch, and do themselves.",
+  "tags_ar": [
+    "تأهيل",
+    "فريق",
+    "توثيق",
+    "تدريب"
+  ],
+  "tags_en": [
+    "onboarding",
+    "team",
+    "documentation",
+    "training"
+  ],
+  "ar": "عندي شخص جديد هبدأ معاه في [الدور] يوم [التاريخ]، والفريق [الوصف]، والشغل [الوصف].\nاكتب مستند تأهيل لأول أسبوع:\n1. اليوم الأول: إيه اللي يتعمله بالترتيب (حسابات، وصول، اجتماعات تعارف)، ورسالة ترحيب في 4 أسطر.\n2. أول 3 أيام: إيه اللي يتقرأ، وإيه اللي يتفرج عليه (فيديو/تسجيل)، وإيه اللي يتعمل بنفسه (مهمة صغيرة تنتهي بنتيجة).\n3. الأسبوع الأول: مهمة واحدة حقيقية بحجم صغير، مع إيه اللي يعتبر «تم بنجاح».\n4. المصطلحات: 10 مصطلحات داخلية بشرح سطر لكل واحد.\n5. الناس: مين مسؤول عن إيه، ومين يسأل في إيه.\n6. الأسئلة: 10 أسئلة محتاج إجابتها في أول أسبوع، ومين يجيبها.\n7. علامات إن التأهيل مش ماشي صح، وإيه اللي نعمله وقتها.\nالإخراج: المستند كامل + تشيك ليست للأسبوع الأول + إيميل ترحيب جاهز للإرسال.",
+  "en": "I have a new person starting as [ROLE] on [DATE]. The team is [DESCRIPTION] and the work is [DESCRIPTION].\nWrite a first-week onboarding doc:\n1. Day one: what happens in order (accounts, access, intro meetings), and a four-line welcome note.\n2. First three days: what to read, what to watch (video or recording), and what to do themselves (a small task ending in a result).\n3. First week: one real small task, with what counts as done successfully.\n4. Terms: ten internal terms with a one-line explanation each.\n5. People: who owns what, and who to ask about what.\n6. Questions: ten things they should have answers to by the end of week one, and who answers each.\n7. Signs the onboarding is off track, and what we do then.\nOutput: the full doc, a week-one checklist, and a ready-to-send welcome email."
+},
+{
+  "id": "work-performance-review",
+  "section": "work",
+  "title_ar": "كتابة تقييم أداء",
+  "title_en": "Write a performance review",
+  "desc_ar": "تقييم بمواقف وأرقام، ومحدش يتفاجئ بحاجة فيه.",
+  "desc_en": "A review built on moments and numbers, with no surprises.",
+  "tags_ar": [
+    "تقييم",
+    "فريق",
+    "إدارة",
+    "تغذية راجعة"
+  ],
+  "tags_en": [
+    "performance",
+    "review",
+    "management",
+    "feedback"
+  ],
+  "ar": "اكتب تقييم أداء لـ[الاسم]، دوره [الدور]، والفترة [الفترة].\nالملاحظات اللي عندي: [اكتب كل حاجة، مرتبة ولا مش مرتبة].\n1. التقييم: 3–5 نتائج محددة، كل واحدة بموقف حصل فعلاً ونتيجته، مش صفة («منظم» تتحول لـ«خلّص التسليم قبل الموعد بـ3 أيام مرتين»).\n2. الأهداف: إيه اللي كان متوقع منه، وإيه اللي اتحقق منه بالأرقام لو متاحة.\n3. نقاط التحسين: 2 بس، كل واحدة بموقف محدد + إيه اللي كان المفروض يحصل + إزاي نساعده.\n4. الخطة الجاية: 3 أهداف للفترة القادمة، قابلة للقياس، ومتفق عليها مش مفروضة.\n5. التقييم العام: اكتبه بلغة واضحة (ممتاز / جيد / محتاج تحسين) مع سبب واحد.\n6. الأخطاء اللي تتجنبها: كلام عام، مفاجآت جديدة ما اتقالتش قبل كده، مقارنة بشخص تاني، وصف شخصية.\nالإخراج: التقييم كامل + نسخة مختصرة للاجتماع + 3 جمل تبدأ بيها الحوار.",
+  "en": "Write a performance review for [NAME], role [ROLE], covering [PERIOD].\nMy notes: [WRITE EVERYTHING, ORDERED OR NOT].\n1. Assessment: three to five specific outcomes, each tied to a real moment and its result, not an adjective (organized becomes shipped the delivery three days early twice).\n2. Goals: what was expected, and what was met, with numbers where available.\n3. Development areas: two only, each with a specific moment, what should have happened, and how we support the change.\n4. Next period: three goals, measurable, and agreed rather than imposed.\n5. Overall rating: stated plainly (exceeds / meets / needs improvement) with one reason.\n6. Mistakes to avoid: generic language, new surprises never raised before, comparing to another person, describing personality.\nOutput: the full review, a short version for the meeting, and three lines to open the conversation."
+},
+{
+  "id": "work-feedback",
+  "section": "work",
+  "title_ar": "ملاحظة صعبة لزميل",
+  "title_en": "Hard feedback to a colleague",
+  "desc_ar": "تقول المشكلة بصراحة وتحمي العلاقة، من غير لف ودوران.",
+  "desc_en": "Names the problem plainly and keeps the relationship, without circling.",
+  "tags_ar": [
+    "ملاحظات",
+    "فريق",
+    "تواصل",
+    "إدارة"
+  ],
+  "tags_en": [
+    "feedback",
+    "team",
+    "communication",
+    "management"
+  ],
+  "ar": "محتاج أدي ملاحظة لـ[زميل / شخص في فريقي] عن [السلوك أو المشكلة].\nالموقف: [إيه اللي حصل، امتى، وكام مرة].\nالأثر: [إيه اللي اتأثر فعلاً في الشغل].\n1. الافتتاحية: جملة واحدة تقول إنك عايز تتكلم في حاجة مهمة، بدون مقدمات طويلة.\n2. الوصف: الموقف بالوقائع بس (مش تفسير نواياه)، والأثر عليه وعلى الشغل.\n3. السؤال: اسأله الأول عن وجهة نظره، وقولي إزاي أسمع فعلاً بدل ما أستنى دوري.\n4. الطلب: إيه اللي محتاجه منه بالتحديد، بصيغة قابلة للتنفيذ.\n5. الاتفاق: إيه اللي هيحصل لو اتكرر، وإزاي نتابع.\n6. الردود المتوقعة: 4 ردود (إنكار، تبرير، زعل، موافقة سريعة من غير اقتناع) وردي على كل واحد في جملتين.\nالإخراج: نص المحادثة كامل + نسخة لو الملاحظة اتقالت كتابةً + 3 جمل ممنوعة في الموقف ده.",
+  "en": "I need to give feedback to [COLLEAGUE / TEAM MEMBER] about [BEHAVIOR OR PROBLEM].\nThe situation: [WHAT HAPPENED, WHEN, HOW OFTEN].\nThe impact: [WHAT IT ACTUALLY AFFECTED].\n1. Opening: one line saying you want to talk about something important, with no long preamble.\n2. Description: the facts only (not your reading of their intent), and the impact on you and the work.\n3. The question: ask their view first, and how to actually listen instead of waiting my turn.\n4. The ask: exactly what I need from them, phrased as something doable.\n5. The agreement: what happens if it repeats, and how we follow up.\n6. Likely responses: four (denial, justification, upset, quick agreement without conviction), each with a two-line reply.\nOutput: the full conversation script, a written version if it has to be in writing, and three lines that must not be said in this situation."
+},
+{
+  "id": "work-1on1",
+  "section": "work",
+  "title_ar": "تحضير اجتماع فردي",
+  "title_en": "Prepare a one-on-one",
+  "desc_ar": "30 دقيقة بترتيب واضح، بأسئلة تفتح الكلام مش تحقيق.",
+  "desc_en": "Thirty minutes with a clear order and questions that open, not interrogate.",
+  "tags_ar": [
+    "اجتماع",
+    "إدارة",
+    "فريق",
+    "تحضير"
+  ],
+  "tags_en": [
+    "one-on-one",
+    "meeting",
+    "management",
+    "prep"
+  ],
+  "ar": "عندي اجتماع فردي مع [شخص]، دوره [الدور]، والاجتماع كل [الفترة].\nاعمل تحضير للاجتماع:\n1. آخر مرة اتكلمنا: إيه اللي اتفقنا عليه، وإيه اللي اتنفذ — من غير ما أفترض.\n2. 5 أسئلة مفتوحة للاجتماع، مرتبة: حالة الشغل، العوائق، التطور، العلاقة بالفريق، وسؤال شخصي خفيف.\n3. الأسئلة اللي أتجنبها (إجابتها نعم/لا، أو فيها تلميح للإجابة).\n4. الأجزاء اللي أتكلم فيها أنا: ملاحظات، قرارات، أخبار الفريق — وكام دقيقة لكل واحدة.\n5. الحالات: لو قال إنه مش مبسوط، لو عنده مشكلة مع حد، لو طلب حاجة مش في إيدي — إزاي أرد في كل حالة.\n6. الخاتمة: 3 أسطر لتلخيص المتفق عليه والخطوة الجاية.\nالإخراج: أجندة بالدقايق + الأسئلة + ملاحظات ما قبل الاجتماع اللي أراجعها في 5 دقايق + قالب ملاحظات أكتب فيه بعد الاجتماع.",
+  "en": "I have a one-on-one with [PERSON], role [ROLE], every [INTERVAL].\nPrepare the meeting:\n1. Last time: what we agreed and what actually happened, without assuming.\n2. Five open questions in order: how work feels, blockers, growth, team relationships, and one light personal question.\n3. Questions to avoid (yes/no answers, or ones that hint at the answer).\n4. My parts: feedback, decisions, team news, with minutes for each.\n5. Situations: if they say they are unhappy, if they have a problem with someone, if they ask for something outside my power, how I respond in each.\n6. Close: three lines summarizing what was agreed and the next step.\nOutput: a timed agenda, the questions, a five-minute pre-meeting review note, and a template for notes after."
+},
+{
+  "id": "work-estimate",
+  "section": "work",
+  "title_ar": "تقدير وقت ومجهود",
+  "title_en": "Estimate time and effort",
+  "desc_ar": "تقدير بمدى (أقل/أغلب/أكثر) وسبب لكل رقم، مش رقم واحد وهمي.",
+  "desc_en": "A range with a reason per number, not one invented figure.",
+  "tags_ar": [
+    "تقدير",
+    "تخطيط",
+    "مشروع",
+    "وقت"
+  ],
+  "tags_en": [
+    "estimate",
+    "planning",
+    "project",
+    "time"
+  ],
+  "ar": "عايز تقدير لمهمة/مشروع: [الوصف].\nاللي أعرفه: [المعطيات، الفريق، الاعتماديات].\nاعمل تقدير:\n1. فكّك الشغل لمهام صغيرة، كل مهمة أقل من يوم شغل لو ممكن، ومفيش مهمة اسمها «تنفيذ المشروع».\n2. لكل مهمة: تقدير بثلاث قيم (أقل حالة، الحالة الغالبة، أسوأ حالة)، وسبب مختصر لكل قيمة.\n3. المجهولات: الحاجات اللي مش واضحة، وكام يوم ممكن تاخد لو ظهرت، وقيّم احتمالها (مرتفع/متوسط/منخفض).\n4. العمل اللي مش ظاهر: مراجعة، اختبار، تصحيحات، اجتماعات، تسليم — حسبه واذكره منفصل.\n5. المجموع: مدى نهائي (مش رقم واحد)، وقولي إيه اللي يخلي التقدير يبقى أدق (إيه اللي محتاج أعرفه قبل ما ألتزم).\n6. الالتزام: صياغة أرد بيها على المدير/العميل بمدى وشرط.\nالإخراج: جدول المهام والتقديرات + المجموع + المخاطر + صيغة الرد الجاهزة.",
+  "en": "I need an estimate for this task or project: [DESCRIPTION].\nWhat I know: [CONSTRAINTS, TEAM, DEPENDENCIES].\nBuild the estimate:\n1. Break the work into small tasks, each under a day where possible, with no task called build the project.\n2. For each task: three values (best case, likely, worst case), with a short reason for each.\n3. Unknowns: what is unclear, how many days each could add if it appears, and its likelihood (high / medium / low).\n4. Invisible work: review, testing, fixes, meetings, handover, counted and listed separately.\n5. Total: a range, not a single number, and what would make the estimate sharper (what I need to know before committing).\n6. Commitment: wording to answer my manager or client with a range and a condition.\nOutput: the task and estimate table, the total, the risks, and the ready reply."
+},
+{
+  "id": "work-project-brief",
+  "section": "work",
+  "title_ar": "بريف مشروع داخلي",
+  "title_en": "An internal project brief",
+  "desc_ar": "صفحة واحدة تحدد الهدف والنطاق وإيه اللي بره النطاق.",
+  "desc_en": "One page: the goal, the scope, and what is explicitly out.",
+  "tags_ar": [
+    "مشروع",
+    "بريف",
+    "نطاق",
+    "تخطيط"
+  ],
+  "tags_en": [
+    "project",
+    "brief",
+    "scope",
+    "planning"
+  ],
+  "ar": "عايز بريف مشروع لـ[المشروع]، والجهة الطالبة [مين]، والوقت المتاح [المدة].\nاكتب بريف في صفحة واحدة:\n1. المشكلة: إيه اللي بيحصل دلوقتي وليه ده مش كفاية، في 3 أسطر.\n2. الهدف: نتيجة واحدة قابلة للقياس، وإزاي نعرف إننا وصلناها.\n3. النطاق: 5 حاجات داخلة، و5 حاجات بره النطاق بشكل صريح (ده أهم جزء).\n4. المخاطرة: أهم 3 مخاطر، وإيه اللي نعمله لو حصلت.\n5. الناس: مين المسؤول، مين الموافقة النهائية، مين يتأثر ومحتاج يعرف.\n6. الخطة: 3 مراحل، وكل مرحلة فيها مخرج واضح وتاريخ.\n7. القرارات المفتوحة: الحاجات اللي محتاجة قرار قبل البدء، ومين يقرر.\nالإخراج: البريف كامل + 5 أسئلة لازم تتجاوب قبل أول يوم شغل + نسخة قصيرة للرسالة أو الواتساب.",
+  "en": "I need a project brief for [PROJECT], requested by [WHO], with [DURATION] available.\nWrite a one-page brief:\n1. Problem: what happens today and why it is not enough, in three lines.\n2. Goal: one measurable outcome, and how we know we reached it.\n3. Scope: five things in, and five things explicitly out (this is the most important part).\n4. Risk: the top three risks, and what we do if they happen.\n5. People: who owns it, who gives final approval, who is affected and needs to know.\n6. Plan: three phases, each with a clear output and a date.\n7. Open decisions: what needs deciding before work starts, and who decides.\nOutput: the full brief, five questions that must be answered before day one, and a short version for a message or WhatsApp."
+},
+{
+  "id": "work-risk-register",
+  "section": "work",
+  "title_ar": "سجل مخاطر بترتيب",
+  "title_en": "A risk register that ranks",
+  "desc_ar": "مخاطر المشروع باحتمال وأثر وخطة، مرتبة باللي يستاهل انتباه.",
+  "desc_en": "Project risks with likelihood, impact, and a plan, ordered by what matters.",
+  "tags_ar": [
+    "مخاطر",
+    "مشروع",
+    "تخطيط",
+    "إدارة"
+  ],
+  "tags_en": [
+    "risk",
+    "project",
+    "planning",
+    "management"
+  ],
+  "ar": "المشروع: [الوصف]. المدة: [المدة]. الفريق: [الفريق].\nاعمل سجل مخاطر:\n1. 10 مخاطر على الأقل، متنوعة: تقنية، بشرية (شخص بيسيب، تعارض)، خارجية (مورد، عميل، تنظيم)، وجدولية.\n2. لكل خطر: الوصف في سطر، الاحتمال (1–5)، الأثر (1–5)، والدرجة = احتمال × أثر.\n3. الترتيب: من أعلى درجة لأقلها، ومتخليش أي خطر درجة عالية بدون خطة.\n4. لكل خطر عالي: خطة وقاية (إيه اللي نعمله دلوقتي يقلل الاحتمال)، وخطة استجابة (إيه اللي نعمله لو حصل)، وصاحب الخطر.\n5. المؤشرات: علامة مبكرة لكل خطر عالي (إيه اللي هيبان قبل ما يحصل).\n6. الحاجات اللي مش مخاطر: قولي إيه اللي بيشغل الناس بس مش خطر حقيقي في المشروع ده.\nالإخراج: جدول السجل + أهم 3 مخاطر محتاجة قرار مني + متابعة أسبوعية (إيه اللي يتحدث كل أسبوع).",
+  "en": "Project: [DESCRIPTION]. Duration: [DURATION]. Team: [TEAM].\nBuild a risk register:\n1. At least ten risks, varied: technical, people (someone leaving, conflict), external (supplier, client, regulation), and schedule.\n2. For each: a one-line description, likelihood (1–5), impact (1–5), and score = likelihood x impact.\n3. Rank from highest score down, with no high score left without a plan.\n4. For each high risk: a prevention plan (what we do now to lower likelihood), a response plan (what we do if it happens), and an owner.\n5. Signals: an early indicator per high risk (what shows before it happens).\n6. Non-risks: say which worries are not real risks for this project.\nOutput: the register table, the top three risks that need my decision, and the weekly update routine."
+},
+{
+  "id": "work-minutes",
+  "section": "work",
+  "title_ar": "محضر اجتماع من ملاحظات",
+  "title_en": "Minutes from rough notes",
+  "desc_ar": "يحوّل ملاحظات مبعثرة لمحضر فيه قرارات ومهام ومسؤولين.",
+  "desc_en": "Turns scattered notes into decisions, tasks, and owners.",
+  "tags_ar": [
+    "محضر",
+    "اجتماع",
+    "قرارات",
+    "مهام"
+  ],
+  "tags_en": [
+    "minutes",
+    "meeting",
+    "decisions",
+    "tasks"
+  ],
+  "ar": "دي ملاحظاتي من الاجتماع:\n[الصق الملاحظات كما هي].\nاعمل محضر:\n1. رأس المحضر: الموضوع، التاريخ، الحضور، والغياب.\n2. القرارات: كل قرار اتاخد، بصيغة واحدة واضحة، ومين اللي قرر — ولو قرار مش نهائي اكتب «مبدئي».\n3. المهام: جدول (المهمة / المسؤول / الموعد / الحالة)، وكل مهمة بصيغة فعل ونتيجة واضحة.\n4. النقاش المهم: 3–5 نقاط أساسية بس، والأسباب اللي بنى عليها القرار.\n5. الأسئلة المفتوحة: إيه اللي لسه محتاج قرار، ومين المفروض يقرر، وامتى.\n6. متضيفش: أي حاجة مش في الملاحظات، ولا تفسير لكلام حد، ولا رأيي الشخصي.\nالإخراج: المحضر جاهز للإرسال + نسخة قصيرة 5 أسطر للإيميل + قائمة المهام بس عشان تبعت لحد مسؤول عن التنفيذ.",
+  "en": "Here are my notes from the meeting:\n[PASTE NOTES AS THEY ARE].\nWrite the minutes:\n1. Header: topic, date, present, absent.\n2. Decisions: every decision taken, in one clear sentence, and who decided; mark anything not final as provisional.\n3. Tasks: a table (task / owner / due date / status), each phrased as an action with a clear result.\n4. Key discussion: three to five points only, and the reasons the decision rested on.\n5. Open questions: what still needs deciding, who should decide, and when.\n6. Do not add: anything not in the notes, interpretations of what someone meant, or my own opinion.\nOutput: the minutes ready to send, a five-line email version, and a tasks-only list for whoever executes."
+},
+{
+  "id": "work-process-fix",
+  "section": "work",
+  "title_ar": "إصلاح عملية متعطلة",
+  "title_en": "Fix a broken process",
+  "desc_ar": "يفكك العملية، يلاقي الاختناق الحقيقي، ويقترح تغيير واحد يبدأ بيه.",
+  "desc_en": "Maps the process, finds the real bottleneck, and starts with one change.",
+  "tags_ar": [
+    "عمليات",
+    "تحسين",
+    "اختناق",
+    "كفاءة"
+  ],
+  "tags_en": [
+    "process",
+    "improvement",
+    "bottleneck",
+    "efficiency"
+  ],
+  "ar": "العملية اللي عندي متعطلة: [وصف العملية خطوة بخطوة، ومين بيعمل إيه].\nالمشكلة: [العرقلة، الوقت الضايع، الشكاوى].\n1. ارسم العملية: كل خطوة، مين بيعملها، كام وقت بتاخد، وإيه اللي بيستنى إيه.\n2. الاختناق: فين الخطوة اللي بتوقف الباقي (بمعلومة من اللي قلته، مش تخمين).\n3. الأسباب: 5 أسباب محتملة للاختناق، ولكل سبب علامة تدل عليه.\n4. التغيير الأول: إيه التغيير الواحد اللي لو اتعمل يقلل التعطيل أكتر حاجة، وإيه اللي يلزمه (أدوات، موافقات، تدريب).\n5. القياس: 2 مؤشرين بس قبل وبعد، وإزاي نجمعهم بدون شغل زيادة.\n6. المقاومة: مين هيتأثر بالتغيير، وإيه اللي هيقوله، وإزاي نتعامل معاه.\nالإخراج: خريطة العملية + الاختناق + خطة تغيير في 3 خطوات + قياس + رسالة تشرح التغيير للفريق.",
+  "en": "The process that is stuck: [DESCRIBE IT STEP BY STEP, WHO DOES WHAT].\nThe problem: [BLOCKAGES, WASTED TIME, COMPLAINTS].\n1. Map the process: every step, who does it, how long it takes, and what waits on what.\n2. The bottleneck: the step that holds everything else up, based on what I told you rather than a guess.\n3. Causes: five plausible causes for the bottleneck, each with a sign that points to it.\n4. First change: the single change that removes the most delay, and what it requires (tools, approvals, training).\n5. Measurement: two metrics only, before and after, and how to collect them without extra work.\n6. Resistance: who is affected, what they will say, and how to handle it.\nOutput: the process map, the bottleneck, a three-step change plan, the measurement, and a message explaining the change to the team."
+},
+{
+  "id": "work-job-description",
+  "section": "work",
+  "title_ar": "وصف وظيفي بيجيب الناس الصح",
+  "title_en": "A job post that attracts the right people",
+  "desc_ar": "مهام حقيقية وشروط لازم، بدون قائمة 20 مهارة.",
+  "desc_en": "Real tasks and must-haves, without a list of twenty skills.",
+  "tags_ar": [
+    "توظيف",
+    "وصف وظيفي",
+    "فريق",
+    "إعلان"
+  ],
+  "tags_en": [
+    "hiring",
+    "job description",
+    "team",
+    "job post"
+  ],
+  "ar": "عايز أعلن عن وظيفة [المسمى] في [الشركة]، والفريق [الوصف]، والراتب [المدى أو «تنافسي»].\nاكتب الوظيفة:\n1. أول 3 أسطر: إيه الشغل فعلاً، وإيه اللي هيتغير في الشركة بسببه — بدون كلام شركات.\n2. المهام: 5 مهام أساسية بأفعال واضحة، وقولي إيه اللي مش من ضمن الوظيفة (ده بيوفر وقت في الفرز).\n3. الشروط: 3 شروط لازم فقط، و3 شروط مفضلة، مع سبب لكل شرط أساسي.\n4. الشكل: مكان العمل، ساعات، فترة تجربة، ومزايا حقيقية بس (بدون «بيئة عمل ديناميكية»).\n5. الرواتب: لو هتعلن مدى، إزاي يتكتب؛ ولو مش هتعلن، إزاي تجيب السؤال بدل ما تضيع وقت.\n6. التقديم: المطلوب في التقديم (سيرة + إجابة سؤال محدد)، ومدة الرد المتوقعة.\nالإخراج: الإعلان كامل + 5 أسئلة فرز سريعة من التقديمات + نسخة قصيرة للسوشيال.",
+  "en": "I want to post a job for [TITLE] at [COMPANY]. The team is [DESCRIPTION], pay is [RANGE OR COMPETITIVE].\nWrite the job post:\n1. First three lines: what the work actually is and what changes at the company because of it, with no corporate language.\n2. Tasks: five core tasks with clear verbs, and what is explicitly not part of the role (this saves screening time).\n3. Requirements: three must-haves only and three nice-to-haves, with a reason for each must-have.\n4. Conditions: location, hours, probation period, and only real benefits (no dynamic environment).\n5. Pay: if a range is published, how to word it; if not, how to get the question answered instead of losing time.\n6. Applying: what to send (CV plus one specific question answered), and how long until they hear back.\nOutput: the full post, five quick screening questions for applications, and a short social version."
+},
+{
+  "id": "work-hiring-scorecard",
+  "section": "work",
+  "title_ar": "مقابلة توظيف بمقياس",
+  "title_en": "An interview with a scorecard",
+  "desc_ar": "أسئلة تقيس الشغل الحقيقي، ومقياس يمنع القرار بالإحساس.",
+  "desc_en": "Questions that test the real work, and a scorecard against gut feel.",
+  "tags_ar": [
+    "توظيف",
+    "مقابلة",
+    "تقييم",
+    "فريق"
+  ],
+  "tags_en": [
+    "hiring",
+    "interview",
+    "scorecard",
+    "team"
+  ],
+  "ar": "بوظّف لـ[الوظيفة]، والنجاح في الوظيفة دي معناه [النتائج المطلوبة].\nاعمل مقابلة ومقياس:\n1. الكفاءات: 4 كفاءات بس بتحدد النجاح في الوظيفة دي (مش 10)، وكل واحدة بسلوك واضح يبان في الشغل.\n2. الأسئلة: لكل كفاءة، سؤالين سلوكيين عن موقف حصل فعلاً، وواحد تطبيقي (مهمة صغيرة أو سيناريو).\n3. الردود اللي تستاهل درجات: إيه شكل الإجابة القوية، والمتوسطة، والضعيفة — لكل سؤال.\n4. المقياس: جدول (الكفاءة / الوزن / 1–5 / إيه اللي يفرق بين 3 و5).\n5. إشارات الخطر: 5 حاجات في المقابلة بتخليك توقف وتفكر (إجابات عامة، لوم دائم، مفيش أسئلة منه).\n6. القرار: إزاي تجمع الدرجات، وإيه اللي يمنع التعيين رغم مجموع عالي.\nالإخراج: دليل المقابلة كامل + ورقة التقييم + أسئلة ممنوعة قانونياً أو غير عادلة + رسالة رفض محترمة.",
+  "en": "I am hiring for [ROLE], and success in it means [REQUIRED OUTCOMES].\nBuild the interview and scorecard:\n1. Competencies: only four that decide success in this role (not ten), each with a visible behavior.\n2. Questions: per competency, two behavioral questions about something that really happened, and one practical (a small task or scenario).\n3. Answer levels: what a strong, average, and weak answer looks like for each question.\n4. Scorecard: a table (competency / weight / 1–5 / what separates 3 from 5).\n5. Red flags: five things in an interview that should make you pause (generic answers, constant blame, no questions from them).\n6. Decision: how to combine scores, and what blocks a hire despite a high total.\nOutput: the full interview guide, the scoring sheet, questions to avoid as unfair or legally risky, and a respectful rejection message."
 }
 );

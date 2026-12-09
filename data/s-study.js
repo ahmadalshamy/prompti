@@ -349,5 +349,269 @@ Give me a lesson plan:
 5. A five-sentence summary.
 6. What to cut if time drops by 20%.
 Rules: no more than three ideas, no more than five new terms, and every term defined in the same session.`
+},
+{
+  "id": "study-concept-map",
+  "section": "study",
+  "title_ar": "خريطة مفاهيم للموضوع",
+  "title_en": "A concept map of the topic",
+  "desc_ar": "يرتب الأفكار وعلاقاتها في هيكل واحد يبان في دماغك.",
+  "desc_en": "Arranges ideas and their links into one structure you can hold.",
+  "tags_ar": [
+    "خريطة",
+    "مفاهيم",
+    "تنظيم",
+    "فهم"
+  ],
+  "tags_en": [
+    "concept map",
+    "structure",
+    "understanding",
+    "learning"
+  ],
+  "ar": "عايز خريطة مفاهيم لموضوع [الموضوع]، ومستواي [مبتدئ / متوسط / متقدم].\n1. الأفكار الأساسية: من 6 لـ 10 مفاهيم بس، كل واحدة في سطر.\n2. العلاقات: لكل مفهوم، مين بيرتبط بمين، ونوع العلاقة (بيسبّب، بيتضمن، بيتناقض، بيسبق، بيعتمد على).\n3. المستويات: رتب المفاهيم في طبقات (أساس / وسط / تفاصيل)، وقولي إيه اللي لازم أفهمه قبل إيه.\n4. الحاجات اللي بتتلخبط: 3 أزواج من المفاهيم اللي الناس بتخلط بينهم، والفرق في سطر لكل زوج.\n5. الخريطة النصية: اكتبها بشكل هرمي (مفهوم ← فروع) عشان أرسمها بنفسي بعدين.\n6. اختبار الفهم: 5 أسئلة تربط بين مفهومين (مش تعريفات).\nالإخراج: الخريطة + ترتيب الدراسة + الأسئلة + قولي أي مفهوم مش هيفهم من غير مثال عملي.",
+  "en": "I want a concept map for [TOPIC], at [BEGINNER / INTERMEDIATE / ADVANCED] level.\n1. Core ideas: six to ten concepts only, each in one line.\n2. Relations: for each concept, what it links to and how (causes, contains, contradicts, precedes, depends on).\n3. Layers: arrange the concepts into layers (foundation / middle / detail) and say what I must understand before what.\n4. Confusions: three pairs of concepts people mix up, with the difference in one line each.\n5. The map in text: write it as a hierarchy (concept, then branches) so I can draw it myself.\n6. Understanding check: five questions that connect two concepts rather than ask for definitions.\nOutput: the map, the study order, the questions, and any concept I will not understand without a concrete example."
+},
+{
+  "id": "study-gap-analysis",
+  "section": "study",
+  "title_ar": "اكتشاف نقاط ضعفك من الأخطاء",
+  "title_en": "Find your weak spots from your mistakes",
+  "desc_ar": "يقرأ أخطاءك ويطلع السبب الحقيقي، مش «راجع تاني».",
+  "desc_en": "Reads your wrong answers and names the real cause, not just revise again.",
+  "tags_ar": [
+    "أخطاء",
+    "تحليل",
+    "مراجعة",
+    "ضعف"
+  ],
+  "tags_en": [
+    "mistakes",
+    "analysis",
+    "revision",
+    "weakness"
+  ],
+  "ar": "دي أخطائي في [اختبار / تدريب / واجب]:\n[اكتب السؤال، إجابتك، والإجابة الصح لكل غلطة].\n1. صنّف كل غلطة: (مش فاهم المفهوم / فاهم بس نسيت / مش فاهم السؤال / غلطة حساب / استعجلت / مش عارف إن فيه حاجة ناقصة).\n2. اطلع الأنماط: أي موضوع بيتكرر فيه الغلط، وأي نوع غلط بيتكرر معايا.\n3. السبب الجذري: لكل نمط، إيه اللي محتاج يتغير (فهم، تدريب، طريقة قراءة السؤال، وقت).\n4. خطة إصلاح: 5 خطوات عملية مرتبة بالأثر، وكل خطوة: إيه اللي هعمله، وكام وقت، وإزاي أعرف إنها نجحت.\n5. اختبار التحقق: 5 أسئلة جديدة تستهدف نفس نقاط الضعف بالظبط.\nالإخراج: جدول الأخطاء والتصنيف + الأنماط + الخطة + الأسئلة + قولي لو فيه غلطة سببها إني مش فاهم أساس الموضوع من الأول.",
+  "en": "Here are my mistakes on [EXAM / PRACTICE / ASSIGNMENT]:\n[FOR EACH: THE QUESTION, MY ANSWER, THE CORRECT ANSWER].\n1. Classify each: (did not understand the concept / understood but forgot / misread the question / calculation slip / rushed / did not know something was missing).\n2. Find patterns: which topic keeps failing, and which kind of error keeps repeating.\n3. Root cause: for each pattern, what has to change (understanding, practice, how I read questions, timing).\n4. Repair plan: five practical steps ordered by impact, each with what I do, how long, and how I know it worked.\n5. Verification: five new questions aimed exactly at those weak spots.\nOutput: the mistake and classification table, the patterns, the plan, the questions, and whether any error shows I never understood the foundation."
+},
+{
+  "id": "study-study-guide",
+  "section": "study",
+  "title_ar": "دليل مراجعة من ملاحظاتك",
+  "title_en": "A study guide from your notes",
+  "desc_ar": "يحوّل ملاحظاتك لنموذج مراجعة مرتب بالأهم، بدون معلومات جديدة.",
+  "desc_en": "Turns your notes into a review sheet ordered by importance.",
+  "tags_ar": [
+    "مراجعة",
+    "ملاحظات",
+    "ملخص",
+    "امتحان"
+  ],
+  "tags_en": [
+    "study guide",
+    "notes",
+    "summary",
+    "exam"
+  ],
+  "ar": "دي ملاحظاتي/الشرائح بتاعتي:\n[الصق الملاحظات].\nاعمل دليل مراجعة:\n1. الأهم أولاً: صنّف المحتوى لـ(لازم أعرفه / مفيد / تفاصيل نادرة)، بناءً على تكرار الفكرة في ملاحظاتك وأهميتها.\n2. لكل موضوع: 3–5 نقاط أساسية بس، بصيغة تقدر تحكيها بصوتك.\n3. المصطلحات: جدول (المصطلح / معنى في سطر / مثال).\n4. الأرقام والتواريخ والقوانين: في جدول منفصل، لو فيه.\n5. الأجزاء اللي ملاحظاتي فيها ناقصة أو مش واضحة: علّمها، وقولي إيه اللي محتاج أرجع له.\n6. أسئلة سريعة: 10 أسئلة إجابتها في الملاحظات، عشان أختبر نفسي.\nممنوع: إضافة معلومة مش موجودة في ملاحظاتي؛ لو محتاج، قول إنها إضافة من بره.\nالإخراج: الدليل + جدول المصطلحات + 10 أسئلة + قائمة الفجوات.",
+  "en": "Here are my notes or slides:\n[PASTE NOTES].\nBuild a study guide:\n1. Most important first: sort content into (must know / useful / rare detail), based on how often it appears in my notes and how central it is.\n2. Per topic: three to five key points only, phrased so I could explain them out loud.\n3. Terms: a table (term / one-line meaning / example).\n4. Numbers, dates, and rules: a separate table if any exist.\n5. Gaps: mark where my notes are thin or unclear, and say what I should go back to.\n6. Quick questions: ten questions answerable from the notes, so I can test myself.\nForbidden: adding information that is not in my notes; if it is needed, label it as coming from outside.\nOutput: the guide, the terms table, the ten questions, and the gap list."
+},
+{
+  "id": "study-book-summary",
+  "section": "study",
+  "title_ar": "تلخيص كتاب بفايدة",
+  "title_en": "A book summary you can use",
+  "desc_ar": "الفكرة الأساسية، الأدلة، والتطبيق، مش ملخص لكل فصل.",
+  "desc_en": "The core idea, the evidence, and the use, not a chapter recap.",
+  "tags_ar": [
+    "كتاب",
+    "تلخيص",
+    "قراءة",
+    "ملاحظات"
+  ],
+  "tags_en": [
+    "book",
+    "summary",
+    "reading",
+    "notes"
+  ],
+  "ar": "عايز ألخص كتاب [اسم الكتاب] عن [الموضوع]، وسببه إني عايز [الهدف: أطبقه / أذاكر / أشرحه لغيري].\nاعمل تلخيص:\n1. الفكرة الأساسية: جملة واحدة، وبعدها 3 أسطر شرح.\n2. الأفكار الفرعية: 5 أفكار بس، كل واحدة في 3 أسطر، ومعاها الدليل اللي الكتاب بيقدمه (دراسة، مثال، قصة) — وقولي لو الدليل ضعيف.\n3. الاقتباسات: 3 جمل بس تستاهل تتكتب في دفتر.\n4. التطبيق: 3 حاجات أطبقها في حياتي/شغلي، كل واحدة بخطوة أولى صغيرة.\n5. النقد: إيه اللي الكتاب بيبالغ فيه أو بيفترضه بدون دليل.\n6. الحدود: إيه اللي الكتاب مش بيغطيه، وإيه اللي محتاج أقرأه بعده.\nالإخراج: التلخيص + ملاحظة عن مين الكتاب ده ينفع له ومين لأ + 3 أسئلة أتناقش بيها.",
+  "en": "I want to summarize [BOOK] about [TOPIC], because I want to [APPLY IT / STUDY IT / EXPLAIN IT TO OTHERS].\nBuild the summary:\n1. Core idea: one sentence, then three lines of explanation.\n2. Sub-ideas: five only, three lines each, with the evidence the book offers (a study, an example, a story), and whether that evidence is weak.\n3. Quotes: three lines only, worth copying into a notebook.\n4. Application: three things I will do in my life or work, each with a small first step.\n5. Critique: where the book overreaches or assumes without proof.\n6. Limits: what the book does not cover, and what to read next.\nOutput: the summary, a note on who this book suits and who it does not, and three questions to discuss."
+},
+{
+  "id": "study-essay-feedback",
+  "section": "study",
+  "title_ar": "تصحيح مقال أو إجابة",
+  "title_en": "Grade an essay or answer",
+  "desc_ar": "درجات بمعايير واضحة، وأهم 3 تحسينات، مش تعليقات عامة.",
+  "desc_en": "Scored against clear criteria, with three fixes, not vague comments.",
+  "tags_ar": [
+    "تصحيح",
+    "مقال",
+    "تقييم",
+    "كتابة أكاديمية"
+  ],
+  "tags_en": [
+    "grading",
+    "essay",
+    "feedback",
+    "academic"
+  ],
+  "ar": "صحّح النص ده: [الصق المقال أو الإجابة].\nالمطلوب في السؤال/المهمة: [الصق السؤال].\nالمعايير: [الوزن: فهم السؤال، الحجة، الأدلة، التنظيم، اللغة].\n1. الدرجة: لكل معيار درجة من 5، بسبب واحد لكل درجة.\n2. المشكلة الأساسية: أهم مشكلة واحدة في النص كله (مش 10 ملاحظات صغيرة).\n3. الحجة: هل فيه أطروحة واضحة؟ هل كل فقرة بتخدمها؟ فين الفقرة اللي ممكن تتشال؟\n4. الأدلة: فين ادعاء بدون دليل، وفين دليل مش موثق، وفين مثال مش مناسب.\n5. اللغة: 5 أخطاء بس (أهمها مش كلها)، وطريقة تصحيحها.\n6. إعادة الكتابة: أعد كتابة فقرة واحدة (الأضعف) كمثال.\nالإخراج: جدول الدرجات + أهم 3 تحسينات مرتبة بالأثر + الفقرة المعاد كتابتها + قولي إيه اللي لو اتحسن يرفع الدرجة أكتر حاجة.",
+  "en": "Grade this text: [PASTE ESSAY OR ANSWER].\nThe task or question: [PASTE IT].\nCriteria: [WEIGHTS: understanding the question, argument, evidence, structure, language].\n1. Score: rate each criterion out of five, with one reason per score.\n2. The main problem: the single biggest issue in the whole text, not ten small notes.\n3. Argument: is there a clear thesis? Does every paragraph serve it? Which paragraph could be cut?\n4. Evidence: where a claim lacks support, where the evidence is uncited, where the example does not fit.\n5. Language: five errors only, the most important ones, and how to fix them.\n6. Rewrite: rewrite one paragraph (the weakest) as an example.\nOutput: the score table, the top three improvements ordered by impact, the rewritten paragraph, and which single change would raise the grade most."
+},
+{
+  "id": "study-notes-method",
+  "section": "study",
+  "title_ar": "طريقة ملاحظات تناسبك",
+  "title_en": "A note-taking method that fits you",
+  "desc_ar": "نظام ملاحظات واحد، بقالب جاهز وقواعد مراجعة.",
+  "desc_en": "One note system, with a ready template and review rules.",
+  "tags_ar": [
+    "ملاحظات",
+    "تنظيم",
+    "طريقة",
+    "مراجعة"
+  ],
+  "tags_en": [
+    "notes",
+    "organization",
+    "method",
+    "review"
+  ],
+  "ar": "أنا طالب/متخصص في [المجال]، بذاكر من [محاضرات / كتب / فيديو / مقالات]، ومشكلتي في الملاحظات إن [المشكلة: بتضيع، مش بلاقيها، بكتب كل حاجة، مش براجع].\n1. اختار طريقة واحدة بس تناسب المشكلة دي (كورنيل / ملاحظات ذرية / outline)، وقولي ليه هي الأنسب لمشكلتي بالتحديد.\n2. قالب جاهز: الأقسام، إيه يتكتب في كل قسم، ومساحة مخصصة للأسئلة والملخص.\n3. قواعد الكتابة: إمتى أكتب بكلامي، إمتى أنقل حرفياً، وإزاي أعلّم على حاجة مش فاهمها.\n4. الربط: إزاي أربط الملاحظات الجديدة بالقديمة (وسم واحد، رابط، فهرس) بشكل مش هياخد وقت.\n5. المراجعة: إمتى أراجع (بعد المحاضرة، بعد يوم، بعد أسبوع)، وكام دقيقة، وإيه اللي يتعمل في كل مراجعة.\n6. الفشل: 3 أسباب بتخلي أنظمة الملاحظات تفشل، وإزاي نتجنبهم في نظامي.\nالإخراج: الطريقة + القالب + مثال مكتوب على موضوع من مجالي + جدول مراجعة أسبوعي.",
+  "en": "I study [FIELD], from [LECTURES / BOOKS / VIDEO / ARTICLES], and my notes problem is [NOTES GET LOST / CANNOT FIND ANYTHING / I WRITE EVERYTHING / I NEVER REVIEW].\n1. Pick one method that fits that problem (Cornell / atomic notes / outline), and say why it fits my case specifically.\n2. A ready template: sections, what goes in each, and a space for questions and summary.\n3. Writing rules: when to write in my own words, when to copy exactly, and how to mark what I did not understand.\n4. Linking: how to connect new notes to old ones (one tag, a link, an index) without spending time.\n5. Review: when to review (after the lecture, after a day, after a week), for how long, and what happens each time.\n6. Failure: three reasons note systems collapse, and how my system avoids them.\nOutput: the method, the template, a worked example on a topic in my field, and a weekly review table."
+},
+{
+  "id": "study-research-question",
+  "section": "study",
+  "title_ar": "صياغة سؤال بحث",
+  "title_en": "Shape a research question",
+  "desc_ar": "من موضوع واسع لسؤال محدد يقدر يتجاوب عليه ببيانات.",
+  "desc_en": "From a broad topic to one question that data can answer.",
+  "tags_ar": [
+    "بحث",
+    "سؤال",
+    "منهجية",
+    "أكاديمي"
+  ],
+  "tags_en": [
+    "research",
+    "question",
+    "method",
+    "academic"
+  ],
+  "ar": "عايز أعمل بحث في [الموضوع]، ومجال تخصصي [المجال]، والوقت المتاح [المدة].\n1. ضيّق الموضوع: 5 أسئلة بحث ممكنة، وكل واحد يوضح: المتغير اللي بيتقاس، والمقارنة، والحدود (مكان/زمن/فئة).\n2. لكل سؤال: هل ممكن يتجاوب بالبيانات المتاحة فعلاً، ولا محتاج جمع بيانات؟ وقولي إيه نوع البيانات المطلوب.\n3. اختر السؤال الأفضل، وقولي ليه، وإيه اللي يخليه أصلاً قابلاً للنشر أو التقييم.\n4. الفرضية: صياغة فرضية واحدة قابلة للاختبار (لو المنهج كمي)، أو سؤال مفتوح لو كيفي.\n5. المنهج: 3 طرق ممكنة لجمع البيانات، وميزة وعيب كل واحدة في حدود وقتي.\n6. الحدود: إيه اللي البحث ده مش هيقدر يجاوب عليه، وقولي ده بصراحة من الأول.\nالإخراج: الأسئلة الخمسة + السؤال المختار + الفرضية + المنهج + قائمة المراجع اللي أبدأ بيها (أنواع مش أسماء وهمية).",
+  "en": "I want to research [TOPIC] in [FIELD], with [DURATION] available.\n1. Narrow it: five possible research questions, each naming the variable measured, the comparison, and the limits (place, time, group).\n2. For each: can it be answered with data I can actually get, or does it need collection? Say what data it requires.\n3. Pick the best one and say why, and what makes it publishable or gradeable in the first place.\n4. Hypothesis: one testable hypothesis (if quantitative), or an open question (if qualitative).\n5. Method: three possible ways to collect data, with one strength and one weakness of each within my time.\n6. Limits: what this study will not be able to answer, said plainly up front.\nOutput: the five questions, the chosen one, the hypothesis, the method, and the kinds of sources to start with (types, not invented titles)."
+},
+{
+  "id": "study-citations",
+  "section": "study",
+  "title_ar": "توثيق المراجع صح",
+  "title_en": "Cite sources properly",
+  "desc_ar": "مراجع بصيغة أكاديمية واحدة، وكل مصدر موثق من غير تخمين.",
+  "desc_en": "References in one academic style, every source real, nothing invented.",
+  "tags_ar": [
+    "مراجع",
+    "توثيق",
+    "APA",
+    "أكاديمي"
+  ],
+  "tags_en": [
+    "citations",
+    "references",
+    "apa",
+    "academic"
+  ],
+  "ar": "عايز أضيف مراجع لبحثي بصيغة [APA / MLA / Chicago / هارفارد].\nالمصادر اللي عندي: [الصق العناوين/الروابط/ملاحظاتك عن كل مصدر].\n1. لكل مصدر: صيغة المرجع الكاملة بالترتيب الصح، ولو فيه بيانات ناقصة (سنة، ناشر، عدد صفحات) علّم عليها.\n2. الترتيب: رتب القائمة زي ما الصيغة بتطلب، وقولي إزاي تتأكد من الترتيب في العربي.\n3. الاقتباس داخل النص: 3 أمثلة (اقتباس مباشر، إعادة صياغة، مصدر بأكتر من مؤلف) بالشكل الصح.\n4. التحقق: لكل مصدر، قولي إيه اللي لازم أتأكد منه بنفسي (DOI، رقم صفحة، سنة الطبع).\n5. الممنوع: متخترعش بيانات ناقصة، ومتضيفش مصدر مش موجود؛ لو محتاج مصدر لادعاء معين، اقترح نوع المصدر اللي أدور عليه.\nالإخراج: قائمة المراجع كاملة + أمثلة الاقتباس + قائمة الناقص + 3 أدوات تنظم المراجع (أنواع).",
+  "en": "I need to add references to my paper in [APA / MLA / CHICAGO / HARVARD] style.\nMy sources: [PASTE TITLES, LINKS, OR NOTES FOR EACH].\n1. For each: the full reference in the right order, and mark any missing data (year, publisher, page range).\n2. Order: sort the list as the style requires, and how to sort correctly with Arabic titles.\n3. In-text citation: three examples (direct quote, paraphrase, multiple authors) in the correct form.\n4. Verification: for each source, what I must confirm myself (DOI, page number, edition year).\n5. Forbidden: do not invent missing data or add a source that does not exist; if a claim needs a source, suggest the kind to look for.\nOutput: the full reference list, the citation examples, the missing-data list, and three kinds of reference manager."
+},
+{
+  "id": "study-conference-poster",
+  "section": "study",
+  "title_ar": "ملصق مؤتمر من بحثك",
+  "title_en": "A conference poster from your study",
+  "desc_ar": "ملخص البحث على ملصق: المشكلة، الطريقة، النتيجة، والدلالة.",
+  "desc_en": "The study on one poster: problem, method, result, meaning.",
+  "tags_ar": [
+    "ملصق",
+    "مؤتمر",
+    "بحث",
+    "عرض"
+  ],
+  "tags_en": [
+    "poster",
+    "conference",
+    "research",
+    "presentation"
+  ],
+  "ar": "عندي بحث ملخصه كده:\n[الصق الملخص أو النتائج].\nاعمل محتوى ملصق مؤتمر بمقاس [A0 / A1]:\n1. العنوان: 12 كلمة كحد أقصى، بيقول النتيجة مش بس الموضوع.\n2. المشكلة والسؤال: في 3 أسطر.\n3. الطريقة: العينة، الأداة، التحليل — في 4 أسطر أو رسمة واحدة.\n4. النتائج: أهم 3 نتائج بس، كل واحدة برقم، ورسمة مقترحة لكل نتيجة (نوع الرسمة ومحاورها).\n5. الدلالة: إيه اللي يتغير بسبب النتيجة دي، ولمين.\n6. الحدود: سطرين بس.\n7. الشكر والمراجع: 3–5 مراجع أساسية.\n8. التصميم: ترتيب الأقسام (الزائر بيقرأ من فوق لتحت أو من الشمال لليمين)، وأحجام الخط المقروءة من متر.\nالإخراج: نص كل قسم جاهز + وصف الرسومات + قائمة ما يجب حذفه من الملصق + 5 أسئلة هتتسأل في المؤتمر بإجابات قصيرة.",
+  "en": "Here is my study summary:\n[PASTE ABSTRACT OR RESULTS].\nBuild the content for a [A0 / A1] conference poster:\n1. Title: twelve words max, stating the finding rather than the topic.\n2. Problem and question: three lines.\n3. Method: sample, instrument, analysis, in four lines or one diagram.\n4. Results: the three key findings only, each with a number and a proposed chart (type and axes).\n5. Meaning: what changes because of this finding, and for whom.\n6. Limitations: two lines.\n7. Acknowledgments and references: three to five core sources.\n8. Layout: section order (read top to bottom or left to right), and font sizes readable from a meter away.\nOutput: the text for each section, the chart descriptions, what to cut from the poster, and five questions I will be asked at the conference with short answers."
+},
+{
+  "id": "study-thesis",
+  "section": "study",
+  "title_ar": "أطروحة مقال وحجة",
+  "title_en": "A thesis and its argument",
+  "desc_ar": "جملة واحدة بتقول موقفك، وحجة تدعمها ورد على الاعتراض.",
+  "desc_en": "One sentence stating your position, an argument, and a rebuttal.",
+  "tags_ar": [
+    "أطروحة",
+    "حجة",
+    "مقال",
+    "كتابة أكاديمية"
+  ],
+  "tags_en": [
+    "thesis",
+    "argument",
+    "essay",
+    "academic writing"
+  ],
+  "ar": "عايز أكتب مقال عن [الموضوع]، والسؤال المطروح [السؤال]، ورأيي المبدئي [الرأي].\n1. الأطروحة: 5 صيغ مختلفة لجملة واحدة تقول موقف واضح (مش وصف للموضوع)، وكل صيغة بدرجة جرأة مختلفة.\n2. اختار الأقوى، وقولي ليه، وإيه اللي يخليها قابلة للجدال (مش بديهية).\n3. الحجج: 3 حجج تدعم الأطروحة، كل واحدة: الادعاء، الدليل المطلوب، ونوع المصدر اللي يجيبه.\n4. الاعتراض: أقوى اعتراض على موقفي، والرد عليه في 3 أسطر.\n5. الهيكل: مقدمة، 3 فقرات جسم، خاتمة — وكل فقرة: الفكرة + الدليل + الربط بالأطروحة.\n6. الفخاخ: 5 أخطاء منطقية محتملة في الحجة دي (مغالطة رجل القش، تعميم، الخ) وإزاي أتجنبها.\nالإخراج: الأطروحة + الحجج + الاعتراض والرد + الهيكل + قائمة الأدلة المطلوبة.",
+  "en": "I want to write an essay about [TOPIC], the question is [QUESTION], and my initial view is [POSITION].\n1. Thesis: five versions of one sentence stating a clear position (not describing the topic), each at a different level of boldness.\n2. Pick the strongest and say why, and what makes it arguable rather than obvious.\n3. Arguments: three supporting the thesis, each with the claim, the evidence needed, and the type of source that supplies it.\n4. Objection: the strongest case against my position, and a three-line rebuttal.\n5. Structure: introduction, three body paragraphs, conclusion, with each paragraph's idea, evidence, and link back to the thesis.\n6. Traps: five logical fallacies this argument could fall into (straw man, overgeneralization, and so on) and how to avoid them.\nOutput: the thesis, the arguments, the objection and rebuttal, the structure, and the evidence I still need."
+},
+{
+  "id": "study-debate",
+  "section": "study",
+  "title_ar": "تحضير مناظرة أو نقاش",
+  "title_en": "Prepare for a debate",
+  "desc_ar": "حجتك وأدلتك، وأقوى حجج الطرف التاني وردودك عليها.",
+  "desc_en": "Your case and evidence, plus the other side's best points and your answers.",
+  "tags_ar": [
+    "مناظرة",
+    "نقاش",
+    "حجة",
+    "تحضير"
+  ],
+  "tags_en": [
+    "debate",
+    "argument",
+    "preparation",
+    "speaking"
+  ],
+  "ar": "عندي مناظرة/نقاش عن [الموضوع]، وأنا مع/ضد [الموقف]، والجمهور [الجمهور]، والوقت [المدة].\n1. موقفي: 3 حجج مرتبة من الأقوى للأضعف، كل واحدة: الادعاء، الدليل، والمثال.\n2. حجج الطرف التاني: أقوى 3 حجج هيقولها، وكل واحدة: ردّي عليها في 3 أسطر (مش رفض، رد).\n3. الأدلة: إيه اللي محتاج أجهزه (رقم، دراسة، مثال)، وإيه اللي لازم أتأكد منه قبل المناظرة.\n4. الأسئلة: 5 أسئلة أسألها للطرف التاني تضعف موقفه، وأسئلة محتملة عليّ وإزاي أرد.\n5. البداية والخاتمة: أول 30 ثانية وآخر 30 ثانية، بصياغة تفضل في دماغ الجمهور.\n6. الأخطاء: 5 مغالطات لازم أتجنبها، وإزاي أعلّم عليها لو الطرف التاني استخدمها بدون ما أبدو هجومي.\nالإخراج: الملف كامل + نسخة مختصرة على ورقة واحدة + جملة واحدة تلخص موقفي.",
+  "en": "I have a debate or discussion on [TOPIC]. I am for or against [POSITION], the audience is [AUDIENCE], and I have [DURATION].\n1. My case: three arguments from strongest to weakest, each with the claim, the evidence, and an example.\n2. Their case: the three strongest arguments they will make, each with a three-line answer (a reply, not a dismissal).\n3. Evidence: what I need to prepare (a number, a study, an example), and what to verify before the debate.\n4. Questions: five questions to ask them that weaken their position, and likely questions to me with answers.\n5. Opening and close: the first 30 seconds and the last 30, worded to stay in the audience's head.\n6. Mistakes: five fallacies to avoid, and how to name one of theirs without sounding hostile.\nOutput: the full file, a one-page version, and one sentence that sums up my position."
+},
+{
+  "id": "study-lecture-questions",
+  "section": "study",
+  "title_ar": "أسئلة تسألها في المحاضرة",
+  "title_en": "Questions worth asking in class",
+  "desc_ar": "أسئلة تفهم بيها فعلًا، مش أسئلة تبان فيها فاهم.",
+  "desc_en": "Questions that get you understanding, not questions that perform.",
+  "tags_ar": [
+    "محاضرة",
+    "أسئلة",
+    "مشاركة",
+    "فهم"
+  ],
+  "tags_en": [
+    "lecture",
+    "questions",
+    "participation",
+    "understanding"
+  ],
+  "ar": "المحاضرة النهاردة عن [الموضوع]، ودي النقاط اللي اتكلمت فيها:\n[الصق النقاط أو ملاحظاتك].\n1. الأسئلة اللي تكشف الفهم: 5 أسئلة عن العلاقة بين فكرتين، أو عن حالة يكون فيها الكلام مش صحيح.\n2. الأسئلة اللي تفتح تطبيق: 3 أسئلة عن إزاي الفكرة دي بتتطبق في حالة حقيقية.\n3. الأسئلة اللي تبيّن حدود النظرية: 3 أسئلة عن إيه اللي النظرية دي مش قادرة تفسره.\n4. الأسئلة اللي تتجنبها: الأسئلة اللي إجابتها في الشرائح، أو اللي بتخلي المحاضر يعيد نفس الكلام.\n5. الصياغة: لكل سؤال، صيغة قصيرة (سطر واحد) تبدأ بيها، ولو محتاج توضيح، إزاي تكمّل في سطرين.\nالإخراج: الأسئلة مرتبة بالأهمية + سؤال واحد قوي لو عندك وقت لسؤال واحد بس + ملاحظة عن إمتى تسأل (وسط المحاضرة ولا آخرها).",
+  "en": "Today's lecture is about [TOPIC], and these are the points covered:\n[PASTE POINTS OR YOUR NOTES].\n1. Questions that reveal understanding: five about the link between two ideas, or about a case where the claim fails.\n2. Questions that open application: three about how the idea applies to a real situation.\n3. Questions that expose limits: three about what this theory cannot explain.\n4. Questions to avoid: ones answered in the slides, or ones that make the lecturer repeat the same thing.\n5. Wording: for each, a one-line opening, and if it needs context, how to add two lines.\nOutput: the questions ranked by importance, the one question to ask if there is time for only one, and when to ask (mid-lecture or at the end)."
 }
 );

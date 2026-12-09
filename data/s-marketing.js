@@ -425,5 +425,269 @@ Deliver:
 5. One line on what is not part of the offer.
 Length: one page, with no inflated numbers.
 Finally: a five-line email to send with the deck.`
+},
+{
+  "id": "mkt-welcome-sequence",
+  "section": "marketing",
+  "title_ar": "سلسلة ترحيب 3 رسائل",
+  "title_en": "A three-message welcome sequence",
+  "desc_ar": "أول 5 أيام بعد التسجيل: تعريف، قيمة، وعرض بدون إلحاح.",
+  "desc_en": "The first five days after signup: intro, value, offer, no pressure.",
+  "tags_ar": [
+    "إيميل",
+    "ترحيب",
+    "تسلسل",
+    "عملاء"
+  ],
+  "tags_en": [
+    "email",
+    "welcome",
+    "sequence",
+    "leads"
+  ],
+  "ar": "الناس بتسجل عندي في [الخدمة/القائمة] عن طريق [المصدر]. اعمل سلسلة ترحيب 3 رسائل على 5 أيام.\nالرسالة 1 (فوراً):\n- تأكيد التسجيل وإيه اللي هيوصلهم وامتى.\n- هدية أو معلومة فورية مرتبطة باللي سجلوا عشانها.\n- سؤال واحد يرد عليه (يساعدني أعرف احتياجهم).\nالرسالة 2 (يوم 2):\n- أهم معلومة أو خطأ شائع في مجالي، عملية ومباشرة.\n- قصة قصيرة تثبت إنك فاهم مشكلتهم.\nالرسالة 3 (يوم 4–5):\n- العرض الأساسي بصراحة: إيه هو، لمين، السعر أو الخطوة، وبديل لو مش مناسب دلوقتي.\nالقواعد: كل رسالة 150 كلمة كحد أقصى، سطر موضوع مختلف لكل واحدة، ورسالة إلغاء اشتراك واضحة في كل رسالة.\nالإخراج: الثلاث رسائل + جدول التوقيت + 3 عناوين بديلة لكل رسالة.",
+  "en": "People sign up for [SERVICE / LIST] through [SOURCE]. Build a three-email welcome sequence over five days.\nEmail 1 (immediately):\n- Confirm the signup, what they will get, and when.\n- A gift or instant piece of value tied to why they signed up.\n- One question to reply to, so I learn what they need.\nEmail 2 (day 2):\n- The most useful fact or common mistake in my field, practical and direct.\n- A short story showing I understand their problem.\nEmail 3 (day 4–5):\n- The main offer, plainly: what it is, who it is for, the price or next step, and an alternative if now is not the time.\nRules: 150 words max each, a different subject line for each, and a clear unsubscribe line in every email.\nOutput: the three emails, the timing table, and three alternative subject lines each."
+},
+{
+  "id": "mkt-cold-call-script",
+  "section": "marketing",
+  "title_ar": "سكربت مكالمة أولى",
+  "title_en": "A first-call script",
+  "desc_ar": "أول 30 ثانية في المكالمة، والأسئلة اللي تفتح الحوار بدل العرض المباشر.",
+  "desc_en": "The first 30 seconds, and questions that open a conversation.",
+  "tags_ar": [
+    "مكالمة",
+    "بيع",
+    "سكربت",
+    "تواصل"
+  ],
+  "tags_en": [
+    "cold call",
+    "sales",
+    "script",
+    "outreach"
+  ],
+  "ar": "اكتب سكربت مكالمة أولى مع [نوع العميل] عن [الخدمة].\n1. أول 15 ثانية: مين أنت، ليه بتكلمه هو بالتحديد، وإيه اللي هيكسبه من المكالمة، وسؤال إذن قصير («عندك دقيقتين؟»).\n2. 3 أسئلة تشخيص: تفتح مشكلته الحقيقية مش اللي أنا متوقعها.\n3. الاستماع: علامات أقول عندها أكمّل، وعلامات أقول عندها إن ده مش وقته وأقفل باحترام.\n4. عرض مختصر في 3 جمل، مربوط بكلامه هو.\n5. الاعتراضات المتوقعة: [السعر / عندي حل تاني / ابعث إيميل / مش مهتم] — رد لكل واحد في جملتين بدون جدال.\n6. الإغلاق: خطوة صغيرة محددة (موعد 15 دقيقة، أو إرسال حاجة معينة).\nالإخراج: السكربت + نسخة مختصرة 60 ثانية لو المكالمة اتقصّرت + 5 أسئلة متابعة لو دخل في تفاصيل.",
+  "en": "Write a first-call script for [TYPE OF CLIENT] about [SERVICE].\n1. First 15 seconds: who you are, why you are calling them specifically, what they gain from the call, and a short permission question (do you have two minutes?).\n2. Three diagnostic questions that surface their real problem, not the one I expect.\n3. Listening: the signals that mean keep going, and the signals that mean this is not their moment, so close politely.\n4. A short pitch in three sentences, built from their own words.\n5. Likely objections: [price / we have another solution / send an email / not interested], each answered in two sentences without arguing.\n6. Close: one small specific step (a 15-minute slot, or sending one thing).\nOutput: the script, a 60-second version in case the call gets cut short, and five follow-up questions if they go into detail."
+},
+{
+  "id": "mkt-pricing-page",
+  "section": "marketing",
+  "title_ar": "صفحة أسعار واضحة",
+  "title_en": "A pricing page that answers itself",
+  "desc_ar": "3 باقات، اسم كل واحدة لمين، والأسئلة اللي بتمنع الشراء.",
+  "desc_en": "Three plans, each named for who it serves, and the questions that block buying.",
+  "tags_ar": [
+    "أسعار",
+    "باقات",
+    "صفحة",
+    "تحويل"
+  ],
+  "tags_en": [
+    "pricing",
+    "plans",
+    "page",
+    "conversion"
+  ],
+  "ar": "اكتب صفحة أسعار لـ [الخدمة/المنتج]، والفئات اللي بتشتري مني [الفئات].\n1. 3 باقات بس، وكل واحدة اسمها يقول لمين (مش Bronze/Silver/Gold): [اسم] + جملة واحدة تصف الشخص اللي تناسبه.\n2. لكل باقة: السعر وطريقة الدفع (شهري/سنوي/مرة واحدة)، أهم 4 حاجات فيها، وحدودها بوضوح (عدد المستخدمين، الدعم، المدة).\n3. الفرق الأساسي بين الباقات في سطر واحد لكل انتقال، عشان الزائر يقرر بسرعة.\n4. قسم «إيه اللي مش موجود في أي باقة» — بيوفر وقتك ويبني ثقة.\n5. 6 أسئلة شائعة تحت الصفحة، كل إجابة 40 كلمة، وأهمهم: هل في تجربة؟ هل أقدر أغيّر الباقة؟ إيه اللي يحصل لو وقفت؟\n6. سطر ضمان أو إلغاء لو موجود، بشرط يكون حقيقي.\nالإخراج: الصفحة كاملة + قولي أي باقة هي الأنسب لمعظم العملاء وليه، وأي سعر محتاج تجربة قبل النشر.",
+  "en": "Write a pricing page for [SERVICE / PRODUCT], buyers are [SEGMENTS].\n1. Three plans only, each named for who it serves (not Bronze/Silver/Gold): [NAME] plus one line describing the person it fits.\n2. For each plan: price and billing (monthly / annual / one-time), the four things that matter most, and the limits stated plainly (users, support, duration).\n3. The core difference between plans in one line per step up, so a visitor decides fast.\n4. A section on what is not included in any plan, which saves you time and builds trust.\n5. Six FAQs below the page, each answer 40 words, covering at least: is there a trial, can I change plans, what happens if I stop.\n6. A guarantee or cancellation line if one exists, only if it is real.\nOutput: the full page, which plan fits most buyers and why, and which price needs testing before publishing."
+},
+{
+  "id": "mkt-objections",
+  "section": "marketing",
+  "title_ar": "الرد على الاعتراضات",
+  "title_en": "Answering objections",
+  "desc_ar": "كل اعتراض بيمنع الشراء، وإجابته بالمعلومة مش بالمجاملة.",
+  "desc_en": "Each objection that blocks the sale, answered with facts.",
+  "tags_ar": [
+    "اعتراضات",
+    "بيع",
+    "إقناع",
+    "رد"
+  ],
+  "tags_en": [
+    "objections",
+    "sales",
+    "persuasion",
+    "replies"
+  ],
+  "ar": "ببيع [المنتج/الخدمة] بـ[السعر] لـ[العميل].\nالاعتراضات اللي بسمعها: [الصقها].\nاعمل جدول معالجة اعتراضات:\n1. لكل اعتراض: إيه اللي بيقوله العميل بالظبط، وإيه اللي تحته فعلاً (خوف من الفشل؟ ميزانية؟ مقارنة بمنافس؟ ثقة فيك؟).\n2. الإجابة: جملة أولى تعترف بالاعتراض، بعدها معلومة أو دليل يرد عليه، بعدها سؤال يفتح الحوار.\n3. لكل اعتراض: إيه اللي يثبت إننا بنقول الحقيقة (تجربة عميل، رقم، ضمان، عينة).\n4. الاعتراضات اللي مينفعش نرد عليها لأنها صح — قوليها بصراحة.\nالقواعد: بدون «أفهم شعورك» الجاهزة، وبدون ضغط، وبدون تكذيب العميل.\nالإخراج: الجدول + 3 اعتراضات متوقعة مش موجودة في القائمة + نسخة قصيرة تنشرها كبوست أو في الأسئلة الشائعة.",
+  "en": "I sell [PRODUCT / SERVICE] at [PRICE] to [CUSTOMER].\nThe objections I hear: [PASTE THEM].\nBuild an objection-handling table:\n1. For each: exactly what the customer says, and what is really underneath (fear of failing, budget, comparing to a competitor, trusting you).\n2. The answer: a first line that acknowledges it, then a fact or proof that answers it, then a question that opens the conversation.\n3. For each: what proves we are telling the truth (a customer case, a number, a guarantee, a sample).\n4. The objections we should not argue with because they are correct: say so plainly.\nRules: no canned I understand how you feel, no pressure, no telling the customer they are wrong.\nOutput: the table, three likely objections missing from the list, and a short version to publish as a post or in the FAQ."
+},
+{
+  "id": "mkt-referral",
+  "section": "marketing",
+  "title_ar": "برنامج إحالة بسيط",
+  "title_en": "A simple referral program",
+  "desc_ar": "مكافأة للعميل اللي يجيب عميل، بشرط تحمي التكلفة.",
+  "desc_en": "A reward for customers who bring customers, with cost control.",
+  "tags_ar": [
+    "إحالة",
+    "مكافأة",
+    "عملاء",
+    "نمو"
+  ],
+  "tags_en": [
+    "referral",
+    "reward",
+    "customers",
+    "growth"
+  ],
+  "ar": "عندي [المنتج/الخدمة] بسعر [السعر]، وهامش الربح [النسبة]. اعمل برنامج إحالة.\n1. المكافأة: اقترح 3 أشكال (خصم للعميل الجديد / رصيد للعميل القديم / خدمة إضافية) وقولي أنهي واحد أرخص عليّا وأكثر إقناعاً، وأحسب التكلفة الفعلية لكل واحد على هامشي.\n2. الشروط: إمتى تُحسب الإحالة (بعد أول دفع؟ بعد 30 يوم؟)، الحد الأقصى للمكافآت، وما لا يُحسب (إحالات لنفس الشخص، حسابات مكررة).\n3. الرسالة: نص جاهز يبعته العميل لصاحبه (3 أسطر) — بلغة العميل مش لغة الشركة.\n4. الطلب: إمتى وأزاي تطلب الإحالة (بعد نتيجة ناجحة، مش بعد الشراء فوراً).\n5. الصياغة اللي تمنع الاستغلال: مفيش مكافأة على حسابات مكررة أو إلغاء بعد الشراء.\nالإخراج: البرنامج كامل + 3 رسائل (دعوة، تذكير، شكر) + جدول تكلفة المكافآت على السيناريوهات المتوقعة.",
+  "en": "I have [PRODUCT / SERVICE] at [PRICE], with a margin of [PERCENT]. Build a referral program.\n1. The reward: propose three forms (a discount for the new customer, credit for the existing one, an extra service) and say which is cheapest for me and most convincing, with the actual cost to my margin.\n2. The rules: when a referral counts (after first payment? after 30 days?), the cap on rewards, and what does not count (referrals to the same person, duplicate accounts).\n3. The message: a three-line text the customer sends to a friend, in the customer's language not the company's.\n4. The ask: when and how to request a referral (after a good result, not right after purchase).\n5. Wording that prevents abuse: no reward for duplicate accounts or cancellations after purchase.\nOutput: the full program, three messages (invite, reminder, thank you), and a cost table under the expected scenarios."
+},
+{
+  "id": "mkt-local-ads",
+  "section": "marketing",
+  "title_ar": "إعلان لمنطقة صغيرة",
+  "title_en": "An ad for a small area",
+  "desc_ar": "إعلان لمدينة أو حي، بالكلام المحلي والمسافة الحقيقية.",
+  "desc_en": "An ad for a city or neighborhood, with local language and real distance.",
+  "tags_ar": [
+    "إعلان محلي",
+    "جغرافيا",
+    "متجر",
+    "استهداف"
+  ],
+  "tags_en": [
+    "local ads",
+    "geo",
+    "store",
+    "targeting"
+  ],
+  "ar": "عندي [متجر/خدمة] في [المنطقة]، وبخدم [نطاق المسافة: كام كيلو أو دقايق].\nاعمل إعلان محلي:\n1. 3 نسخ إعلانية، كل واحدة بزاوية مختلفة: (قريب منك، بتوفر وقت، بتخدم الحي)، وكل نسخة تذكر علامة جغرافية حقيقية يعرفها السكان.\n2. الاستهداف المقترح: النطاق بالكيلومتر، الفئات العمرية، الاهتمامات، والوقت اللي ينشر فيه (الصبح قبل الشغل / المغرب).\n3. العروض: 2 عروض محلية تفرق عن أي عرض عام (خدمة في نفس اليوم، توصيل مجاني في نطاق معين).\n4. صفحة الوصول: إيه اللي لازم يلاقيه الزائر في أول شاشة (العنوان، ساعات العمل، زر واتساب أو اتصال).\n5. الميزانية: اقترح توزيع مبدئي على 7 أيام، ومؤشر واحد يحكم عليه (تكلفة الطلب / عدد الاتصالات).\nممنوع: ادعاء إننا في مكان مش موجودين فيه، أو مواعيد مش مؤكدة.\nالإخراج: الإعلانات + الاستهداف + نص الوصف والهاتف (اتركه فاضي كـ[رقم]) + خطة الأسبوع الأول.",
+  "en": "I have a [STORE / SERVICE] in [AREA] and serve [RADIUS: km or minutes].\nBuild a local ad:\n1. Three ad versions with different angles (near you, saves you time, serves this neighborhood), each naming a real landmark locals know.\n2. Suggested targeting: radius in km, age ranges, interests, and the best time to run (morning before work, or evening).\n3. Offers: two local offers that differ from a generic one (same-day service, free delivery inside a radius).\n4. The landing page: what a visitor must see in the first screen (address, hours, WhatsApp or call button).\n5. Budget: a starting split over seven days, and one metric to judge it by (cost per order, number of calls).\nForbidden: claiming a location we do not have, or hours we cannot keep.\nOutput: the ads, the targeting, the description and phone placeholder ([PHONE]), and the first-week plan."
+},
+{
+  "id": "mkt-webinar-invite",
+  "section": "marketing",
+  "title_ar": "دعوة لجلسة أو ويبينار",
+  "title_en": "An invite to a session",
+  "desc_ar": "دعوة بتوعد بمكسب محدد في وقت محدد، وبتقلل التسويف.",
+  "desc_en": "An invite promising one specific gain at one specific time.",
+  "tags_ar": [
+    "ويبينار",
+    "دعوة",
+    "تسجيل",
+    "حدث"
+  ],
+  "tags_en": [
+    "webinar",
+    "invite",
+    "registration",
+    "event"
+  ],
+  "ar": "عندي جلسة أونلاين عن [الموضوع] يوم [التاريخ والوقت]، ومدتها [المدة]، لجمهور [الجمهور].\nاكتب دعوة:\n1. العنوان: بيقول النتيجة اللي الحاضر هيخرج بيها، وبيذكر الوقت (زي «45 دقيقة»)، بدون كلام عام.\n2. أول 3 سطور: المشكلة، لمين الجلسة، وإيه اللي هياخده الحاضر.\n3. المحتوى: 3 نقاط هنغطيها بالظبط، وكل نقطة فيها وعد عملي.\n4. «لمين الجلسة» و«مش لمين» — عشان الناس تختار بسرعة.\n5. المعترضات: مش فاضي، مش هقدر أحضر، هل هيتسجل؟ — إجابات قصيرة، وحل لكل واحدة (تسجيل، ملخص، تذكير).\n6. زرار التسجيل بجملة واحدة تقول إيه اللي يحصل بعد الضغط.\nالإخراج: الدعوة كاملة + نسخة رسالة واتساب 3 أسطر + رسالة تذكير قبلها بساعة + نسخة بوست قصيرة.",
+  "en": "I have an online session about [TOPIC] on [DATE AND TIME], lasting [DURATION], for [AUDIENCE].\nWrite the invite:\n1. Title: states the result attendees leave with and names the time (like 45 minutes), with no generic wording.\n2. First three lines: the problem, who it is for, and what they walk away with.\n3. Content: exactly three things we will cover, each with a practical promise.\n4. Who it is for and who it is not for, so people choose fast.\n5. Objections: no time, cannot attend, will it be recorded, with short answers and a fix for each (recording, summary, reminder).\n6. The register button line: one sentence saying what happens after clicking.\nOutput: the full invite, a three-line WhatsApp version, a reminder message for one hour before, and a short post version."
+},
+{
+  "id": "mkt-seo-brief",
+  "section": "marketing",
+  "title_ar": "بريف مقال لكاتب سيو",
+  "title_en": "An SEO brief for a writer",
+  "desc_ar": "بريف فيه الزاوية والهيكل والكلمات المطلوبة، بدون حشو.",
+  "desc_en": "A brief with angle, structure, and target words, without stuffing.",
+  "tags_ar": [
+    "سيو",
+    "بريف",
+    "كاتب",
+    "محتوى"
+  ],
+  "tags_en": [
+    "seo",
+    "brief",
+    "writer",
+    "content"
+  ],
+  "ar": "عايز مقال يستهدف البحث عن [الكلمة/الموضوع]، والجمهور [الجمهور]، وهدفه [تعليم / مقارنة / شراء].\nاكتب بريف كامل لكاتب:\n1. نية البحث: إيه اللي الباحث عايزه بالظبط (يعرف؟ يقارن؟ يشتري؟ يحل مشكلة؟)، وإيه شكل النتيجة المناسبة.\n2. الزاوية: إيه اللي المقال ده هيقوله اللي مش موجود في أول 3 نتائج، وقولي إيه اللي المفروض ميتكررش.\n3. الهيكل: H1 مقترح + 6–8 عناوين فرعية، وكل عنوان تحته الجملة الأساسية.\n4. الكلمات: 5 كلمات أساسية + 10 كلمات مساندة، وأماكنها الطبيعية (عنوان، أول 100 كلمة، عناوين فرعية)، ومن غير أي حشو.\n5. الطول المستهدف وعدد الأمثلة المطلوبة، ومصادر يلزم الرجوع لها.\n6. الـCTA: إيه اللي القارئ يعمله في آخر المقال، وCTA تاني في النص.\nالإخراج: البريف + تشيك ليست للكاتب قبل التسليم + قولي إيه اللي يخلي المقال ده أفضل من الموجود.",
+  "en": "I want an article targeting search for [KEYWORD / TOPIC] for [AUDIENCE], with the goal [TEACH / COMPARE / BUY].\nWrite a full writer brief:\n1. Search intent: what the searcher actually wants (to know, compare, buy, fix something) and what result format fits.\n2. Angle: what this article says that the top three results do not, and what it should avoid repeating.\n3. Structure: a proposed H1 plus six to eight subheads, each with the one claim under it.\n4. Keywords: five primary and ten supporting, with where they sit naturally (title, first 100 words, subheads), with zero stuffing.\n5. Target length, the number of examples required, and sources to consult.\n6. The CTA: what the reader does at the end, plus one mid-article CTA.\nOutput: the brief, a writer's pre-delivery checklist, and what would make this article better than what already ranks."
+},
+{
+  "id": "mkt-ab-test",
+  "section": "marketing",
+  "title_ar": "اختبار A/B محسوب",
+  "title_en": "An A/B test worth running",
+  "desc_ar": "فرضية واحدة، متغير واحد، ورقم يقول إن النتيجة حقيقية.",
+  "desc_en": "One hypothesis, one variable, and a number that means it is real.",
+  "tags_ar": [
+    "اختبار",
+    "تحويل",
+    "قياس",
+    "تحسين"
+  ],
+  "tags_en": [
+    "a/b test",
+    "conversion",
+    "measurement",
+    "optimization"
+  ],
+  "ar": "عندي [صفحة/إعلان/إيميل] معدل التحويل فيه [النسبة]، والزيارات [العدد] في الشهر.\nاعمل خطة اختبار A/B:\n1. الفرضية: جملة واحدة بالشكل ده: «لو غيّرنا [المتغير] لـ[البديل]، هنرفع [المؤشر] لأن [السبب]».\n2. المتغير: حاجة واحدة بس تتغير، والباقي ثابت تماماً.\n3. حجم العينة: احسب تقريباً كام زائر محتاج لكل نسخة عشان النتيجة تبقى موثوقة (بفرض فرق متوقع [النسبة])، وقولي لو عدد الزيارات الحالي مش كفاية.\n4. المدة: كام يوم، وليه، وإيه اللي يوقف الاختبار بدري (خطأ تقني، موسم، حملة تانية بتشتغل في نفس الوقت).\n5. القياس: المؤشر الأساسي، والمؤشرات اللي تراقبها من غير ما تحكم بيها.\n6. القرار: إيه اللي تعمله لو النتيجة +، ولو –، ولو مفيش فرق.\nالإخراج: الخطة + 5 أفكار اختبار مرتبة بالتأثير المتوقع وسهولة التنفيذ + الأخطاء الشائعة اللي تبطل الاختبار.",
+  "en": "I have a [PAGE / AD / EMAIL] converting at [PERCENT], with [NUMBER] visits a month.\nBuild an A/B test plan:\n1. Hypothesis in one sentence: if we change [VARIABLE] to [ALTERNATIVE], [METRIC] will rise because [REASON].\n2. The variable: exactly one thing changes, everything else stays fixed.\n3. Sample size: roughly how many visitors per version are needed for a trustworthy result (assuming a lift of [PERCENT]), and whether the current traffic is enough.\n4. Duration: how many days and why, and what would stop the test early (a technical error, a seasonal shift, another campaign running at the same time).\n5. Measurement: the primary metric, and the metrics to watch without deciding on them.\n6. Decision: what to do if the result is positive, negative, or flat.\nOutput: the plan, five test ideas ranked by expected impact and ease, and the common mistakes that invalidate a test."
+},
+{
+  "id": "mkt-brand-message",
+  "section": "marketing",
+  "title_ar": "رسائل العلامة الأساسية",
+  "title_en": "The core brand message",
+  "desc_ar": "سطر واحد يقول بتعمل إيه ولمين، و3 أدلة تدعمه.",
+  "desc_en": "One line on what you do and for whom, plus three proofs.",
+  "tags_ar": [
+    "براند",
+    "تموضع",
+    "رسالة",
+    "تعريف"
+  ],
+  "tags_en": [
+    "brand",
+    "positioning",
+    "message",
+    "identity"
+  ],
+  "ar": "شغلي: [الوصف]. عميلي: [العميل]. البديل اللي بيستخدمه دلوقتي: [البدائل]. اللي بيميزني: [الميزة الحقيقية].\nاعمل رسائل العلامة:\n1. سطر التعريف: «بنساعد [مين] على [نتيجة] عن طريق [إزاي]، بدل [البديل]». اكتب 5 نسخ، كل واحدة بزاوية مختلفة.\n2. الفرق: 3 حاجات بنعملها مختلفة، وكل واحدة بدليل (مش صفة زي «جودة عالية»).\n3. الأدلة: 3 أنواع دليل عندي (نتيجة، طريقة شغل، شهادة عميل) — وقولي إيه اللي ناقص ولازم أجمعه.\n4. الرسالة القصيرة (10 كلمات) للموقع والبايو، والرسالة المتوسطة (3 جمل) للعرض.\n5. إيه اللي مش بنقوله: الادعاءات اللي مينفعش نستخدمها لأنها مش مثبتة أو مش مميزة.\nالإخراج: السطور الخمسة + الفرق + الأدلة + الرسالتين + قائمة الادعاءات الممنوعة.",
+  "en": "My work: [DESCRIPTION]. My customer: [CUSTOMER]. What they use instead: [ALTERNATIVES]. What sets me apart: [REAL ADVANTAGE].\nBuild the brand message:\n1. Positioning line: we help [WHO] reach [RESULT] by [HOW], instead of [ALTERNATIVE]. Write five versions, each with a different angle.\n2. Difference: three things we do differently, each with proof (not an adjective like high quality).\n3. Proof: the three kinds I have (a result, a way of working, a customer's words), and what is missing that I need to collect.\n4. The short line (ten words) for the site and bio, and the medium one (three sentences) for a pitch.\n5. What we do not say: the claims we must not use because they are unproven or not distinctive.\nOutput: the five lines, the differences, the proof, both messages, and the banned-claims list."
+},
+{
+  "id": "mkt-review-mining",
+  "section": "marketing",
+  "title_ar": "لغة العملاء من التقييمات",
+  "title_en": "Customer language from reviews",
+  "desc_ar": "يطلع الكلمات الحقيقية اللي العملاء بيستخدموها في الإعلانات.",
+  "desc_en": "Pulls the real words customers use and puts them in the ads.",
+  "tags_ar": [
+    "تقييمات",
+    "لغة",
+    "بحث",
+    "كوبي"
+  ],
+  "tags_en": [
+    "reviews",
+    "language",
+    "research",
+    "copywriting"
+  ],
+  "ar": "دي تقييمات ورسائل عملاء حقيقية:\n[الصق 15–30 تقييم].\n1. استخرج الكلمات والعبارات اللي العملاء بيقولوها بنفسهم عن: المشكلة قبل، النتيجة بعد، والمشاعر في النص.\n2. اقسمهم لـ3 مجموعات: كلمات بتتكرر كتير، كلمات قوية بس قليلة، وكلام حلو عام مش مفيد.\n3. اطلع 5 اعتراضات أو مخاوف مذكورة ضمن الكلام (بتظهر في التقييمات السلبية أو النصف).\n4. اكتب 10 جمل تسويقية بكلام العملاء نفسه، كل واحدة تصلح تكون عنوان أو أول سطر إعلان.\n5. قولي أي وعد في التسويق بتاعنا مش مدعوم بكلام العملاء.\nممنوع: تأليف جملة كأنها من عميل، أو استخدام اقتباس من غير إذن لو هينشر باسم صاحبه.\nالإخراج: قائمة العبارات + الجمل التسويقية + الاعتراضات + الفجوة بين كلامنا وكلامهم.",
+  "en": "Here are real reviews and customer messages:\n[PASTE 15–30 REVIEWS].\n1. Extract the words and phrases customers use themselves about: the problem before, the result after, and the feeling in between.\n2. Sort them into three groups: words that repeat a lot, strong but rare words, and generic praise that is useless.\n3. Pull out five objections or worries mentioned inside the text (they usually show up in negative and mixed reviews).\n4. Write ten marketing lines using the customers' own words, each usable as a headline or an ad's first line.\n5. Tell me which promise in our current marketing has no support in what customers say.\nForbidden: inventing a line as if a customer said it, or quoting someone by name without permission.\nOutput: the phrase list, the marketing lines, the objections, and the gap between our words and theirs."
+},
+{
+  "id": "mkt-lead-magnet",
+  "section": "marketing",
+  "title_ar": "هدية تجيب بيانات",
+  "title_en": "A lead magnet worth an email",
+  "desc_ar": "حاجة صغيرة تُسلّم فوراً وتخلي الناس تسجل.",
+  "desc_en": "Something small, delivered instantly, worth signing up for.",
+  "tags_ar": [
+    "عملاء محتملين",
+    "هدية",
+    "تسجيل",
+    "قائمة"
+  ],
+  "tags_en": [
+    "lead magnet",
+    "opt-in",
+    "signup",
+    "list"
+  ],
+  "ar": "ببيع [المنتج/الخدمة] لـ[العميل]، ومشكلته الأساسية [المشكلة].\nاعمل فكرة هدية (lead magnet):\n1. اقترح 4 أفكار، كل واحدة: إيه هي، مين هيريدها فوراً، وكام وقت يحتاج العميل عشان يستفيد منها (لازم أقل من 15 دقيقة).\n2. لكل فكرة: شكل التسليم (PDF / قالب / فيديو 5 دقايق / تشيك ليست) وليه.\n3. اختار الأفضل وقولي ليه هي الأقرب لخدمتي المدفوعة من غير ما تكون بديل عنها.\n4. العنوان: 5 نسخ للعنوان، كل واحدة بتوعد بنتيجة محددة في وقت محدد.\n5. صفحة التسجيل: عنوان، 3 سطور، حقلين بس، وإيه اللي يحصل بعد التسجيل.\n6. رسالة التسليم: إيميل قصير فيه الهدية + الخطوة اللي بعدها.\nالإخراج: الأفكار الأربعة + الاختيار + العنوان + الصفحة + الإيميل + مقياس واحد يحكم على نجاحها في أول 30 يوم.",
+  "en": "I sell [PRODUCT / SERVICE] to [CUSTOMER], whose core problem is [PROBLEM].\nCreate a lead magnet:\n1. Propose four ideas, each with what it is, who wants it right now, and how long the customer needs to benefit from it (under 15 minutes).\n2. For each: the delivery format (PDF / template / five-minute video / checklist) and why.\n3. Pick the best and say why it is closest to my paid offer without replacing it.\n4. The title: five versions, each promising a specific result in a specific time.\n5. The signup page: headline, three lines, two fields only, and what happens after signup.\n6. The delivery email: short, contains the gift, and names the next step.\nOutput: the four ideas, the pick, the title, the page, the email, and one metric to judge it in the first 30 days."
 }
 );

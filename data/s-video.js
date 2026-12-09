@@ -301,5 +301,269 @@ Structure:
 4. One minute: a three-sentence recap and the next step.
 Write it as direct speech to the learner, using "try" and "notice" rather than "the learner should".
 Finally: three comprehension questions and the duration of each section in seconds.`
+},
+{
+  "id": "video-ugc-ad",
+  "section": "video",
+  "title_ar": "سكربت إعلان بأسلوب مستخدم حقيقي",
+  "title_en": "A UGC ad script",
+  "desc_ar": "إعلان 30 ثانية بصوت شخص عادي بيحكي تجربته، مش بصوت معلّق إعلاني.",
+  "desc_en": "A 30-second ad in a normal person's voice, not an announcer's.",
+  "tags_ar": [
+    "UGC",
+    "إعلان",
+    "سكربت",
+    "ريلز"
+  ],
+  "tags_en": [
+    "ugc",
+    "ad",
+    "script",
+    "reels"
+  ],
+  "ar": "اكتب سكربت إعلان 30 ثانية لمنتج [اسم المنتج] بأسلوب محتوى المستخدمين.\nالمتحدث: شخص عادي استخدم المنتج، مش ممثل. النبرة: كلام طبيعي زي ما بيحكي لصاحبه.\nالهيكل:\n- 0–3 ثانية: مشكلة أو موقف يومي محدد، بدون تعريف بالمنتج.\n- 3–10 ثانية: أول تجربة مع المنتج وإيه اللي لاحظه فوراً.\n- 10–20 ثانية: النتيجة بعد [مدة]، بتفصيل واحد ملموس.\n- 20–27 ثانية: اعتراض متوقع والرد عليه في جملة.\n- 27–30 ثانية: دعوة واحدة واضحة للخطوة الجاية.\nالقواعد: كلام منطوق مش مكتوب، جمل قصيرة، بدون مبالغة ولا وعود مطلقة، وبدون كلمات إعلانية زي «الأفضل في السوق».\nالإخراج: السكربت بالعربي، مع نسخة إنجليزية، وعمود جانبي فيه إيه اللي بيتصوّر في كل جزء.",
+  "en": "Write a 30-second ad script for [PRODUCT] in a user-generated style.\nSpeaker: a real person who used the product, not an actor. Tone: how you talk to a friend.\nStructure:\n- 0–3s: a specific everyday problem or moment, without introducing the product.\n- 3–10s: first experience with the product and what they noticed right away.\n- 10–20s: the result after [TIME], with one concrete detail.\n- 20–27s: one expected objection answered in a sentence.\n- 27–30s: one clear call to action.\nRules: spoken language, not written prose; short sentences; no hype and no absolute promises; no ad words like best on the market.\nOutput: the script in Arabic, an English version, and a side column showing what is on screen in each beat."
+},
+{
+  "id": "video-hook-variants",
+  "section": "video",
+  "title_ar": "خمس بدايات لنفس الفيديو",
+  "title_en": "Five openings for one video",
+  "desc_ar": "خمس أول 3 ثواني مختلفة تختبر بيهم أي واحدة بتوقف الناس.",
+  "desc_en": "Five different first three seconds to test which one holds people.",
+  "tags_ar": [
+    "هوك",
+    "بداية",
+    "ريلز",
+    "اختبار"
+  ],
+  "tags_en": [
+    "hook",
+    "opening",
+    "reels",
+    "test"
+  ],
+  "ar": "عندي فيديو عن [الموضوع] والجمهور [الجمهور]. اكتب 5 بدايات مختلفة لأول 3 ثواني.\nكل بداية بأسلوب مختلف:\n1. سؤال مباشر يخص مشكلة الجمهور.\n2. جملة تناقض الشائع («كل الناس بتقول… لكن»).\n3. رقم أو نتيجة محددة في أول جملة.\n4. لقطة بصرية غريبة أو غير متوقعة + جملة قصيرة.\n5. اعتراف شخصي قصير من تجربتك.\nالقواعد: كل بداية 8 كلمات كحد أقصى، بدون مقدمات زي «في الفيديو ده هنتكلم عن»، وكل واحدة لازم تفهم المشاهد إيه اللي هياخده لو كمل.\nالإخراج: جدول فيه البداية + أول لقطة مقترحة + توقع الجمهور المناسب ليه، وفي الآخر قولي أنهي واحدة أقوى وليه.",
+  "en": "I have a video about [TOPIC] for [AUDIENCE]. Write five different openings for the first three seconds.\nEach in a different style:\n1. A direct question about the audience's problem.\n2. A line that contradicts the common belief (everyone says... but).\n3. A specific number or result in the first sentence.\n4. A strange or unexpected visual plus one short line.\n5. A short personal confession from your own experience.\nRules: eight words max each, no throat-clearing like in this video we will talk about, and each must tell the viewer what they get if they stay.\nOutput: a table with the opening, the first shot idea, and who it works best for, then tell me which is strongest and why."
+},
+{
+  "id": "video-broll-list",
+  "section": "video",
+  "title_ar": "قائمة لقطات B-roll لتعليق صوتي",
+  "title_en": "B-roll list for a voiceover",
+  "desc_ar": "لقطات مساندة مربوطة بكل جملة في السكربت، بالثانية.",
+  "desc_en": "Supporting shots tied to each script line, with timings.",
+  "tags_ar": [
+    "B-roll",
+    "مونتاج",
+    "لقطات",
+    "فيديو"
+  ],
+  "tags_en": [
+    "b-roll",
+    "editing",
+    "shots",
+    "video"
+  ],
+  "ar": "ده سكربت تعليق صوتي مدته [المدة]:\n[الصق السكربت].\nاعمل قائمة B-roll كاملة:\n1. اقسم السكربت لجمل، وحدد لكل جملة اللقطة المناسبة (وصف اللقطة في سطر، مش جملة عامة زي «لقطات للمكتب»).\n2. لكل لقطة: النوع (قريبة / واسعة / تفصيل / حركة)، مصدرها (تصوير جديد / أرشيف / موشن جرافيك / شاشة)، ومدة عرض تقريبية بالثواني.\n3. حدد 3 لحظات تحتاج تأكيد بصري (رقم، مقارنة، خطوة) واقترح لها موشن جرافيك بسيط.\n4. اقترح بديل لكل لقطة صعب تصويرها.\nالإخراج: جدول بالوقت، الجملة، اللقطة، النوع، المدة، والبديل.\nفي الآخر: قول إجمالي دقائق التصوير المطلوبة لو هنصور كل حاجة جديدة.",
+  "en": "Here is a [DURATION] voiceover script:\n[PASTE SCRIPT].\nBuild the full B-roll list:\n1. Split the script into sentences and give each one a specific shot (one line describing the shot, not a vague note like office footage).\n2. For each shot: type (close / wide / detail / motion), source (new shoot / archive / motion graphic / screen), and approximate on-screen seconds.\n3. Mark three moments that need visual proof (a number, a comparison, a step) and propose a simple motion graphic for each.\n4. Give a fallback for every shot that is hard to film.\nOutput: a table with time, script line, shot, type, duration, and fallback.\nFinally: estimate total filming time if everything is shot new."
+},
+{
+  "id": "video-srt-clean",
+  "section": "video",
+  "title_ar": "تنضيف وضبط الترجمة",
+  "title_en": "Clean up subtitles",
+  "desc_ar": "يصلّح تقسيم السطور والتوقيت والقراءة السريعة في ملف الترجمة.",
+  "desc_en": "Fixes line breaks, timing, and reading speed in a subtitle file.",
+  "tags_ar": [
+    "ترجمة",
+    "SRT",
+    "توقيت",
+    "مونتاج"
+  ],
+  "tags_en": [
+    "subtitles",
+    "srt",
+    "timing",
+    "editing"
+  ],
+  "ar": "عندي ملف ترجمة/نصوص للفيديو ده:\n[الصق النص أو SRT].\nنضّفه بالمعايير دي:\n1. السطر الواحد 42 حرف كحد أقصى، ومجموع السطرين في الشاشة 84 حرف.\n2. كل ترجمة تقرأ في الوقت المتاح: 15–20 حرف في الثانية للعربي، وكل سطر يفضل على الشاشة 1.2 ثانية على الأقل.\n3. اقسم الجملة عند المعنى، مش في نص الجملة، ومتسيبش كلمة لوحدها في سطر.\n4. شيل الكلام الزايد المنطوق (أه، يعني، خلاص) إلا لو له معنى.\n5. وحّد المصطلحات والأسماء، وضبط الأرقام والوحدات.\nالإخراج: ملف SRT نضيف بنفس التوقيت الأصلي + قائمة بالأسطر اللي عدّلت توقيتها وليه.",
+  "en": "Here is the subtitle file for this video:\n[PASTE TEXT OR SRT].\nClean it to these rules:\n1. One line max 42 characters, and the two lines on screen max 84.\n2. Each subtitle must be readable in the time it is up: 15–20 characters per second for Arabic, and each line stays on screen at least 1.2 seconds.\n3. Break sentences at meaning, not mid-phrase, and never leave a single word alone on a line.\n4. Remove filler speech (uh, like, you know) unless it carries meaning.\n5. Standardize terms and names, and fix numbers and units.\nOutput: the cleaned SRT with the original timing plus a list of the lines whose timing you changed and why."
+},
+{
+  "id": "video-chapters",
+  "section": "video",
+  "title_ar": "فصول ووصف فيديو طويل",
+  "title_en": "Chapters and description for a long video",
+  "desc_ar": "يقسّم فيديو 20 دقيقة لفصول بأسماء تخلّي الناس تلاقي الجزء اللي يهمها.",
+  "desc_en": "Splits a 20-minute video into chapters people can jump to.",
+  "tags_ar": [
+    "يوتيوب",
+    "فصول",
+    "وصف",
+    "بحث"
+  ],
+  "tags_en": [
+    "youtube",
+    "chapters",
+    "description",
+    "search"
+  ],
+  "ar": "ده نص فيديو مدته [المدة] عن [الموضوع]:\n[الصق النص أو الأوتلاين].\nاعمل:\n1. فصول (chapters): من 5 لـ 8 فصول، كل عنوان 5 كلمات كحد أقصى وبيوصف محتوى الفصل نفسه، مع التوقيت التقريبي بالدقيقة والثانية (ابدأ من 00:00).\n2. وصف الفيديو: أول سطرين يحملوا الفايدة الأساسية (لأنهم اللي بيظهروا في البحث)، وبعدهم وصف في 3–5 سطور فيه الكلمات اللي الناس بتدور بيها فعلاً.\n3. عناوين مقترحة: 5 عناوين، كل واحد أقل من 60 حرف، وواحد منهم فيه رقم أو نتيجة محددة.\n4. أهم 10 كلمات مفتاحية للفيديو مرتبة بالأهمية.\nممنوع: حشو كلمات مفتاحية في الوصف، وعناوين على شكل كليك بيت.",
+  "en": "Here is the text of a [DURATION] video about [TOPIC]:\n[PASTE TRANSCRIPT OR OUTLINE].\nProduce:\n1. Chapters: five to eight, each title five words max describing that chapter's content, with approximate timestamps (start at 00:00).\n2. Video description: the first two lines carry the core benefit (they show in search), then a 3–5 line description using the words people actually search.\n3. Title options: five titles, each under 60 characters, one of them containing a specific number or result.\n4. The ten most important keywords, ordered by importance.\nForbidden: keyword stuffing in the description, and clickbait-style titles."
+},
+{
+  "id": "video-thumbnail",
+  "section": "video",
+  "title_ar": "صورة مصغرة ونصها",
+  "title_en": "Thumbnail concept and text",
+  "desc_ar": "فكرة صورة مصغرة واضحة على حجم صغير، ونص لا يزيد عن 3 كلمات.",
+  "desc_en": "A thumbnail that still reads tiny, with three words or fewer.",
+  "tags_ar": [
+    "صورة مصغرة",
+    "يوتيوب",
+    "تصميم",
+    "كليك"
+  ],
+  "tags_en": [
+    "thumbnail",
+    "youtube",
+    "design",
+    "ctr"
+  ],
+  "ar": "الفيديو عن [الموضوع] والجمهور [الجمهور]. صمّم فكرة الصورة المصغرة.\n1. الفكرة البصرية: عنصر أساسي واحد بس (وش بتعبير واضح / منتج / مقارنة قبل وبعد / لقطة مكان)، وقولي إيه اللي في النص بالظبط.\n2. النص: 3 كلمات كحد أقصى، مقروء على حجم 168×94 بكسل، ومش مكرر لعنوان الفيديو حرفياً.\n3. التباين: خلفية بسيطة وعنصر أساسي بيلفت النظر، وحدود واضحة بين العنصر والخلفية.\n4. متجنبش: وش مصطنع متعجب، أسهم حمرا، نصوص صغيرة، أكتر من عنصرين.\nالإخراج: 3 أفكار مختلفة، لكل واحدة: وصف العنصر، النص، الألوان، وسبب إنها هتشتغل مع الجمهور ده.\nفي الآخر: قولي أنهي فكرة أقوى، وإيه اللي هيتحسّن لو جرّبنا نسخة تانية.",
+  "en": "The video is about [TOPIC] for [AUDIENCE]. Design a thumbnail concept.\n1. Visual idea: one main element only (a face with a clear expression / a product / a before-and-after / a location shot), and say exactly what is in it.\n2. Text: three words max, readable at 168x94 px, and not a copy of the video title.\n3. Contrast: a simple background with one element that pulls the eye, and a clear edge between the element and the background.\n4. Avoid: fake shocked faces, red arrows, tiny text, more than two elements.\nOutput: three different ideas, each with the visual described, the text, the colors, and why it would work for this audience.\nFinally: say which is strongest, and what a second variant should change."
+},
+{
+  "id": "video-storyboard",
+  "section": "video",
+  "title_ar": "ستوري بورد مشهد",
+  "title_en": "Storyboard one scene",
+  "desc_ar": "يقسّم مشهد لمربعات مع زاوية الكاميرا والمدة والحركة.",
+  "desc_en": "Breaks a scene into frames with camera angle, duration, and movement.",
+  "tags_ar": [
+    "ستوري بورد",
+    "مشهد",
+    "كاميرا",
+    "إخراج"
+  ],
+  "tags_en": [
+    "storyboard",
+    "scene",
+    "camera",
+    "direction"
+  ],
+  "ar": "حوّل المشهد ده لستوري بورد: [وصف المشهد أو السكربت]، والمدة الكلية [الثواني] ثانية.\nلكل مربع:\n- رقم المربع والتوقيت (من – إلى).\n- حجم اللقطة (واسعة / متوسطة / قريبة / تفصيل) وزاوية الكاميرا وارتفاعها.\n- حركة الكاميرا (ثابتة / بان / تتبع / زوم) وحركة الممثل أو العنصر.\n- الإضاءة والاتجاه، واللي في الخلفية.\n- الصوت المصاحب (حوار / مؤثر / موسيقى / سكوت).\nالقواعد: 8 مربعات كحد أقصى للمشهد، وكل قطع له سبب (معلومة جديدة، تغيير إيقاع، رد فعل)، ومفيش لقطتين متتاليتين بنفس الحجم من غير داعي.\nالإخراج: جدول الستوري بورد + قائمة بالحاجات اللي محتاجة تجهيز قبل التصوير (ديكور، إضاءة، ممثلين).",
+  "en": "Turn this scene into a storyboard: [SCENE DESCRIPTION OR SCRIPT], total duration [SECONDS] seconds.\nFor each frame:\n- Frame number and timing (from – to).\n- Shot size (wide / medium / close / detail), camera angle and height.\n- Camera movement (static / pan / tracking / zoom) and subject movement.\n- Lighting and direction, and what is in the background.\n- Sound: dialogue / effect / music / silence.\nRules: eight frames max per scene, every cut has a reason (new information, rhythm change, reaction), and no two consecutive frames at the same size without cause.\nOutput: the storyboard table plus a prep list of what to arrange before the shoot (set, light, people)."
+},
+{
+  "id": "video-webinar-script",
+  "section": "video",
+  "title_ar": "سكربت جلسة مباشرة أو ويبينار",
+  "title_en": "Webinar or live session script",
+  "desc_ar": "خطة 45 دقيقة فيها مقدمة بتشد، محتوى، ووقت للأسئلة.",
+  "desc_en": "A 45-minute plan with a hook, real content, and room for questions.",
+  "tags_ar": [
+    "ويبينار",
+    "بث",
+    "تدريب",
+    "سكربت"
+  ],
+  "tags_en": [
+    "webinar",
+    "live",
+    "training",
+    "script"
+  ],
+  "ar": "اكتب سكربت جلسة مباشرة مدتها [المدة] عن [الموضوع] لجمهور [الجمهور]، والهدف [الهدف: تسجيل / بيع / تعليم].\nالتقسيم:\n- أول 5 دقايق: وعد واضح بالمكسب، تعريف سريع بنفسك، وقاعدة الجلسة (هنسجل / هنسأل في الآخر).\n- 5–10 دقايق: المشكلة بإحساسها الحقيقي، وليه الحلول الشائعة مش كفاية.\n- 10–30: المحتوى في 3 نقاط، كل نقطة فيها مثال واحد وخطوة يعملها الحاضر حالاً.\n- 30–35: اعتراضات شائعة والرد عليها.\n- 35–40: الخطوة الجاية بوضوح.\n- 40–45: أسئلة.\nالقواعد: جمل قصيرة، سؤال للحاضر كل 5 دقايق، وعلامة [تفاعل] في الأماكن اللي تسأل فيها الشات.\nالإخراج: السكربت + 5 أسئلة متوقعة بإجاباتها + نقاط التوقف اللي تراجع فيها الوقت.",
+  "en": "Write a [DURATION] live session script about [TOPIC] for [AUDIENCE], with the goal [register / sell / teach].\nStructure:\n- First 5 minutes: a clear promise of what they gain, a quick intro, and the house rules (recording, when questions happen).\n- 5–10: the problem as it really feels, and why the common fixes fall short.\n- 10–30: the content in three points, each with one example and one step they can do right now.\n- 30–35: common objections and answers.\n- 35–40: the next step, stated plainly.\n- 40–45: questions.\nRules: short sentences, a question to the audience every five minutes, and an [INTERACT] marker where I ask the chat something.\nOutput: the script, five likely questions with answers, and the checkpoints where I check the clock."
+},
+{
+  "id": "video-explainer",
+  "section": "video",
+  "title_ar": "فيديو شرح في 90 ثانية",
+  "title_en": "A 90-second explainer",
+  "desc_ar": "شرح خدمة أو فكرة صعبة بلغة بسيطة من غير مصطلحات.",
+  "desc_en": "Explains a service or a hard idea in plain words, no jargon.",
+  "tags_ar": [
+    "شرح",
+    "منتج",
+    "سكربت",
+    "موشن"
+  ],
+  "tags_en": [
+    "explainer",
+    "product",
+    "script",
+    "motion"
+  ],
+  "ar": "اكتب سكربت فيديو شرح مدته 90 ثانية لـ [المنتج / الخدمة / الفكرة]، والجمهور [الجمهور] ومعرفته بالموضوع [مبتدئ / متوسط].\n1. 0–10: المشكلة بكلام الجمهور نفسه، من غير مصطلح واحد.\n2. 10–25: ليه الحلول الحالية بتتعب الناس.\n3. 25–60: الحل في 3 خطوات: إيه هو، إزاي بيشتغل، وإيه اللي بيتغير بعده.\n4. 60–75: مثال واحد محدد بشخص ونتيجة.\n5. 75–90: جملة واحدة تلخّص القيمة + دعوة.\nالقواعد: كل مصطلح تقني يتقال لازم يتشرح في نفس الجملة أو يتشال، 140 كلمة كحد أقصى، وكل جملة تصلح تتحوّل لرسمة واحدة.\nالإخراج: السكربت + وصف كل مشهد بصري جنبه + نسخة مختصرة 30 ثانية.",
+  "en": "Write a 90-second explainer script for [PRODUCT / SERVICE / IDEA], for [AUDIENCE] with [BEGINNER / INTERMEDIATE] knowledge.\n1. 0–10: the problem in the audience's own words, with zero jargon.\n2. 10–25: why current fixes tire people out.\n3. 25–60: the solution in three steps: what it is, how it works, what changes after.\n4. 60–75: one specific example with a person and a result.\n5. 75–90: one line that sums up the value, then the call to action.\nRules: any technical term must be explained in the same sentence or cut; 140 words max; every line must be drawable as one visual.\nOutput: the script with a visual description beside each line, plus a 30-second cut-down."
+},
+{
+  "id": "video-edit-plan",
+  "section": "video",
+  "title_ar": "خطة مونتاج لريل سريع",
+  "title_en": "An edit plan for a fast short",
+  "desc_ar": "إيقاع القطع والنصوص على الشاشة والموسيقى قبل ما تفتح برنامج المونتاج.",
+  "desc_en": "Cut rhythm, on-screen text, and music before you open the editor.",
+  "tags_ar": [
+    "مونتاج",
+    "ريلز",
+    "إيقاع",
+    "نص على الشاشة"
+  ],
+  "tags_en": [
+    "editing",
+    "reels",
+    "pacing",
+    "on-screen text"
+  ],
+  "ar": "عندي [المدة] ثانية مواد خام لفيديو قصير عن [الموضوع]. اعمل خطة مونتاج كاملة.\n1. الإيقاع: كل كام ثانية قطع، وأنهي أجزاء تسيبها أطول (لحظة مهمة) وأنهي أجزاء تقطعها أسرع.\n2. النص على الشاشة: كل جملة تظهر امتى وتختفي امتى، مكانها، وحجمها، وقولي أنهي جمل تتقال صوت وأنهي تبقى نص بس.\n3. الصوت: الموسيقى (نوع وإيقاع)، اللحظات اللي تسكت فيها الموسيقى، والمؤثرات الصوتية في أنهي لقطة.\n4. أول 3 ثواني: خطة مخصوصة عشان المشاهد يفضل.\n5. آخر 5 ثواني: خاتمة ودعوة.\nالإخراج: جدول زمني بالثواني + قائمة باللقطات اللي ناقصة لو محتاجة تصوير إضافي + نسخة 15 ثانية مختصرة.",
+  "en": "I have [SECONDS] seconds of raw footage for a short about [TOPIC]. Build the full edit plan.\n1. Rhythm: a cut every how many seconds, which parts stay longer (the key moment), which get cut faster.\n2. On-screen text: when each line appears and disappears, where it sits, its size, and which lines are spoken versus text only.\n3. Sound: the music (type and tempo), the moments the music drops out, and which shot gets a sound effect.\n4. First three seconds: a dedicated plan so the viewer stays.\n5. Last five seconds: ending and call to action.\nOutput: a timeline table in seconds, a list of any shots still missing, and a 15-second cut-down."
+},
+{
+  "id": "video-brand-intro",
+  "section": "video",
+  "title_ar": "فيديو تعريفي بالشركة في 45 ثانية",
+  "title_en": "A 45-second company intro",
+  "desc_ar": "مين إحنا، بنعمل إيه، ولمين، من غير كلام مؤسسي.",
+  "desc_en": "Who we are, what we do, for whom, without corporate talk.",
+  "tags_ar": [
+    "تعريفي",
+    "شركة",
+    "براند",
+    "فيديو"
+  ],
+  "tags_en": [
+    "intro",
+    "company",
+    "brand",
+    "video"
+  ],
+  "ar": "اكتب سكربت فيديو تعريفي 45 ثانية لـ [الشركة / المشروع]، اللي بيعمله [الوصف في سطر]، وبيخدم [العميل].\nالتقسيم:\n- 0–8: جملة واحدة تقول إحنا بنحل إيه، بلغة العميل.\n- 8–20: إزاي بنشتغل (3 خطوات أو 3 أركان) بسرعة.\n- 20–32: دليل واحد (رقم، عميل، مشروع، أو قبل وبعد).\n- 32–40: الناس أو المكان أو الطريقة اللي بتخلي الشغل مختلف.\n- 40–45: دعوة واحدة.\nالقواعد: بدون «نسعى» و«رواد» و«حلول مبتكرة» و«نحن نؤمن»، وبدون قراءة بيانات الشركة، والنبرة زي شخص بيثق في اللي بيقوله.\nالإخراج: السكربت بالعربي والإنجليزي + وصف اللقطات المقترحة لكل جزء + نسخة نصية تتحط على الموقع.",
+  "en": "Write a 45-second intro video script for [COMPANY / PROJECT], which does [ONE-LINE DESCRIPTION] for [CUSTOMER].\nStructure:\n- 0–8: one sentence saying what we fix, in the customer's language.\n- 8–20: how we work, three steps or three pillars, fast.\n- 20–32: one piece of proof (a number, a client, a project, or a before and after).\n- 32–40: the people, place, or method that makes the work different.\n- 40–45: one call to action.\nRules: no strive, leading, innovative solutions, or we believe; no reading out company facts; the tone of someone confident in what they say.\nOutput: the script in Arabic and English, suggested shots for each beat, and a text version for the website."
+},
+{
+  "id": "video-dub-adapt",
+  "section": "video",
+  "title_ar": "تكييف سكربت للدبلجة بلغة تانية",
+  "title_en": "Adapt a script for dubbing",
+  "desc_ar": "يترجم ويظبط طول الجمل عشان تمشي مع حركة البق والتوقيت.",
+  "desc_en": "Translates and reshapes lines to fit the mouth and the timing.",
+  "tags_ar": [
+    "دبلجة",
+    "ترجمة",
+    "توقيت",
+    "سكربت"
+  ],
+  "tags_en": [
+    "dubbing",
+    "translation",
+    "timing",
+    "script"
+  ],
+  "ar": "عندي سكربت فيديو بالإنجليزي وعايز نسخة عربية تتقال بالدبلجة على نفس المونتاج.\nالسكربت:\n[الصق السكربت بالتوقيت لكل جملة].\nالمطلوب:\n1. ترجمة كل جملة بحيث تتقال في نفس المدة الزمنية (± 0.3 ثانية)، ولو مش ممكن قصّر أو غيّر الصياغة.\n2. خلي حركة الشفايف في الاعتبار: الجمل اللي فيها كلمات طويلة أو حروف شفوية (ب، م، ف) حاول تقرّب منها في نفس اللحظة.\n3. الأسماء والمنتجات والأرقام: سيبها زي ما هي أو استخدم الشكل الشائع في العربي.\n4. الجمل المضحكة أو الأمثال: ابحث عن مقابل عربي بنفس الوظيفة، ومتترجمهاش حرفياً.\nالإخراج: جدول فيه التوقيت، النص الأصلي، النص العربي، والمدة المتوقعة للنطق، + ملاحظات للممثل الصوتي (نبرة، سرعة، تأكيد).",
+  "en": "I have an English video script and need an Arabic version recorded as a dub over the same edit.\nScript:\n[PASTE SCRIPT WITH PER-LINE TIMINGS].\nWhat I need:\n1. Translate each line so it can be said in the same duration (plus or minus 0.3 seconds); if impossible, shorten or rephrase.\n2. Respect lip movement: for lines with long words or labial sounds (b, m, f), try to place them at the same moment.\n3. Names, products, and numbers: keep them as they are, or use the common Arabic form.\n4. Jokes and idioms: find an Arabic equivalent with the same function instead of translating literally.\nOutput: a table with timing, original line, Arabic line, and expected speaking duration, plus notes for the voice actor (tone, pace, emphasis)."
 }
 );
