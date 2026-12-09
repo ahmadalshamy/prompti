@@ -931,3 +931,95 @@ Also: write three alternative headlines for the news, and a 50-word version for 
 Forbidden: exaggeration, numbers without a source, or sending the same text to every outlet with no tailoring.`
 }
 );
+
+/* دفعة تالتة: 4 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "mkt-subject-lines",
+  "section": "marketing",
+  "title_ar": "اختبار عناوين إيميل",
+  "title_en": "Testing email subject lines",
+  "desc_ar": "6 عناوين بزوايا مختلفة عشان تختبر أيهم يفتح أكتر.",
+  "desc_en": "Six subject lines from different angles to test which opens best.",
+  "tags_ar": [
+    "إيميل",
+    "عناوين",
+    "اختبار",
+    "تسويق"
+  ],
+  "tags_en": [
+    "email",
+    "subject",
+    "testing",
+    "marketing"
+  ],
+  "ar": "عايز عناوين لإيميل عن [الموضوع] لجمهور [الوصف].\nاكتب 6 عناوين:\n1. فايدة مباشرة.\n2. سؤال.\n3. رقم محدد.\n4. تحذير من خسارة.\n5. فضول بدون كذب.\n6. شخصي قصير.\nلكل عنوان: عدد الحروف، وإيه اللي بيتحسن فيه.\nوقوللي إزاي أختبرهم (حجم عينة، مدة، مقياس).\nممنوع: كلمات سبام، أو وعود مبالغ فيها، أو حروف كابس كتير.",
+  "en": "I need subject lines for an email about [TOPIC] to [AUDIENCE].\nWrite six:\n1. Direct benefit.\n2. A question.\n3. A specific number.\n4. A loss warning.\n5. Curiosity without a lie.\n6. Short and personal.\nFor each: character count and what it does well.\nThen: how to test them (sample size, duration, metric).\nForbidden: spam words, exaggerated promises, or heavy caps."
+},
+{
+  "id": "mkt-partner-list",
+  "section": "marketing",
+  "title_ar": "قائمة شركاء محتملين",
+  "title_en": "A potential partner list",
+  "desc_ar": "بدون بحث عشوائي: معايير اختيار الشريك وقائمة أسئلة التعارف.",
+  "desc_en": "Partner criteria and first-contact questions instead of random searching.",
+  "tags_ar": [
+    "شراكات",
+    "توزيع",
+    "تسويق",
+    "نمو"
+  ],
+  "tags_en": [
+    "partners",
+    "distribution",
+    "marketing",
+    "growth"
+  ],
+  "ar": "عايز شركاء يوزّعوا [المنتج] لجمهور [الوصف].\nاعملي:\n1. 4 أنواع شركاء مناسبين وسبب الملاءمة.\n2. معايير تصفية (حجم جمهور، توافق، تكرار، سمعة).\n3. 10 أسئلة أبحث بيها على لينكدإن/جوجل.\n4. رسالة أولى قصيرة (4 سطور) تفتح باب.\n5. إيه اللي أعرضه مقابل التعاون.\n6. علامات إن الشريك مش مناسب.\nممنوع: أسماء شركات مش متأكد إنها موجودة.",
+  "en": "I want partners who can distribute [PRODUCT] to [AUDIENCE].\nGive me:\n1. Four partner types that fit, and why.\n2. Screening criteria (audience size, fit, overlap, reputation).\n3. Ten search queries for LinkedIn or Google.\n4. A four-line first message that opens a door.\n5. What I offer in return.\n6. Signs a partner isn't a fit.\nForbidden: naming companies you aren't sure exist."
+},
+{
+  "id": "mkt-pricing-tiers",
+  "section": "marketing",
+  "title_ar": "تسعير بثلاث باقات",
+  "title_en": "Pricing in three tiers",
+  "desc_ar": "تقسيم الخدمة لثلاث باقات بفرق واضح، واسم لكل باقة.",
+  "desc_en": "Splits a service into three tiers with clear differences and names.",
+  "tags_ar": [
+    "تسعير",
+    "باقات",
+    "خدمات",
+    "أسعار"
+  ],
+  "tags_en": [
+    "pricing",
+    "tiers",
+    "services",
+    "price"
+  ],
+  "ar": "عايز أسعّر [الخدمة] في 3 باقات.\nاعملي:\n1. اسم لكل باقة يعبّر عن المستوى.\n2. إيه اللي في كل باقة، وإيه اللي بيتغير بينهم.\n3. الباقة الوسطى تكون الأوضح قيمة.\n4. إيه اللي مايتحطش في أي باقة (يخلي العميل يسأل).\n5. منطق السعر: نسبة الفرق بين الباقات.\n6. 3 اعتراضات على السعر وردود عليها.\nممنوع: أرقام نهائية بدون ما أقولك التكلفة والجمهور.",
+  "en": "I want to price [SERVICE] in three tiers.\nGive me:\n1. A name per tier that signals its level.\n2. What each tier includes and what changes between them.\n3. Make the middle tier the clearest value.\n4. What stays out of every tier (so clients ask).\n5. Pricing logic: the ratio between tiers.\n6. Three price objections with answers.\nForbidden: final numbers before I give you cost and audience."
+},
+{
+  "id": "mkt-landing-sections",
+  "section": "marketing",
+  "title_ar": "ترتيب أقسام صفحة هبوط",
+  "title_en": "Ordering landing page sections",
+  "desc_ar": "ترتيب الأقسام اللي بيقلل التشتت ويزود التحويل.",
+  "desc_en": "Section order that reduces distraction and lifts conversion.",
+  "tags_ar": [
+    "صفحة هبوط",
+    "تحويل",
+    "ترتيب",
+    "تسويق"
+  ],
+  "tags_en": [
+    "landing page",
+    "conversion",
+    "structure",
+    "marketing"
+  ],
+  "ar": "عايز صفحة هبوط لـ[المنتج] والجمهور [الوصف] والهدف [تسجيل/شراء].\nرتّب الأقسام:\n1. أول شاشة: وعد + دليل + زر.\n2. الأقسام اللي بعدها بالترتيب وسبب كل قسم.\n3. فين أحط الأسعار، والأسئلة الشائعة، والآراء.\n4. إيه اللي أشيله تمامًا.\n5. نسخة نصية قصيرة لكل قسم (3 سطور).\n6. 3 أخطاء بتقلل التحويل في النوع ده من الصفحات.\nممنوع: أقسام بدون سبب، أو نص طويل في أول شاشة.",
+  "en": "I need a landing page for [PRODUCT], audience [DESCRIPTION], goal [SIGNUP / PURCHASE].\nOrder the sections:\n1. First screen: promise, proof, button.\n2. The sections after it in order, with the reason for each.\n3. Where pricing, FAQ and testimonials go.\n4. What to remove entirely.\n5. Short copy for each section (three lines).\n6. Three conversion mistakes common to this page type.\nForbidden: sections with no reason, or long copy above the fold."
+}
+);

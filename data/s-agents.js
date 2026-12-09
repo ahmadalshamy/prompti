@@ -807,3 +807,95 @@ Write a context policy:
 Forbidden: summaries that lose user decisions, or memory that keeps everything uselessly.`
 }
 );
+
+/* دفعة تالتة: 4 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "agents-output-parse",
+  "section": "agents",
+  "title_ar": "تحليل مخرجات الأدوات",
+  "title_en": "Parsing tool output",
+  "desc_ar": "تعليمات وكيل تتعامل مع أي شكل رد من أداة بدون تعطّل.",
+  "desc_en": "Agent instructions that handle any tool response shape without stalling.",
+  "tags_ar": [
+    "وكيل",
+    "أدوات",
+    "أخطاء",
+    "تعليمات"
+  ],
+  "tags_en": [
+    "agent",
+    "tools",
+    "errors",
+    "instructions"
+  ],
+  "ar": "عايز وكيل يتعامل مع مخرجات أدوات ممكن تيجي ناقصة أو غريبة.\nاكتب قسم التعليمات:\n1. إيه اللي يعتبره نتيجة ناجحة.\n2. إزاي يقرأ النتيجة جزئية لو الأداة رجعت خطأ.\n3. إمتى يعيد المحاولة، وكم مرة، وبأي تعديل.\n4. إمتى يوقف ويبلغ المستخدم.\n5. إيه اللي مايفترضهوش أبدًا لو الحقل ناقص.\n6. شكل تقرير الفشل (إيه اللي جرّبه، والخطأ، والبديل).\nممنوع: تخمين قيمة مكان الحقل الناقص.",
+  "en": "I want an agent that handles tool output that may arrive partial or malformed.\nWrite that instruction block:\n1. What counts as a successful result.\n2. How to read partial results when the tool errors.\n3. When to retry, how many times, and with what change.\n4. When to stop and tell the user.\n5. What it must never assume when a field is missing.\n6. The shape of a failure report (what it tried, the error, the alternative).\nForbidden: inventing a value for a missing field."
+},
+{
+  "id": "agents-conversation-flow",
+  "section": "agents",
+  "title_ar": "تصميم تدفق محادثة",
+  "title_en": "Designing a conversation flow",
+  "desc_ar": "مسار محادثة واضح: خطوات، أسئلة، ومتى يحوّل لإنسان.",
+  "desc_en": "A clear conversation path: steps, questions, and when to hand off.",
+  "tags_ar": [
+    "محادثة",
+    "وكيل",
+    "تصميم",
+    "تجربة"
+  ],
+  "tags_en": [
+    "conversation",
+    "agent",
+    "design",
+    "ux"
+  ],
+  "ar": "عايز أصمم تدفق محادثة لوكيل بيساعد في [المهمة].\nصمّم:\n1. الهدف الواحد للتدفق.\n2. الخطوات بالترتيب، وكل خطوة: إيه اللي بيقوله، وإيه اللي محتاج يعرفه.\n3. الأسئلة الضرورية بس (أقصى 5).\n4. إزاي يتعامل مع ردود قصيرة أو مبهمة.\n5. إمتى يحوّل لإنسان وإزاي.\n6. إزاي ينهي المحادثة (تأكيد + خطوة تالية).\n7. 5 حالات حافة وردودها.\nممنوع: سؤال عن حاجة مش هتستخدمها.",
+  "en": "I'm designing a conversation flow for an agent that helps with [TASK].\nDesign:\n1. The single goal of the flow.\n2. The steps in order; each step: what it says and what it needs to learn.\n3. Only the necessary questions (five max).\n4. How it handles short or vague replies.\n5. When to hand off to a human, and how.\n6. How it ends (confirmation plus next step).\n7. Five edge cases and their replies.\nForbidden: asking for something you won't use."
+},
+{
+  "id": "agents-eval-set",
+  "section": "agents",
+  "title_ar": "بناء مجموعة اختبار للوكيل",
+  "title_en": "Building an agent test set",
+  "desc_ar": "حالات اختبار حقيقية تقيس جودة الوكيل قبل الإطلاق.",
+  "desc_en": "Real test cases that measure agent quality before launch.",
+  "tags_ar": [
+    "اختبار",
+    "وكيل",
+    "جودة",
+    "تقييم"
+  ],
+  "tags_en": [
+    "testing",
+    "agent",
+    "quality",
+    "eval"
+  ],
+  "ar": "عايز أختبر وكيل بيعمل [المهمة] قبل الإطلاق.\nاعملي مجموعة اختبار:\n1. 15 حالة: 8 عادية، 4 صعبة، 3 خبيثة (محاولة إخراج عن المهمة).\n2. لكل حالة: المدخل، المتوقع، ومعيار النجاح.\n3. إيه اللي يعتبر فشل خطير مقابل فشل مقبول.\n4. إزاي أسجل النتائج بشكل يبان فيه التحسن.\n5. 5 مقاييس أساسية.\n6. متى أعيد الاختبار بعد أي تعديل.\nممنوع: حالات سهلة كلها، أو معايير حكم شخصية.",
+  "en": "I want to test an agent that does [TASK] before launch.\nBuild a test set:\n1. Fifteen cases: eight normal, four hard, three adversarial (trying to pull it off task).\n2. Per case: the input, the expectation, and the pass criterion.\n3. What counts as a serious failure versus an acceptable one.\n4. How to log results so improvement is visible.\n5. Five core metrics.\n6. When to rerun the tests after a change.\nForbidden: all-easy cases, or subjective pass criteria."
+},
+{
+  "id": "agents-instructions-version",
+  "section": "agents",
+  "title_ar": "نسخ وتعليمات الوكيل",
+  "title_en": "Versioning agent instructions",
+  "desc_ar": "إدارة نسخ التعليمات بتغييرات موثقة ورجوع سهل.",
+  "desc_en": "Managing instruction versions with logged changes and easy rollback.",
+  "tags_ar": [
+    "نسخ",
+    "تعليمات",
+    "وكيل",
+    "إدارة"
+  ],
+  "tags_en": [
+    "versioning",
+    "instructions",
+    "agent",
+    "management"
+  ],
+  "ar": "عايز أنظم نسخ تعليمات وكيل شغال.\nاعملي:\n1. إيه اللي يتسجل مع كل نسخة (تاريخ، تغيير، سبب، نتيجة اختبار).\n2. صياغة التغيير بحيث يبان أثره.\n3. إزاي أختبر نسخة جديدة قبل ما أبدلها.\n4. خطة رجوع سريعة لو الجودة نزلت.\n5. إيه اللي مايتغيرش أبدًا في نسخة تجريبية (حدود الصلاحيات، الأمان).\n6. قالب سجل تغييرات.\nممنوع: تعديل مباشر على النسخة الشغالة بدون نسخة احتياطية.",
+  "en": "I want to version the instructions of a live agent.\nGive me:\n1. What gets recorded with each version (date, change, reason, test result).\n2. How to phrase a change so its effect is visible.\n3. How to test a new version before switching.\n4. A fast rollback plan if quality drops.\n5. What must never change in an experimental version (permission limits, safety).\n6. A changelog template.\nForbidden: editing the live version with no backup."
+}
+);

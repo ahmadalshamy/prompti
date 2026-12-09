@@ -887,3 +887,95 @@ Also: write ready replies to the three worst likely comments (negative or baitin
 Forbidden: deleting facts, defensive replies, or anything that belittles the commenter.`
 }
 );
+
+/* دفعة تالتة: 4 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "social-reply-bank",
+  "section": "social",
+  "title_ar": "بنك ردود جاهزة",
+  "title_en": "A bank of ready replies",
+  "desc_ar": "ردود سريعة على التعليقات والرسائل المتكررة بنبرة واحدة.",
+  "desc_en": "Fast replies to repeated comments and DMs in one voice.",
+  "tags_ar": [
+    "ردود",
+    "تعليقات",
+    "خدمة",
+    "سوشيال"
+  ],
+  "tags_en": [
+    "replies",
+    "comments",
+    "service",
+    "social"
+  ],
+  "ar": "اعملي بنك ردود لحساب [المجال].\nجهّزي ردود على:\n1. سؤال السعر (3 صيغ).\n2. سؤال التوفر.\n3. تعليق مدح (بدون «شكرًا» بس).\n4. سؤال فني متكرر.\n5. تعليق سلبي مؤدب.\n6. تعليق استفزازي.\n7. رسالة خاص تسأل عن خدمة.\nكل رد: 2-3 سطور، بنبرة [النبرة]، وبدون رموز زيادة.\nوفي الآخر: قاعدة متى ما نردش خالص.",
+  "en": "Build a reply bank for a [FIELD] account.\nCover:\n1. Price questions (three versions).\n2. Availability questions.\n3. Praise (not just \"thanks\").\n4. A repeated technical question.\n5. A polite negative comment.\n6. A baiting comment.\n7. A DM asking about the service.\nEach reply: two or three lines, in a [TONE] voice, without emoji clutter.\nFinally: a rule for when not to reply at all."
+},
+{
+  "id": "social-post-checklist",
+  "section": "social",
+  "title_ar": "قائمة تحقق قبل النشر",
+  "title_en": "A pre-publish checklist",
+  "desc_ar": "7 أسئلة سريعة قبل ما تضغط نشر، تمنع أخطاء تافهة.",
+  "desc_en": "Seven quick questions before you hit publish that prevent small mistakes.",
+  "tags_ar": [
+    "نشر",
+    "تحقق",
+    "جودة",
+    "سوشيال"
+  ],
+  "tags_en": [
+    "publishing",
+    "checklist",
+    "quality",
+    "social"
+  ],
+  "ar": "اعملي قائمة تحقق قبل نشر أي بوست على [المنصة].\n7 أسئلة بالترتيب:\n1. أول سطر لوحده يوقف السكرول؟\n2. فيه فكرة واحدة بس؟\n3. الصورة/الفيديو مقاسها صح وواضح على الموبايل؟\n4. النص على الصورة مقروء لو الصورة صغيرة؟\n5. اللينك شغال؟\n6. الدعوة واحدة وواضحة؟\n7. مفيش خطأ إملائي ولا رقم غلط؟\nولكل سؤال: إزاي أتأكد منه في 10 ثواني.",
+  "en": "Give me a pre-publish checklist for any post on [PLATFORM].\nSeven questions in order:\n1. Does the first line stop the scroll on its own?\n2. Is there only one idea?\n3. Is the image or video the right size and clear on mobile?\n4. Is the text on the image readable at small size?\n5. Does the link work?\n6. Is there one clear ask?\n7. Any typos or wrong numbers?\nFor each: how to verify it in ten seconds."
+},
+{
+  "id": "social-live-plan",
+  "section": "social",
+  "title_ar": "خطة بث مباشر",
+  "title_en": "A livestream plan",
+  "desc_ar": "خطة بث من 30 دقيقة: قبل، أثناء، وبعد.",
+  "desc_en": "A thirty-minute stream plan: before, during, after.",
+  "tags_ar": [
+    "بث",
+    "تخطيط",
+    "تفاعل",
+    "سوشيال"
+  ],
+  "tags_en": [
+    "live",
+    "planning",
+    "engagement",
+    "social"
+  ],
+  "ar": "عايز أعمل بث مباشر مدته [المدة] عن [الموضوع] على [المنصة].\nاعملي خطة:\n1. إعلان قبل البث بـ24 ساعة وساعة (نصين).\n2. أجندة البث بالدقايق.\n3. 5 أسئلة أطرحها لو الجمهور ساكت.\n4. إزاي أتعامل مع تعليق سلبي على الهوا.\n5. ختام فيه دعوة واحدة.\n6. بعد البث: ماذا أنشر (مقطع، ملخص، سؤال).\nممنوع: بث بدون أجندة، أو وعود بخصم على الهوا.",
+  "en": "I want to stream for [LENGTH] about [TOPIC] on [PLATFORM].\nGive me a plan:\n1. Announcement copy for 24 hours before and one hour before.\n2. A minute-by-minute agenda.\n3. Five questions to ask if chat goes quiet.\n4. How to handle a hostile comment live.\n5. A close with one ask.\n6. After the stream: what to publish (a clip, a summary, a question).\nForbidden: streaming with no agenda, or promising discounts on the fly."
+},
+{
+  "id": "social-ugc-brief",
+  "section": "social",
+  "title_ar": "بريف محتوى من العملاء",
+  "title_en": "A brief for customer content",
+  "desc_ar": "برومبت يجهّز بريف بسيط يخلي العميل يصوّر لك محتوى مفيد.",
+  "desc_en": "Prepares a simple brief so a customer shoots useful content for you.",
+  "tags_ar": [
+    "محتوى",
+    "عملاء",
+    "بريف",
+    "سوشيال"
+  ],
+  "tags_en": [
+    "ugc",
+    "customers",
+    "brief",
+    "social"
+  ],
+  "ar": "عايز أطلب من عميل يصوّر محتوى عن [المنتج].\nاكتب بريف قصير يتبعتله في رسالة:\n1. المطلوب بالظبط (عدد المقاطع، المدة).\n2. 3 مشاهد محددة (قبل الاستخدام، أثناء، النتيجة).\n3. إضاءة ومكان بسيط.\n4. 3 أسئلة أطرحها عليه يجاوب عليها بصوته.\n5. إيه اللي يتجنبه (موسيقى محمية، أرقام، وعود).\n6. شكل التسليم (واتساب، عمودي).\n7. شكر وحاجة بسيطة مقابله.\nممنوع: بريف طويل أو مصطلحات تصوير.",
+  "en": "I want to ask a customer to film content about [PRODUCT].\nWrite a short brief to send as a message:\n1. Exactly what's needed (how many clips, length).\n2. Three specific moments (before, during, the result).\n3. Simple lighting and location.\n4. Three questions for them to answer on camera.\n5. What to avoid (copyrighted music, numbers, promises).\n6. Delivery format (WhatsApp, vertical).\n7. A thank-you and something small in return.\nForbidden: a long brief or photography jargon."
+}
+);

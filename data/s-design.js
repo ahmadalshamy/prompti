@@ -805,3 +805,95 @@ Give me a one-page guide:
 Forbidden: vague wording like "professional photos", or rules you can't follow with a phone.`
 }
 );
+
+/* دفعة تالتة: 4 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "design-banner-sizes",
+  "section": "design",
+  "title_ar": "مقاسات بانرات للحملة",
+  "title_en": "Campaign banner sizes",
+  "desc_ar": "كل مقاسات البانرات لحملة واحدة، مع إيه يتغير في كل مقاس.",
+  "desc_en": "Every banner size for one campaign, and what changes in each.",
+  "tags_ar": [
+    "بانرات",
+    "مقاسات",
+    "حملة",
+    "تصميم"
+  ],
+  "tags_en": [
+    "banners",
+    "sizes",
+    "campaign",
+    "design"
+  ],
+  "ar": "عندي حملة [اسم الحملة].\nجهّزي خطة بانرات:\n1. قائمة المقاسات المطلوبة لكل منصة (سوشيال، إعلانات، ويب، بريد).\n2. لكل مقاس: مكان النص، وحجم العنوان تقريبًا.\n3. إيه اللي يتشال في المقاسات الصغيرة.\n4. نسخة نص قصيرة لكل مقاس.\n5. منطقة آمنة وهامش.\n6. إعدادات التصدير (دقة، صيغة، حجم ملف).\nممنوع: نفس التصميم مكبّر أو مصغّر بدون تعديل.",
+  "en": "I have a campaign: [CAMPAIGN].\nBuild a banner plan:\n1. The sizes needed per platform (social, ads, web, email).\n2. For each size: where the text goes and approximate headline size.\n3. What gets dropped at small sizes.\n4. A short copy variant per size.\n5. Safe area and margins.\n6. Export settings (resolution, format, file size).\nForbidden: one design simply scaled up or down."
+},
+{
+  "id": "design-onboarding",
+  "section": "design",
+  "title_ar": "شاشات تعريف التطبيق",
+  "title_en": "App onboarding screens",
+  "desc_ar": "4 شاشات تعريف بتوصل الفايدة بسرعة بدون شرح زيادة.",
+  "desc_en": "Four onboarding screens that land the benefit fast.",
+  "tags_ar": [
+    "تطبيق",
+    "تعريف",
+    "واجهة",
+    "تجربة"
+  ],
+  "tags_en": [
+    "app",
+    "onboarding",
+    "ui",
+    "ux"
+  ],
+  "ar": "عايز شاشات تعريف لتطبيق [الوصف] لجمهور [الوصف].\nصمّم 4 شاشات:\n1. لكل شاشة: عنوان 4 كلمات، وسطر شرح، وفكرة الرسم.\n2. الترتيب المنطقي (فايدة ← إزاي ← ثقة ← بداية).\n3. إمتى نطلب الصلاحيات أو التسجيل وإمتى لأ.\n4. زر «تخطي» وإزاي شكله.\n5. إيه اللي ممنوع في شاشات التعريف.\n6. قياس: إيه اللي أقيسه في كل شاشة.\nممنوع: نص طويل، أو شاشات بتشرح واجهة بدل الفايدة.",
+  "en": "I need onboarding for an app that [DESCRIPTION], for [AUDIENCE].\nDesign four screens:\n1. Per screen: a four-word title, one line of explanation, and the visual idea.\n2. The order (benefit, how, trust, start).\n3. When to ask for permissions or signup, and when not to.\n4. A skip button and how it looks.\n5. What's forbidden in onboarding.\n6. What to measure on each screen.\nForbidden: long copy, or screens that explain the UI instead of the benefit."
+},
+{
+  "id": "design-chart-style",
+  "section": "design",
+  "title_ar": "ستايل موحد للرسوم البيانية",
+  "title_en": "A consistent chart style",
+  "desc_ar": "قواعد شكل واحدة لكل الرسوم في العروض والتقارير.",
+  "desc_en": "One set of shape rules for every chart in decks and reports.",
+  "tags_ar": [
+    "رسوم بيانية",
+    "بيانات",
+    "عروض",
+    "تصميم"
+  ],
+  "tags_en": [
+    "charts",
+    "data",
+    "decks",
+    "design"
+  ],
+  "ar": "عايز ستايل موحد للرسوم البيانية في [عروض/تقارير] عن [المجال].\nحدّد:\n1. لوحة ألوان للرسوم (5 ألوان بأكواد) وترتيب استخدامها.\n2. نوع الرسم المناسب لكل حالة (مقارنة، اتجاه، توزيع، نسبة).\n3. قواعد المحاور والشبكة والعلامات.\n4. عنوان الرسم ومصدر البيانات.\n5. إزاي تعرض رقم واحد مهم.\n6. 5 أخطاء بتخلي الرسم مضلل.\nممنوع: رسوم ثلاثية الأبعاد، أو محاور مقطوعة بدون تنبيه.",
+  "en": "I want one chart style for [DECKS / REPORTS] in [FIELD].\nDefine:\n1. A chart palette (five colors with codes) and the order to use them.\n2. The right chart type per job (comparison, trend, distribution, share).\n3. Rules for axes, gridlines and labels.\n4. Chart titles and the data source line.\n5. How to show one number that matters.\n6. Five mistakes that make a chart misleading.\nForbidden: 3D charts, or cut axes without a note."
+},
+{
+  "id": "design-print-checklist",
+  "section": "design",
+  "title_ar": "قائمة تحقق قبل الطباعة",
+  "title_en": "A pre-print checklist",
+  "desc_ar": "10 فحوصات تمنع إعادة طباعة مكلفة.",
+  "desc_en": "Ten checks that prevent a costly reprint.",
+  "tags_ar": [
+    "طباعة",
+    "تحقق",
+    "تصميم",
+    "إنتاج"
+  ],
+  "tags_en": [
+    "print",
+    "checklist",
+    "design",
+    "production"
+  ],
+  "ar": "عندي تصميم رايح للطباعة: [نوع المطبوع].\nاعملي قائمة تحقق قبل التسليم للمطبعة:\n1. الهوامش ومنطقة القص.\n2. الألوان: CMYK وملف تعريف الأسود.\n3. الدقة (300 dpi) وحجم الملف.\n4. الخطوط: تحويلها لمسارات.\n5. الصور: الجودة والشفافية.\n6. علامات القص والتسجيل.\n7. صيغة التسليم (PDF/X).\n8. إيه اللي يطلبه المطبعة قبل التنفيذ.\n9. إزاي أراجع نسخة تجريبية.\nممنوع: افتراضات عن مقاس الورق.",
+  "en": "I have a design going to print: [PRINT ITEM].\nGive me a pre-press checklist:\n1. Margins and bleed.\n2. Color: CMYK and rich black settings.\n3. Resolution (300 dpi) and file size.\n4. Fonts: convert to outlines.\n5. Images: quality and transparency.\n6. Crop and registration marks.\n7. Delivery format (PDF/X).\n8. What the printer will ask before running.\n9. How to review a proof.\nForbidden: assuming the paper size."
+}
+);

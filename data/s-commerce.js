@@ -829,3 +829,95 @@ Give me an analysis:
 Forbidden: one fix for every problem, or reducing returns by blocking returns.`
 }
 );
+
+/* دفعة تالتة: 4 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "commerce-bundle",
+  "section": "commerce",
+  "title_ar": "بناء باقة عرض",
+  "title_en": "Building a bundle offer",
+  "desc_ar": "باقة تجمع منتجات بفرق سعر واضح وسبب للشراء.",
+  "desc_en": "A bundle that pairs products with a clear price gap and a reason to buy.",
+  "tags_ar": [
+    "باقة",
+    "عرض",
+    "تسعير",
+    "متجر"
+  ],
+  "tags_en": [
+    "bundle",
+    "offer",
+    "pricing",
+    "store"
+  ],
+  "ar": "عندي منتجات [القائمة] وأسعارها [الأسعار].\nاعملي 3 باقات:\n1. اسم كل باقة وفكرتها (بداية / أفضل قيمة / كامل).\n2. مكونات كل باقة.\n3. السعر المقترح ومنطق الخصم.\n4. إيه اللي يخلي الباقة الوسطى هي الأكثر اختيارًا.\n5. صياغة عرض في سطرين لكل باقة.\n6. مخاطر الباقات (تخزين، هامش، إرجاع).\nممنوع: خصم بدون حساب هامش.",
+  "en": "I have products [LIST] priced [PRICES].\nBuild three bundles:\n1. Each bundle's name and idea (starter / best value / complete).\n2. What's in each.\n3. Suggested price and the discount logic.\n4. What makes the middle bundle the obvious pick.\n5. Two-line offer copy per bundle.\n6. Bundle risks (stock, margin, returns).\nForbidden: a discount without a margin calculation."
+},
+{
+  "id": "commerce-prequestion",
+  "section": "commerce",
+  "title_ar": "أسئلة العميل قبل الشراء",
+  "title_en": "Pre-purchase customer questions",
+  "desc_ar": "الأسئلة اللي بتوقف الشراء، وردود جاهزة عليها.",
+  "desc_en": "The questions that stall purchases, with ready answers.",
+  "tags_ar": [
+    "أسئلة",
+    "شراء",
+    "ثقة",
+    "متجر"
+  ],
+  "tags_en": [
+    "questions",
+    "purchase",
+    "trust",
+    "store"
+  ],
+  "ar": "ببيع [المنتج] وأغلب الأسئلة قبل الشراء: [الصق الأسئلة].\nاعملي:\n1. تجميع الأسئلة في 6 مخاوف حقيقية.\n2. رد قصير (سطرين) على كل مخوف.\n3. إيه اللي يتحط في صفحة المنتج عشان يقلل السؤال.\n4. 3 أسئلة لازم أجاوب عليها بنفسي (سياسة، ضمان).\n5. الأسئلة اللي إجابتها بتزود الثقة.\n6. رسالة متابعة لو العميل سأل وسكت.\nممنوع: وعود مش مضمونة.",
+  "en": "I sell [PRODUCT] and most pre-purchase questions are: [PASTE].\nGive me:\n1. The questions grouped into six real concerns.\n2. A two-line answer to each concern.\n3. What to put on the product page so the question stops coming.\n4. Three questions only I can answer (policy, warranty).\n5. Questions whose answers build trust.\n6. A follow-up message if the customer asked and went quiet.\nForbidden: promises I can't guarantee."
+},
+{
+  "id": "commerce-whatsapp-order",
+  "section": "commerce",
+  "title_ar": "استقبال طلب على واتساب",
+  "title_en": "Taking an order on WhatsApp",
+  "desc_ar": "طريقة استقبال طلب كاملة بدون ما تضيع تفاصيل.",
+  "desc_en": "A complete order intake that doesn't lose details.",
+  "tags_ar": [
+    "واتساب",
+    "طلبات",
+    "خدمة",
+    "بيع"
+  ],
+  "tags_en": [
+    "whatsapp",
+    "orders",
+    "service",
+    "selling"
+  ],
+  "ar": "بستقبل طلبات على واتساب لمنتجات [القائمة].\nاعملي:\n1. رسالة ترحيب فيها طريقة الطلب.\n2. الأسئلة المطلوبة بالترتيب (منتج، مقاس، عنوان، دفع).\n3. صيغة تأكيد الطلب قبل التحصيل.\n4. رسالة بعد الطلب (موعد التسليم، التتبع).\n5. رد على «هستنى شوية» و«غالي».\n6. سجل بسيط أسجّل فيه كل طلب.\nممنوع: طلب بيانات مش محتاجها.",
+  "en": "I take orders on WhatsApp for [PRODUCTS].\nGive me:\n1. A welcome message that explains how to order.\n2. The required questions in order (product, size, address, payment).\n3. An order confirmation format before payment.\n4. A post-order message (delivery date, tracking).\n5. Replies to \"I'll think about it\" and \"too expensive\".\n6. A simple log to record each order.\nForbidden: asking for data you don't need."
+},
+{
+  "id": "commerce-packaging-note",
+  "section": "commerce",
+  "title_ar": "ملاحظة داخل الطلب",
+  "title_en": "The note inside the parcel",
+  "desc_ar": "كارت صغير داخل الشحنة بيزود التقييم والتكرار.",
+  "desc_en": "A small card in the parcel that lifts reviews and repeat orders.",
+  "tags_ar": [
+    "تغليف",
+    "تقييم",
+    "شحنة",
+    "متجر"
+  ],
+  "tags_en": [
+    "packaging",
+    "reviews",
+    "shipping",
+    "store"
+  ],
+  "ar": "عايز ورقة صغيرة تتحط في كل شحنة لمنتج [المنتج].\nاكتب:\n1. جملة ترحيب شخصية (سطر).\n2. طريقة استخدام سريعة (3 نقاط).\n3. طلب واحد: تقييم أو صورة (بصيغة سهلة).\n4. عرض بسيط للطلب التاني.\n5. QR أو لينك (وصف مكانه).\n6. الجانب التاني: إيه اللي يتحط فيه.\nالطول: 60 كلمة. ممنوع: نص طويل أو شروط معقدة.",
+  "en": "I want a small card in every [PRODUCT] parcel.\nWrite it:\n1. A personal welcome line.\n2. Quick usage in three points.\n3. One ask: a review or a photo (in easy wording).\n4. A simple offer for the next order.\n5. A QR or link (describe where it goes).\n6. What goes on the back.\nLength: 60 words. Forbidden: long text or complicated terms."
+}
+);

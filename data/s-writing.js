@@ -917,3 +917,95 @@ Tone: natural first-person storytelling, short sentences, no exaggeration or myt
 Forbidden: invented numbers, or filler about passion and dreams.`
 }
 );
+
+/* دفعة تالتة: 4 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "writing-apology-email",
+  "section": "writing",
+  "title_ar": "إيميل اعتذار مهني",
+  "title_en": "A professional apology email",
+  "desc_ar": "اعتذار بياخد المسؤولية بدون تبرير، وبيقلل احتمال تكرار المشكلة.",
+  "desc_en": "An apology that owns the mistake without excuses and reduces repeats.",
+  "tags_ar": [
+    "اعتذار",
+    "إيميل",
+    "عملاء",
+    "تواصل"
+  ],
+  "tags_en": [
+    "apology",
+    "email",
+    "clients",
+    "communication"
+  ],
+  "ar": "محتاج أعتذر لـ[العميل/الزميل] عن [الخطأ: تأخير / خطأ في التسليم / سوء تواصل].\nاكتب إيميل:\n1. اعتذار مباشر في أول سطر بدون «لو حصل سوء فهم».\n2. إيه اللي حصل بالظبط في سطرين، بدون تبرير طويل.\n3. إيه اللي اتعمل عشان يتصلح.\n4. إيه اللي هيتغير عشان ما يتكررش.\n5. إيه اللي محتاجه من الطرف التاني، لو محتاج.\nالطول: 120 كلمة. النبرة: جدية وهادية.\nممنوع: لوم حد تاني، أو مبالغة في الاعتذار.",
+  "en": "I need to apologize to [CLIENT / COLLEAGUE] for [MISTAKE: a delay / a delivery error / poor communication].\nWrite the email:\n1. A direct apology in the first line, no \"if there was a misunderstanding\".\n2. What happened in two lines, with no long justification.\n3. What has been done to fix it.\n4. What will change so it doesn't repeat.\n5. What I need from them, if anything.\nLength: 120 words. Tone: serious and calm.\nForbidden: blaming someone else, or over-apologizing."
+},
+{
+  "id": "writing-company-bio",
+  "section": "writing",
+  "title_ar": "نبذة عن الشركة",
+  "title_en": "A company blurb",
+  "desc_ar": "نبذة قصيرة تصلح للموقع والعروض، بدون كلام مؤسسي.",
+  "desc_en": "A short blurb for the site and proposals, without corporate speak.",
+  "tags_ar": [
+    "نبذة",
+    "شركة",
+    "تسويق",
+    "تعريف"
+  ],
+  "tags_en": [
+    "blurb",
+    "company",
+    "marketing",
+    "intro"
+  ],
+  "ar": "اكتب نبذة عن شركة [الاسم] اللي بتعمل [الخدمة] لعملاء [الوصف].\nالمطلوب:\n1. نسخة 25 كلمة (للبروفايل).\n2. نسخة 60 كلمة (صفحة عننا).\n3. نسخة 120 كلمة (أول عرض سعر).\nالقواعد: تبدأ بالمشكلة اللي بتحلها، ذكر ما يميزها بدليل، بدون «نسعى لنكون الرواد».\nممنوع: صفات بدون دليل، أو أرقام غير مؤكدة.",
+  "en": "Write a blurb for [COMPANY], which does [SERVICE] for [CLIENT TYPE].\nDeliver:\n1. A 25-word version (profile).\n2. A 60-word version (about page).\n3. A 120-word version (opening a proposal).\nRules: open with the problem it solves, state the difference with proof, no \"striving to be a leader\".\nForbidden: adjectives without evidence, or unverified numbers."
+},
+{
+  "id": "writing-release-notes",
+  "section": "writing",
+  "title_ar": "ملاحظات إصدار للمستخدمين",
+  "title_en": "Release notes for users",
+  "desc_ar": "برومبت يحوّل قائمة تعديلات تقنية لإعلان يفهمه المستخدم.",
+  "desc_en": "Turns a technical changelog into something users understand.",
+  "tags_ar": [
+    "إصدار",
+    "تحديث",
+    "مستخدمين",
+    "كتابة"
+  ],
+  "tags_en": [
+    "release",
+    "changelog",
+    "users",
+    "writing"
+  ],
+  "ar": "عندي تعديلات الإصدار دي: [قائمة التعديلات التقنية].\nحوّلها لملاحظات إصدار للمستخدمين:\n1. عنوان قصير للإصدار.\n2. أهم 3 تغييرات بلغة الفايدة مش التقنية.\n3. إصلاحات الأخطاء مجمعة في سطر.\n4. أي تغيير ممكن يضايق المستخدم، مع بديل.\n5. سطر «شكرًا» واحد في الآخر.\nممنوع: مصطلحات داخلية، أو تفاصيل تقنية مش مؤثرة على المستخدم.",
+  "en": "Here are this release's changes: [TECHNICAL CHANGELOG].\nTurn them into user-facing release notes:\n1. A short release title.\n2. The three biggest changes in benefit language, not technical.\n3. Bug fixes grouped into one line.\n4. Any change that could annoy users, with the alternative.\n5. One closing thank-you line.\nForbidden: internal jargon, or technical detail with no user impact."
+},
+{
+  "id": "writing-complaint-letter",
+  "section": "writing",
+  "title_ar": "شكوى رسمية لجهة",
+  "title_en": "A formal complaint letter",
+  "desc_ar": "شكوى مرتبة بالحقائق والتواريخ بتطلب حل محدد.",
+  "desc_en": "A complaint built on facts and dates that asks for a specific fix.",
+  "tags_ar": [
+    "شكوى",
+    "خطاب",
+    "رسمي",
+    "حقوق"
+  ],
+  "tags_en": [
+    "complaint",
+    "letter",
+    "formal",
+    "rights"
+  ],
+  "ar": "محتاج أشتكي رسميًا لـ[الجهة] عن [المشكلة].\nاكتب خطاب شكوى:\n1. بياناتي ورقم الطلب/المرجع.\n2. تسلسل زمني للحقائق بالتواريخ في 5 نقاط.\n3. المطلوب بالظبط (استبدال، استرداد، تعويض).\n4. الموعد اللي محتاج رد قبله.\n5. المرفقات.\n6. نبرة رسمية بدون غضب.\nممنوع: تهديدات، أو كلام عاطفي، أو تفاصيل مش موثقة.",
+  "en": "I need to formally complain to [ORGANIZATION] about [PROBLEM].\nWrite the letter:\n1. My details and the order or reference number.\n2. A dated timeline of the facts in five points.\n3. Exactly what I want (replacement, refund, compensation).\n4. The date I need a reply by.\n5. Attachments.\n6. A formal tone with no anger.\nForbidden: threats, emotional language, or undocumented claims."
+}
+);

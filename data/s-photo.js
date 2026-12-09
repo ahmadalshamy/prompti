@@ -767,3 +767,95 @@ Forbidden: lots of detail, gradients, realistic shadows, long text inside the im
 After the drawing: explain in two lines what each element is saying, so I can check the idea landed.`
 }
 );
+
+/* دفعة تالتة: 4 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "photo-event",
+  "section": "photo",
+  "title_ar": "تغطية فعالية بالصور",
+  "title_en": "Event photo coverage",
+  "desc_ar": "خطة تصوير فعالية تطلع صور تصلح للنشر مش صور عشوائية.",
+  "desc_en": "A shot plan for an event that yields publishable photos, not random snaps.",
+  "tags_ar": [
+    "فعاليات",
+    "تصوير",
+    "خطة",
+    "سوشيال"
+  ],
+  "tags_en": [
+    "events",
+    "photography",
+    "plan",
+    "social"
+  ],
+  "ar": "اعمل خطة تغطية صور لفعالية [نوع الفعالية] مدتها [المدة]، والهدف [تسويق / توثيق / سوشيال].\n1. قائمة 12 لقطة أساسية بالترتيب الزمني (وصول، تفاصيل، تفاعل، متحدث، جمهور، ختام).\n2. لكل لقطة: نوعها (قريبة/متوسطة/واسعة)، ومكان التصوير.\n3. الإضاءة المتوقعة وإزاي تتعامل معاها.\n4. 5 لقطات سوشيال عمودية.\n5. إيه اللي تتجنبه في الفعاليات.\nالإخراج: جدول أطبعه وأمشي بيه.",
+  "en": "Build a photo coverage plan for a [EVENT TYPE] lasting [LENGTH], for [MARKETING / DOCUMENTATION / SOCIAL].\n1. A list of 12 core shots in chronological order (arrival, details, interaction, speaker, crowd, closing).\n2. For each: shot type (close/medium/wide) and where to stand.\n3. Expected lighting and how to handle it.\n4. Five vertical social shots.\n5. What to avoid at events.\nOutput: a table I can print and follow."
+},
+{
+  "id": "photo-moodboard",
+  "section": "photo",
+  "title_ar": "مود بورد بصري لمشروع",
+  "title_en": "Visual moodboard for a project",
+  "desc_ar": "برومبت يبني مود بورد بكلمات واضحة بدل صور عشوائية على بينتريست.",
+  "desc_en": "Builds a moodboard in words instead of random Pinterest saves.",
+  "tags_ar": [
+    "مود بورد",
+    "هوية",
+    "ألوان",
+    "تصميم"
+  ],
+  "tags_en": [
+    "moodboard",
+    "identity",
+    "color",
+    "design"
+  ],
+  "ar": "عايز مود بورد لمشروع [اسم المشروع] في [المجال].\nاعملي وصف بصري كامل:\n1. 3 كلمات تحدد المزاج.\n2. لوحة ألوان (5 ألوان بأكواد HEX) مع دور كل لون.\n3. نوع الإضاءة والظلال.\n4. نوع الخطوط (2 خطوط بالاسم).\n5. عناصر بصرية تتكرر (أشكال، ملمس، تكوين).\n6. 5 وصف صور مرجعية أدور عليها.\n7. إيه اللي يخرج بره المود ده.\nممنوع: كلام عام زي «عصري وأنيق».",
+  "en": "I want a moodboard for [PROJECT] in [FIELD].\nWrite a complete visual description:\n1. Three words that set the mood.\n2. A palette of five colors with HEX codes and each color's role.\n3. The lighting and shadow style.\n4. Typography (two fonts by name).\n5. Repeated visual elements (shapes, texture, composition).\n6. Five reference image descriptions to search for.\n7. What falls outside this mood.\nForbidden: vague words like modern and elegant."
+},
+{
+  "id": "photo-crop-social",
+  "section": "photo",
+  "title_ar": "قص صورة واحدة لثلاث مقاسات",
+  "title_en": "Crop one photo for three formats",
+  "desc_ar": "برومبت يقولك إزاي تقص نفس الصورة للمربع والعمودي والأفقي بدون ما تخسر الموضوع.",
+  "desc_en": "Tells you how to crop one photo into square, vertical and landscape without losing the subject.",
+  "tags_ar": [
+    "قص",
+    "مقاسات",
+    "سوشيال",
+    "تصدير"
+  ],
+  "tags_en": [
+    "crop",
+    "formats",
+    "social",
+    "export"
+  ],
+  "ar": "عندي صورة [وصف الصورة] وعايز منها 3 مقاسات: 1:1 و4:5 و16:9.\nقوللي:\n1. إيه الجزء الأساسي في كل قص، وإيه اللي يتشال.\n2. إزاي تحافظ على الوش/المنتج في النص.\n3. لو القص هيقطع جزء مهم، إيه البديل (تكبير، خلفية ممتدة، بلور).\n4. مكان النص والمساحة الفاضية في كل مقاس.\n5. إعدادات التصدير: الدقة والصيغة.\nالإخراج: تعليمات قص لكل مقاس بالتفصيل.",
+  "en": "I have a photo of [DESCRIPTION] and need three formats: 1:1, 4:5 and 16:9.\nTell me:\n1. What the core area is in each crop and what gets removed.\n2. How to keep the face or product centered.\n3. If the crop cuts something important, what to do instead (push in, extend background, blur).\n4. Where the text and empty space go in each format.\n5. Export settings: resolution and format.\nOutput: crop instructions per format."
+},
+{
+  "id": "photo-upscale",
+  "section": "photo",
+  "title_ar": "تكبير صورة قديمة أو صغيرة",
+  "title_en": "Upscaling an old or small photo",
+  "desc_ar": "برومبت يرفع جودة صورة قديمة بدون ما يغيّر ملامح الناس.",
+  "desc_en": "Improves an old photo's quality without changing people's faces.",
+  "tags_ar": [
+    "ترميم",
+    "تكبير",
+    "جودة",
+    "صور"
+  ],
+  "tags_en": [
+    "restore",
+    "upscale",
+    "quality",
+    "photos"
+  ],
+  "ar": "عندي صورة قديمة/صغيرة وعايز أرفع جودتها.\nاعملي خطة معالجة:\n1. إيه اللي ينفع يتحسن (حدة، ضوضاء، إضاءة، ألوان) وإيه اللي مستحيل.\n2. إزاي تتجنب تغيير ملامح الوش أو اختراع تفاصيل مش موجودة.\n3. ترتيب الخطوات الصح (تنضيف ← تصحيح ألوان ← حدة ← تكبير).\n4. إعدادات مقترحة لكل خطوة.\n5. إزاي تقارن قبل/بعد بشكل عادل.\n6. علامات إن الصورة اتعدلت زيادة عن اللزوم.\nممنوع: وعود باسترجاع تفاصيل مش موجودة في الأصل.",
+  "en": "I have an old or low-resolution photo and want to improve it.\nGive me a processing plan:\n1. What can be improved (sharpness, noise, light, color) and what can't.\n2. How to avoid changing facial features or inventing detail.\n3. The correct step order (cleanup, color, sharpening, upscale).\n4. Suggested settings per step.\n5. How to compare before and after fairly.\n6. Signs the photo is over-processed.\nForbidden: promising detail that isn't in the original."
+}
+);

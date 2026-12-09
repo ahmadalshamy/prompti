@@ -801,3 +801,95 @@ Write the full spoken script, and mark the on-screen text for each question.
 Forbidden: vague answers like "it depends", promises about dates you can't guarantee, or long legal wording.`
 }
 );
+
+/* دفعة تالتة: 4 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "video-60s-product",
+  "section": "video",
+  "title_ar": "سكربت فيديو منتج 60 ثانية",
+  "title_en": "Sixty-second product video script",
+  "desc_ar": "سكربت كامل لدقيقة واحدة بيبيع من غير ما يبان إعلان.",
+  "desc_en": "A full one-minute script that sells without feeling like an ad.",
+  "tags_ar": [
+    "سكربت",
+    "منتج",
+    "إعلان",
+    "فيديو"
+  ],
+  "tags_en": [
+    "script",
+    "product",
+    "ad",
+    "video"
+  ],
+  "ar": "اكتب سكربت فيديو 60 ثانية لمنتج [المنتج] لجمهور [الجمهور].\nالثانية بالثانية:\n0-3: خطاف بصري.\n3-10: المشكلة.\n10-25: المنتج وحل المشكلة.\n25-40: دليل (استخدام، نتيجة، رأي).\n40-50: اعتراض وإجابته.\n50-60: دعوة واحدة.\nلكل جزء: النص المتكلم، واللقطة، والنص على الشاشة.\nممنوع: مبالغات، وعود مطلقة، أو أكتر من دعوة واحدة.",
+  "en": "Write a 60-second video script for [PRODUCT] for [AUDIENCE].\nSecond by second:\n0-3: visual hook.\n3-10: the problem.\n10-25: the product and how it solves it.\n25-40: proof (use, result, a review).\n40-50: one objection and its answer.\n50-60: one call to action.\nFor each part: spoken line, shot, and on-screen text.\nForbidden: exaggeration, absolute promises, or more than one ask."
+},
+{
+  "id": "video-translate-subs",
+  "section": "video",
+  "title_ar": "ترجمة ترجمة فيديو للعربية",
+  "title_en": "Translating video subtitles to Arabic",
+  "desc_ar": "برومبت يترجم الترجمة لطبيعي مش حرفي، ويظبط التوقيت.",
+  "desc_en": "Translates subtitles naturally, not literally, and fixes timing.",
+  "tags_ar": [
+    "ترجمة",
+    "ترجمة فيديو",
+    "عربي",
+    "مونتاج"
+  ],
+  "tags_en": [
+    "translation",
+    "subtitles",
+    "arabic",
+    "editing"
+  ],
+  "ar": "عندي ترجمة فيديو إنجليزي وعايز نسخة عربية طبيعية.\nاعمل الآتي:\n1. ترجم بجمل قصيرة تناسب القراءة السريعة.\n2. حافظ على المصطلحات التقنية بالإنجليزي لو مش لها مقابل شائع.\n3. اقصر الجمل الطويلة عشان تتناسب مع مدة الظهور.\n4. علّم أي جملة ممكن تتفهم غلط.\n5. اقترح تقسيم السطور (عدد الكلمات في السطر).\n6. قائمة المصطلحات اللي ترجمتها وإزاي.\nممنوع: ترجمة حرفية، أو حذف معنى عشان الطول.",
+  "en": "I have English video subtitles and want a natural Arabic version.\nDo this:\n1. Translate into short sentences that read fast.\n2. Keep technical terms in English where there's no common Arabic term.\n3. Shorten long lines to fit their on-screen duration.\n4. Flag any line that could be misread.\n5. Suggest line breaks (words per line).\n6. List the terms you translated and how.\nForbidden: literal translation, or cutting meaning to fit length."
+},
+{
+  "id": "video-live-replay",
+  "section": "video",
+  "title_ar": "من بث مباشر لتسجيل منظم",
+  "title_en": "Turning a livestream into a tidy recording",
+  "desc_ar": "برومبت يخطط إعادة استخدام البث: فصول، مقاطع، وملخص.",
+  "desc_en": "Plans reuse of a stream: chapters, clips, and a summary.",
+  "tags_ar": [
+    "بث",
+    "إعادة استخدام",
+    "فصول",
+    "محتوى"
+  ],
+  "tags_en": [
+    "livestream",
+    "repurpose",
+    "chapters",
+    "content"
+  ],
+  "ar": "عندي تسجيل بث مباشر مدته [المدة] عن [الموضوع].\nاعملي خطة إعادة استخدام:\n1. 6-8 فصول بعناوين وتايم كود تقريبي.\n2. 5 مقاطع قصيرة تصلح للريلز، ولكل واحد أول جملة.\n3. ملخص مكتوب في 150 كلمة.\n4. 10 أسئلة وأجوبة مستخرجة من البث.\n5. إيه اللي يتشال (مقدمات، فراغات، إعادة).\n6. صيغة النشر: يوتيوب، بودكاست، مقال.\nممنوع: مقاطع بدون سياق.",
+  "en": "I have a [LENGTH] livestream recording about [TOPIC].\nPlan its reuse:\n1. Six to eight chapters with titles and rough timecodes.\n2. Five short clips for reels, each with its opening line.\n3. A 150-word written summary.\n4. Ten Q&As pulled from the stream.\n5. What to cut (intros, dead air, repeats).\n6. Publishing formats: YouTube, podcast, article.\nForbidden: clips without context."
+},
+{
+  "id": "video-script-fix",
+  "section": "video",
+  "title_ar": "تحسين سكربت موجود",
+  "title_en": "Improving an existing script",
+  "desc_ar": "برومبت يعدّل سكربتك: يشد أوله، يقصّر جمله، ويقوّي نهايته.",
+  "desc_en": "Tightens your script: stronger open, shorter lines, better ending.",
+  "tags_ar": [
+    "سكربت",
+    "مراجعة",
+    "تحسين",
+    "فيديو"
+  ],
+  "tags_en": [
+    "script",
+    "review",
+    "improve",
+    "video"
+  ],
+  "ar": "ده سكربتي: [الصق السكربت].\nراجعه وعدّله:\n1. أول 5 ثواني: هل بتوقف السكرول؟ اقترح 3 بدائل.\n2. الجمل الطويلة: قصّرها بدون خسارة معنى.\n3. أي جزء ممل أو مكرر: علّمه واقترح حذفه.\n4. النهاية: هل فيه دعوة واحدة واضحة؟\n5. الإيقاع: فين محتاج وقفة أو تغيير مشهد.\n6. النسخة النهائية كاملة بعد التعديل.\nممنوع: تغيير الفكرة أو إضافة معلومات جديدة.",
+  "en": "Here's my script: [PASTE SCRIPT].\nReview and revise it:\n1. First five seconds: does it stop the scroll? Offer three alternatives.\n2. Long sentences: shorten without losing meaning.\n3. Anything dull or repeated: mark it and suggest cutting.\n4. Ending: is there one clear ask?\n5. Rhythm: where it needs a pause or a scene change.\n6. The full revised version.\nForbidden: changing the idea or adding new information."
+}
+);

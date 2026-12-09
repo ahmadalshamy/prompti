@@ -909,3 +909,95 @@ Give me a plan:
 Forbidden: launching to everyone at once, or a flag that lives in the code for years.`
 }
 );
+
+/* دفعة تالتة: 4 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "code-log-analysis",
+  "section": "code",
+  "title_ar": "تحليل ملف لوج",
+  "title_en": "Analyzing a log file",
+  "desc_ar": "برومبت يحوّل آلاف السطور لتقرير أخطاء مرتب بالأهمية.",
+  "desc_en": "Turns thousands of lines into an error report ranked by importance.",
+  "tags_ar": [
+    "لوج",
+    "أخطاء",
+    "تحليل",
+    "تصحيح"
+  ],
+  "tags_en": [
+    "logs",
+    "errors",
+    "analysis",
+    "debugging"
+  ],
+  "ar": "عندي لوج [عدد] سطر من [النظام].\nحلّله:\n1. أهم 5 أخطاء متكررة بعددها.\n2. تسلسل زمني لأول ظهور لكل خطأ.\n3. الأخطاء اللي بتحصل مع بعض (ارتباط).\n4. إيه اللي يبان عرض (symptom) وإيه اللي يبان سبب.\n5. 3 فرضيات للسبب الجذري مع إزاي أتحقق من كل واحدة.\n6. إيه اللي أدور عليه بعد كده في اللوج.\nممنوع: تخمين سبب بدون دليل من اللوج.\nاللوج: [الصق].",
+  "en": "I have a [NUMBER]-line log from [SYSTEM].\nAnalyze it:\n1. The five most frequent errors with counts.\n2. A timeline of first appearance per error.\n3. Errors that occur together (correlation).\n4. Which look like symptoms and which like causes.\n5. Three root-cause hypotheses and how to verify each.\n6. What to search for next in the log.\nForbidden: guessing a cause without evidence in the log.\nLog: [PASTE]."
+},
+{
+  "id": "code-error-format",
+  "section": "code",
+  "title_ar": "شكل موحد لأخطاء الـAPI",
+  "title_en": "A consistent API error format",
+  "desc_ar": "شكل واحد للأخطاء يخلي الفرونت يتعامل معاها بسهولة.",
+  "desc_en": "One error shape so the frontend handles them predictably.",
+  "tags_ar": [
+    "API",
+    "أخطاء",
+    "توثيق",
+    "باك إند"
+  ],
+  "tags_en": [
+    "api",
+    "errors",
+    "docs",
+    "backend"
+  ],
+  "ar": "عايز شكل موحد لأخطاء الـAPI عندي.\nاقترح:\n1. حقول الرد (code، message، field، details، request_id).\n2. أكواد HTTP لكل حالة.\n3. مثال رد لخطأ تحقق، وخطأ صلاحية، وخطأ سيرفر.\n4. رسالة للمستخدم مقابل رسالة للمطوّر.\n5. إزاي تمرر request_id للتتبع.\n6. إيه اللي مايتحطش في رسالة الخطأ (بيانات حساسة).\nممنوع: رسائل عامة زي «حدث خطأ».",
+  "en": "I want one error format for my API.\nPropose:\n1. Response fields (code, message, field, details, request_id).\n2. The HTTP code for each case.\n3. Example responses for validation, permission and server errors.\n4. The user-facing message versus the developer message.\n5. How to pass a request_id for tracing.\n6. What must never appear in an error (sensitive data).\nForbidden: generic messages like \"something went wrong\"."
+},
+{
+  "id": "code-db-index",
+  "section": "code",
+  "title_ar": "فهارس قاعدة البيانات",
+  "title_en": "Database indexes",
+  "desc_ar": "اختيار الفهارس المناسبة للاستعلامات البطيئة بدون تكرار.",
+  "desc_en": "Picks the right indexes for slow queries without duplicating them.",
+  "tags_ar": [
+    "قواعد بيانات",
+    "فهارس",
+    "أداء",
+    "SQL"
+  ],
+  "tags_en": [
+    "database",
+    "indexes",
+    "performance",
+    "sql"
+  ],
+  "ar": "عندي استعلامات بطيئة على جدول [الوصف] بحجم [عدد] صف.\nالاستعلامات: [الصق].\nاعملي:\n1. الفهارس المقترحة بالترتيب الصح للأعمدة وسبب الترتيب.\n2. الفهارس المركبة المناسبة.\n3. فهارس مش هتفيد وهتزود تكلفة الكتابة.\n4. إزاي أتحقق من التحسن (خطة التنفيذ، زمن الاستعلام).\n5. تكلفة الفهرسة على الإدخال والتحديث.\n6. متى أفكر في حل تاني غير الفهرس.\nممنوع: اقتراح فهرس لكل عمود.",
+  "en": "I have slow queries on a [DESCRIPTION] table with [NUMBER] rows.\nQueries: [PASTE].\nGive me:\n1. Suggested indexes with the correct column order and why.\n2. Which composite indexes fit.\n3. Indexes that won't help and just slow writes.\n4. How to verify the gain (execution plan, query time).\n5. The indexing cost on inserts and updates.\n6. When to look beyond indexing.\nForbidden: indexing every column."
+},
+{
+  "id": "code-env-config",
+  "section": "code",
+  "title_ar": "إدارة إعدادات البيئة",
+  "title_en": "Managing environment config",
+  "desc_ar": "تنظيم الإعدادات والأسرار بين البيئات بدون تسريب.",
+  "desc_en": "Organizes settings and secrets across environments without leaks.",
+  "tags_ar": [
+    "إعدادات",
+    "أسرار",
+    "بيئة",
+    "نشر"
+  ],
+  "tags_en": [
+    "config",
+    "secrets",
+    "environment",
+    "deploy"
+  ],
+  "ar": "عايز أنظم إعدادات المشروع بين بيئات [تطوير/اختبار/إنتاج].\nاعملي:\n1. تصنيف الإعدادات (أسرار، إعدادات سلوك، مفاتيح خارجية).\n2. إيه اللي في ملف .env وإيه اللي في إدارة أسرار.\n3. تسمية المتغيرات.\n4. إزاي أضمن إن الإعداد الناقص يوقف التشغيل بدري.\n5. خطوات منع تسريب الأسرار في الريبو واللوج.\n6. قائمة تحقق قبل النشر.\nممنوع: أي سر داخل الكود أو في الريبو.",
+  "en": "I want to organize project config across [DEV / STAGING / PROD].\nGive me:\n1. A classification of settings (secrets, behavior config, third-party keys).\n2. What goes in .env and what goes in a secrets manager.\n3. Variable naming.\n4. How to make a missing setting fail early.\n5. Steps to keep secrets out of the repo and logs.\n6. A pre-deploy checklist.\nForbidden: any secret in code or in the repo."
+}
+);

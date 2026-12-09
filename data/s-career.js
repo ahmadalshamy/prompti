@@ -845,3 +845,95 @@ Important: this is general understanding, not legal advice; have a lawyer review
 Forbidden: presenting an unclear clause as settled.`
 }
 );
+
+/* دفعة تالتة: 4 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "career-linkedin-headline",
+  "section": "career",
+  "title_ar": "عنوان لينكدإن",
+  "title_en": "Your LinkedIn headline",
+  "desc_ar": "عنوان بيقول اللي بتعمله لمن، في 120 حرف.",
+  "desc_en": "A headline that says what you do and for whom, in 120 characters.",
+  "tags_ar": [
+    "لينكدإن",
+    "عنوان",
+    "سيرة",
+    "وظيفة"
+  ],
+  "tags_en": [
+    "linkedin",
+    "headline",
+    "resume",
+    "job"
+  ],
+  "ar": "عايز عنوان لينكدإن. أنا [المسمى] بخبرة [عدد] سنين في [المجال]، بأعمل [النتيجة] لـ[نوع الشركات].\nاعملي:\n1. 5 عناوين تحت 120 حرف.\n2. كل عنوان: إيه اللي يميزه.\n3. نسخة عربية ونسخة إنجليزية.\n4. كلمات مفتاحية يبحث بيها المسؤول عني.\n5. عنوان ممنوع تستخدمه (وأمثلة على الكليشيهات).\nممنوع: «شغوف»، «طموح»، أو مسمى وظيفي بس.",
+  "en": "I need a LinkedIn headline. I'm a [TITLE] with [NUMBER] years in [FIELD], producing [RESULT] for [COMPANY TYPE].\nGive me:\n1. Five headlines under 120 characters.\n2. What each one does differently.\n3. An Arabic and an English version.\n4. Keywords recruiters would search.\n5. A headline to avoid (with cliché examples).\nForbidden: passionate, ambitious, or a job title alone."
+},
+{
+  "id": "career-cv-summary",
+  "section": "career",
+  "title_ar": "ملخص السيرة الذاتية",
+  "title_en": "Your CV summary",
+  "desc_ar": "ملخص 4 سطور بيربط خبرتك بالوظيفة المطلوبة.",
+  "desc_en": "A four-line summary that ties your experience to the job.",
+  "tags_ar": [
+    "سيرة ذاتية",
+    "ملخص",
+    "وظيفة",
+    "تقديم"
+  ],
+  "tags_en": [
+    "cv",
+    "summary",
+    "job",
+    "application"
+  ],
+  "ar": "عايز ملخص للسيرة. خبرتي: [نقاط]. الوظيفة اللي بقدم عليها: [الوصف].\nاكتب:\n1. ملخص 4 سطور يبدأ بالخبرة والنتيجة.\n2. يذكر رقم أو إنجاز واحد قابل للتحقق.\n3. يربط بمتطلبات الوظيفة بالكلمات اللي فيها.\n4. نسخة أقصر (سطرين) للسيرة المختصرة.\n5. 3 صيغ ضعيفة لمثل هذا الملخص وإزاي تتحسن.\nممنوع: أرقام مخترعة أو صفات بدون دليل.",
+  "en": "I need a CV summary. My experience: [POINTS]. The job I'm applying for: [DESCRIPTION].\nWrite:\n1. A four-line summary that opens with experience and result.\n2. One verifiable number or achievement.\n3. Ties to the job requirements in their words.\n4. A two-line version for a short CV.\n5. Three weak versions of this summary and how they improve.\nForbidden: invented numbers or unsupported adjectives."
+},
+{
+  "id": "career-weakness",
+  "section": "career",
+  "title_ar": "إجابة سؤال نقاط الضعف",
+  "title_en": "Answering the weakness question",
+  "desc_ar": "إجابة صادقة عن نقطة ضعف حقيقية مع خطوة علاج.",
+  "desc_en": "An honest weakness answer with a real step you took.",
+  "tags_ar": [
+    "مقابلة",
+    "نقاط الضعف",
+    "وظيفة",
+    "توظيف"
+  ],
+  "tags_en": [
+    "interview",
+    "weakness",
+    "job",
+    "hiring"
+  ],
+  "ar": "عندي مقابلة لوظيفة [الوظيفة] وسألوني عن نقطة ضعف.\nاعملي:\n1. 3 نقاط ضعف حقيقية مناسبة للوظيفة دي (مش «بشتغل كتير»).\n2. لكل واحدة: إجابة 4 سطور (النقطة، أثرها، الخطوة اللي عملتها، النتيجة).\n3. إيه اللي مايتقالش في الوظيفة دي بالتحديد.\n4. إزاي أختار الأنسب حسب شخص اللي بيسأل.\n5. سؤال متابعة متوقع ورده.\nممنوع: نقطة ضعف بتضرب شرط أساسي في الوظيفة.",
+  "en": "I have an interview for [ROLE] and they'll ask about a weakness.\nGive me:\n1. Three real weaknesses that fit this role (not \"I work too hard\").\n2. For each: a four-line answer (the weakness, its impact, the step taken, the result).\n3. What not to say for this specific role.\n4. How to pick depending on who's asking.\n5. One likely follow-up question and its answer.\nForbidden: a weakness that hits a core requirement of the role."
+},
+{
+  "id": "career-thankyou",
+  "section": "career",
+  "title_ar": "إيميل شكر بعد المقابلة",
+  "title_en": "Post-interview thank-you email",
+  "desc_ar": "إيميل قصير بيذكّرهم بحاجة قلتها ويقوّي موقفك.",
+  "desc_en": "A short email that reminds them of something you said and strengthens your case.",
+  "tags_ar": [
+    "مقابلة",
+    "شكر",
+    "إيميل",
+    "وظيفة"
+  ],
+  "tags_en": [
+    "interview",
+    "thank you",
+    "email",
+    "job"
+  ],
+  "ar": "عندي مقابلة مع [الشركة] على وظيفة [الوظيفة]، اتكلمنا عن [نقطة] و[نقطة].\nاكتب إيميل شكر:\n1. شكر في سطرين.\n2. جملة تربط حاجة اتكلمنا بيها بخبرتي.\n3. إضافة صغيرة (معلومة أو مثال) تخدم كلامي.\n4. تأكيد الاهتمام والاستعداد للخطوة الجاية.\n5. بدون طلب قرار أو استعجال.\nالطول: 90 كلمة. ممنوع: إعادة السيرة أو مبالغة في المدح.",
+  "en": "I interviewed at [COMPANY] for [ROLE] and we discussed [POINT] and [POINT].\nWrite a thank-you email:\n1. Thanks in two lines.\n2. One line linking something we discussed to my experience.\n3. A small addition (a fact or example) that supports it.\n4. Confirm interest and readiness for the next step.\n5. No asking for a decision or pushing.\nLength: 90 words. Forbidden: repeating the CV or overpraising."
+}
+);

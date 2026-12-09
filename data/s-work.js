@@ -883,3 +883,95 @@ Rules: no blaming people, focus on process.
 Output: an agenda plus a results doc ready to fill in.`
 }
 );
+
+/* دفعة تالتة: 4 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "work-status-template",
+  "section": "work",
+  "title_ar": "قالب تقرير حالة",
+  "title_en": "A status report template",
+  "desc_ar": "تقرير حالة في 8 سطور: إيه اللي خلص، اللي جاي، والعوائق.",
+  "desc_en": "An eight-line status: done, next, blockers.",
+  "tags_ar": [
+    "تقرير",
+    "مشروع",
+    "إدارة",
+    "تواصل"
+  ],
+  "tags_en": [
+    "status",
+    "project",
+    "management",
+    "communication"
+  ],
+  "ar": "اعملي قالب تقرير حالة أسبوعي لمشروع [المشروع] لمدير [الوصف].\nالأقسام:\n1. سطر واحد للخلاصة (هل المشروع في المسار؟).\n2. إيه اللي خلص الأسبوع ده (3 نقاط بنتيجة).\n3. إيه اللي جاي الأسبوع الجاي (3 نقاط بموعد).\n4. عوائق ومحتاج قرار مين.\n5. أرقام (تقدم، تأخير، تكلفة).\n6. حاجة واحدة محتاج مساعدتك فيها.\nالطول: أقصى 8 سطور. ممنوع: سرد لكل اللي عملته.",
+  "en": "Give me a weekly status template for [PROJECT] going to a [ROLE] manager.\nSections:\n1. One-line summary (is the project on track?).\n2. What shipped this week (three points with a result).\n3. What's next week (three points with a date).\n4. Blockers and whose decision is needed.\n5. Numbers (progress, slippage, cost).\n6. One thing I need help with.\nLength: eight lines max. Forbidden: listing everything you did."
+},
+{
+  "id": "work-stakeholder-map",
+  "section": "work",
+  "title_ar": "خريطة أصحاب المصلحة",
+  "title_en": "A stakeholder map",
+  "desc_ar": "مين بيأثر ومين بيتأثر، ومين محتاج إيه منك.",
+  "desc_en": "Who influences, who is affected, and what each needs from you.",
+  "tags_ar": [
+    "أصحاب المصلحة",
+    "مشروع",
+    "تواصل",
+    "إدارة"
+  ],
+  "tags_en": [
+    "stakeholders",
+    "project",
+    "communication",
+    "management"
+  ],
+  "ar": "عندي مشروع [المشروع] والأشخاص المتورطين: [قائمة].\nاعملي خريطة:\n1. لكل شخص: دوره، تأثيره (عالي/متوسط/منخفض)، واهتمامه (عالي/منخفض).\n2. إزاي أتواصل مع كل نوع (محتوى، تكرار، قناة).\n3. مين ممكن يعطّل ومين لازم يكون مبسوط.\n4. إيه اللي كل شخص محتاج يعرفه ومش مهتم بيه.\n5. رسالة أولى لكل شخص من أصحاب التأثير العالي.\nممنوع: توصيات عامة زي «تواصل بانتظام».",
+  "en": "I have a project [PROJECT] and these people involved: [LIST].\nBuild a map:\n1. Per person: role, influence (high/medium/low), interest (high/low).\n2. How to communicate with each type (content, frequency, channel).\n3. Who can block it and who must stay satisfied.\n4. What each person needs to know and doesn't care about.\n5. A first message for each high-influence person.\nForbidden: generic advice like \"communicate regularly\"."
+},
+{
+  "id": "work-conflict",
+  "section": "work",
+  "title_ar": "التعامل مع خلاف بين زميلين",
+  "title_en": "Handling a clash between two colleagues",
+  "desc_ar": "خطوات هادية لخلاف شغل بدون ما تاخد صف.",
+  "desc_en": "Calm steps for a work conflict without taking a side.",
+  "tags_ar": [
+    "خلاف",
+    "فريق",
+    "تواصل",
+    "إدارة"
+  ],
+  "tags_en": [
+    "conflict",
+    "team",
+    "communication",
+    "management"
+  ],
+  "ar": "عندي خلاف بين [شخص أ] و[شخص ب] حوالين [الموضوع].\nاعملي خطة تدخل:\n1. إيه اللي أفهمه قبل ما أتكلم مع أي حد.\n2. أسئلة أطرحها على كل واحد لوحده (بدون لوم).\n3. إزاي أفصل المشكلة عن الأشخاص.\n4. صيغة اجتماع مشترك: قواعد، ترتيب كلام، قرار.\n5. حلول ممكنة وطريقة اختيار.\n6. إيه اللي أكتبه بعد الاجتماع.\n7. إمتى أرفعها للمدير.\nممنوع: تحكيم سريع، أو نقل كلام من طرف للتاني.",
+  "en": "I have a conflict between [PERSON A] and [PERSON B] about [TOPIC].\nPlan my intervention:\n1. What to understand before speaking to anyone.\n2. Questions to ask each privately (no blame).\n3. How to separate the problem from the people.\n4. A joint meeting format: rules, speaking order, decision.\n5. Possible solutions and how to choose.\n6. What to write down after the meeting.\n7. When to escalate to a manager.\nForbidden: quick judgment, or carrying words between the two."
+},
+{
+  "id": "work-time-audit",
+  "section": "work",
+  "title_ar": "تحليل وقتك أسبوع",
+  "title_en": "Auditing your week",
+  "desc_ar": "تشوف وقتك راح فين، وإيه اللي يتشال أو يتفوض.",
+  "desc_en": "See where your week went and what to cut or delegate.",
+  "tags_ar": [
+    "وقت",
+    "إنتاجية",
+    "تفويض",
+    "إدارة"
+  ],
+  "tags_en": [
+    "time",
+    "productivity",
+    "delegation",
+    "management"
+  ],
+  "ar": "ده سجل أسبوعي لوقتي: [الصق: مهمة - مدة - نوع].\nحلّله:\n1. توزيع الوقت على أنواع العمل (تنفيذ، تواصل، اجتماعات، إداري).\n2. أعلى 3 مصادر هدر.\n3. مهام متكررة تصلح لأتمتة أو قالب.\n4. مهام تتفوض ومين ينفع.\n5. إيه اللي يستاهل وقتي فعلًا.\n6. خطة أسبوع جاي: 3 تغييرات بس.\nممنوع: نصايح إنتاجية عامة.",
+  "en": "Here's a week of my time: [PASTE: task, duration, type].\nAnalyze it:\n1. Time split by work type (execution, communication, meetings, admin).\n2. The top three sources of waste.\n3. Recurring tasks that fit a template or automation.\n4. Tasks to delegate and to whom.\n5. What actually deserves my time.\n6. Next week's plan: three changes only.\nForbidden: generic productivity advice."
+}
+);

@@ -861,3 +861,95 @@ Give me:
 Important: every citation must come from my sources; never invent references.`
 }
 );
+
+/* دفعة تالتة: 4 برومبتات */
+window.PROMPTS.push(
+{
+  "id": "study-notes-questions",
+  "section": "study",
+  "title_ar": "من الملاحظات لأسئلة",
+  "title_en": "From notes to questions",
+  "desc_ar": "تحويل الملاحظات لأسئلة مراجعة تغطي اللي بيتسأل فعلًا.",
+  "desc_en": "Turns notes into review questions that cover what gets asked.",
+  "tags_ar": [
+    "مراجعة",
+    "أسئلة",
+    "ملاحظات",
+    "دراسة"
+  ],
+  "tags_en": [
+    "review",
+    "questions",
+    "notes",
+    "study"
+  ],
+  "ar": "دي ملاحظاتي في [المادة]: [الصق].\nحوّلها لأسئلة مراجعة:\n1. 10 أسئلة قصيرة (إجابة في سطر).\n2. 5 أسئلة تطبيق (مسألة/مثال).\n3. 3 أسئلة مقارنة (الفرق بين).\n4. لكل سؤال: إجابة قصيرة + الصفحة/الجزء في الملاحظات.\n5. الأسئلة اللي الملاحظات مش مغطياها.\n6. ترتيب المراجعة.\nممنوع: أسئلة نعم/لا، أو أسئلة من بره الملاحظات.",
+  "en": "These are my notes on [SUBJECT]: [PASTE].\nTurn them into review questions:\n1. Ten short questions (answer in one line).\n2. Five applied questions (a problem or example).\n3. Three comparison questions (the difference between).\n4. For each: a short answer and where it is in the notes.\n5. Gaps the notes don't cover.\n6. A review order.\nForbidden: yes/no questions, or questions outside the notes."
+},
+{
+  "id": "study-course-pick",
+  "section": "study",
+  "title_ar": "اختيار كورس",
+  "title_en": "Choosing a course",
+  "desc_ar": "معايير تفاضل بين كورسات بدل ما تختار بالشكل.",
+  "desc_en": "Criteria to compare courses instead of picking by looks.",
+  "tags_ar": [
+    "كورس",
+    "تعلّم",
+    "اختيار",
+    "دراسة"
+  ],
+  "tags_en": [
+    "course",
+    "learning",
+    "choosing",
+    "study"
+  ],
+  "ar": "عايز أختار كورس في [الموضوع] ومستواي [مبتدئ/متوسط].\nاعملي:\n1. 6 معايير للمقارنة بوزن لكل معيار.\n2. علامات الكورس القوي (محتوى، تمارين، مشروع، مدرب).\n3. إشارات تحذير.\n4. أسئلة أسألها قبل الدفع.\n5. بدائل مجانية معقولة وإمتى تستاهل.\n6. إزاي أحكم بعد أول ساعة.\nممنوع: ترشيحات أسماء كورسات مش متأكد إنها متاحة.",
+  "en": "I want to pick a course on [TOPIC], my level is [BEGINNER / INTERMEDIATE].\nGive me:\n1. Six comparison criteria, weighted.\n2. Signs of a strong course (content, exercises, project, instructor).\n3. Warning signs.\n4. Questions to ask before paying.\n5. Reasonable free alternatives and when they're enough.\n6. How to judge it after the first hour.\nForbidden: naming courses you can't confirm exist."
+},
+{
+  "id": "study-teach-back",
+  "section": "study",
+  "title_ar": "اشرح لحد عشان تفهم",
+  "title_en": "Teaching it back",
+  "desc_ar": "برومبت يخليك تشرح، ويوريك بالظبط فين فهمك ضعيف.",
+  "desc_en": "You explain; it shows you exactly where your understanding is thin.",
+  "tags_ar": [
+    "فهم",
+    "شرح",
+    "مراجعة",
+    "تعلّم"
+  ],
+  "tags_en": [
+    "understanding",
+    "explaining",
+    "review",
+    "learning"
+  ],
+  "ar": "عايز أتأكد إني فهمت [الموضوع].\nخد دور الطالب واسألني:\n1. اطلب مني أشرح الفكرة في 5 جمل.\n2. اسأل 3 أسئلة «ليه» متتابعة.\n3. اعرض عليّا مثال وأنا أطبق.\n4. صحّح أخطائي بالضبط، وقوللي نوع الخطأ (مفهوم ناقص / خلط / حفظ).\n5. اسألني سؤال يربط الموضوع بحاجة تانية.\n6. في الآخر: تقييم من 10 وإيه اللي أراجعه.\nممنوع: شرح منك قبل ما أجاوب.",
+  "en": "I want to check whether I understand [TOPIC].\nTake the student role and question me:\n1. Ask me to explain it in five sentences.\n2. Ask three follow-up \"why\" questions.\n3. Give me an example to apply it to.\n4. Correct my errors precisely and name the type (missing concept, mix-up, memorized).\n5. Ask one question linking it to something else.\n6. At the end: a score out of ten and what to review.\nForbidden: explaining before I answer."
+},
+{
+  "id": "study-exam-day",
+  "section": "study",
+  "title_ar": "خطة يوم الامتحان",
+  "title_en": "Exam day plan",
+  "desc_ar": "آخر 24 ساعة: إيه تراجع، إيه تسيبه، وإزاي تتعامل مع القلق.",
+  "desc_en": "The last 24 hours: what to review, what to drop, how to handle nerves.",
+  "tags_ar": [
+    "امتحان",
+    "خطة",
+    "مراجعة",
+    "قلق"
+  ],
+  "tags_en": [
+    "exam",
+    "plan",
+    "review",
+    "nerves"
+  ],
+  "ar": "امتحاني في [المادة] بكرة ونوعه [اختيار متعدد/مقالي/عملي].\nاعملي خطة آخر 24 ساعة:\n1. جدول بالساعات: مراجعة، راحة، نوم.\n2. إيه اللي يستاهل مراجعة أخيرة (أعلى قيمة بأقل وقت).\n3. إيه اللي أسيبه تمامًا.\n4. استراتيجية الإجابة: ترتيب الأسئلة وإدارة الوقت.\n5. إزاي أتعامل مع سؤال مش فاهمه.\n6. 3 أشياء آخدها معايا.\nممنوع: مراجعة كل حاجة، أو سهر الليل.",
+  "en": "My [SUBJECT] exam is tomorrow, type [MULTIPLE CHOICE / ESSAY / PRACTICAL].\nPlan my last 24 hours:\n1. An hour-by-hour schedule: review, breaks, sleep.\n2. What's worth a final review (highest value, least time).\n3. What to drop entirely.\n4. Answering strategy: question order and time management.\n5. What to do with a question I don't understand.\n6. Three things to bring.\nForbidden: reviewing everything, or staying up all night."
+}
+);
