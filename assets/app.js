@@ -259,7 +259,7 @@
       : (canonical && canonical.href ? canonical.href : "");
     if (!pageUrl) pageUrl = "https://prompti-ar.github.io/prompti/";
 
-    var shareText = "١٥٦ برومبت عربي جاهز للنسخ، مجاني وبدون تسجيل:";
+    var shareText = "٣٠٠ برومبت عربي جاهز للنسخ، مجاني وبدون تسجيل:";
     var shareMsg = shareText + " " + pageUrl;
 
     var wa = document.getElementById("shareWa");
