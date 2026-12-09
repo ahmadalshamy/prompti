@@ -10,7 +10,7 @@
   --line-strong:rgba(255,255,255,.14);
   --text:#EAF0F7;
   --muted:#96A3B4;
-  --dim:#6C7987;
+  --dim:#7C8896;
   --accent:#FFC15E;
   --accent-2:#F2A33C;
   --radius:20px;
@@ -87,7 +87,7 @@ body{
   border:1px solid var(--line);border-radius:100px;padding:5px 13px;background:rgba(255,255,255,.03)}
 .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(255,193,94,.14)}
 .hero h1{
-  margin:0 0 18px;font-size:clamp(30px,4.6vw,54px);line-height:1.24;font-weight:700;letter-spacing:-.6px;
+  margin:0 0 18px;text-wrap:balance;font-size:clamp(30px,4.6vw,54px);line-height:1.24;font-weight:700;letter-spacing:-.6px;
 }
 .grad{
   background:linear-gradient(100deg,var(--accent) 0%,#FFE0A8 45%,var(--accent-2) 100%);
@@ -115,7 +115,7 @@ body{
 .stats dd{margin:0;font-size:19px;font-weight:600;letter-spacing:-.2px}
 
 /* ---------- فلاتر ---------- */
-.library{padding-bottom:80px}
+.library{padding-bottom:80px;scroll-margin-top:88px}
 .filter-row{display:flex;gap:8px;flex-wrap:wrap;padding-top:26px;border-top:1px solid var(--line)}
 .filter{
   appearance:none;cursor:pointer;font:inherit;font-size:13.5px;
@@ -175,8 +175,8 @@ body{
 .pill .dot{width:5px;height:5px;background:currentColor;box-shadow:none}
 .idx{font-size:11.5px;color:var(--dim);font-variant-numeric:tabular-nums}
 
-.card h3{margin:0;font-size:18.5px;font-weight:600;line-height:1.45;letter-spacing:-.2px}
-.card .desc{margin:-4px 0 0;color:var(--muted);font-size:13.5px;line-height:1.7}
+.card h3{margin:0;font-size:18px;font-weight:600;line-height:1.5;letter-spacing:-.2px;text-align:start;text-wrap:pretty}
+.card .desc{margin:-4px 0 0;color:var(--muted);font-size:13.5px;line-height:1.75;text-align:start;text-wrap:pretty}
 
 .prompt{
   position:relative;background:rgba(0,0,0,.34);
@@ -185,7 +185,7 @@ body{
   border-radius:12px;padding:12px 14px;
 }
 .prompt-text{
-  margin:0;font-family:var(--font);font-size:13.5px;line-height:1.95;
+  margin:0;font-family:var(--font);font-size:13.8px;line-height:2;
   color:#C6D1DE;white-space:pre-wrap;word-break:break-word;
   max-height:8.6em;overflow:hidden;
   -webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 100%);
@@ -198,11 +198,11 @@ body{
 
 .card-actions{display:flex;align-items:stretch;gap:8px;margin-top:2px}
 .btn-more{
-  display:none;width:100%;appearance:none;cursor:pointer;font:inherit;font-size:12.5px;
-  color:var(--muted);background:none;border:1px dashed var(--line-strong);
-  border-radius:9px;padding:5px 10px;transition:all .15s ease;
+  display:none;width:auto;align-self:flex-start;appearance:none;cursor:pointer;font:inherit;font-size:12.5px;
+  color:var(--accent);background:none;border:0;border-radius:6px;
+  padding:2px 0;margin-top:-6px;text-align:start;transition:color .15s ease;
 }
-.btn-more:hover{color:var(--text);border-color:rgba(255,193,94,.45);background:rgba(255,193,94,.06)}
+.btn-more:hover{color:#FFE0A8;text-decoration:underline;text-underline-offset:3px}
 .btn-copy{
   appearance:none;cursor:pointer;font:inherit;font-size:13.5px;font-weight:600;
   display:inline-flex;align-items:center;gap:7px;
@@ -227,7 +227,7 @@ body{
 .spacer{flex:1 1 auto}
 
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:auto 0 0;padding:0;list-style:none}
-.tags li{font-size:11.5px;color:var(--dim);background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:7px;padding:2px 8px}
+.tags li{font-size:11px;color:var(--muted);background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:7px;padding:2px 8px;opacity:.9}
 
 /* ---------- فاضي ---------- */
 .empty{text-align:center;padding:70px 20px;border:1px dashed var(--line-strong);border-radius:var(--radius);background:rgba(255,255,255,.015)}
@@ -255,7 +255,8 @@ body{
 @media (max-width:900px){
   .header-note{display:none}
   .header-inner{height:60px;gap:12px}
-  .hero{padding-top:38px}
+  .hero{padding-top:34px}
+  .library{scroll-margin-top:72px}
   .stats{gap:24px;margin-top:26px}
   .grid{grid-template-columns:1fr;gap:14px}
 }
@@ -267,12 +268,14 @@ body{
   .hero h1{font-size:29px;letter-spacing:-.4px}
   .lede{font-size:14.5px;line-height:1.8;margin-bottom:24px}
   .search{padding:11px 14px;border-radius:14px}
+  .search input{font-size:16px}
   .search-kbd{display:none}
   .filter-row{gap:6px;padding-top:20px;padding-bottom:2px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
   .filter-row::-webkit-scrollbar{display:none}
   .filter{flex:0 0 auto}
   .filter{font-size:12.5px;padding:7px 11px}
-  .card{padding:16px 16px 15px;border-radius:16px}
+  .card{padding:15px 14px 14px;border-radius:16px}
+  .prompt-text{max-height:8.6em}
   .card h3{font-size:16.5px}
   .prompt-text{font-size:13px;line-height:1.9;max-height:7.8em}
   .stats dd{font-size:17px}
