@@ -10,9 +10,9 @@
   var CHUNK = 24;
 
   /* ---------- حقن الاسم من الإعدادات ---------- */
-  document.title = cfg.name + " · " + cfg.tagline;
+  document.title = cfg.title || (cfg.name + " · " + cfg.tagline);
   var metaDesc = document.querySelector('meta[name="description"]');
-  if (metaDesc) metaDesc.setAttribute("content", cfg.description);
+  if (metaDesc) metaDesc.setAttribute("content", cfg.seoDescription || cfg.description);
   bindText("[data-site-name]", cfg.name);
   bindText("[data-site-tagline]", cfg.tagline);
   bindText("[data-site-desc]", cfg.description);
@@ -246,6 +246,68 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 2000);
   }
+
+  /* ---------- زرار المشاركة ---------- */
+  (function () {
+    var btn = document.getElementById("shareBtn");
+    var menu = document.getElementById("shareMenu");
+    if (!btn || !menu) return;
+
+    var canonical = document.querySelector('link[rel="canonical"]');
+    var live = location.protocol === "http:" || location.protocol === "https:";
+    var pageUrl = live ? (location.origin + location.pathname)
+      : (canonical && canonical.href ? canonical.href : "");
+    if (!pageUrl) pageUrl = "https://prompti-ar.github.io/prompti/";
+
+    var shareText = "١٥٦ برومبت عربي جاهز للنسخ، مجاني وبدون تسجيل:";
+    var shareMsg = shareText + " " + pageUrl;
+
+    var wa = document.getElementById("shareWa");
+    var fb = document.getElementById("shareFb");
+    var xx = document.getElementById("shareX");
+    var cp = document.getElementById("shareCopy");
+    if (wa) wa.href = "https://wa.me/?text=" + encodeURIComponent(shareMsg);
+    if (fb) fb.href = "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(pageUrl);
+    if (xx) xx.href = "https://twitter.com/intent/tweet?text=" + encodeURIComponent(shareText) +
+      "&url=" + encodeURIComponent(pageUrl);
+
+    function openMenu() {
+      menu.hidden = false;
+      btn.setAttribute("aria-expanded", "true");
+    }
+    function closeMenu() {
+      if (menu.hidden) return;
+      menu.hidden = true;
+      btn.setAttribute("aria-expanded", "false");
+    }
+
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      if (menu.hidden) openMenu(); else closeMenu();
+    });
+
+    document.addEventListener("click", function (e) {
+      if (menu.hidden) return;
+      if (!menu.contains(e.target) && e.target !== btn) closeMenu();
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") closeMenu();
+    });
+
+    if (cp) {
+      cp.addEventListener("click", function () {
+        copyText(pageUrl).then(function (ok) {
+          showToast(ok ? "تم نسخ لينك الموقع" : "مقدرتش أنسخ، حدد اللينك وانسخه يدويًا");
+          closeMenu();
+        });
+      });
+    }
+
+    Array.prototype.forEach.call(menu.querySelectorAll("a.share-item"), function (a) {
+      a.addEventListener("click", function () { setTimeout(closeMenu, 150); });
+    });
+  })();
 
   /* ---------- فورم «اطلب برومبت» ---------- */
   (function () {
