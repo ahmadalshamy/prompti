@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#080B10">
+<title>إحصاءات المصادر — برومبتي</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" href="../assets/pages.css">
+<style>
+  .stat-table{width:100%;border-collapse:collapse;margin-top:16px;font-size:14px}
+  .stat-table th,.stat-table td{text-align:right;padding:10px 12px;border-bottom:1px solid var(--line)}
+  .stat-table th{color:var(--dim);font-weight:500;font-size:12.5px}
+  .stat-table td.num{font-variant-numeric:tabular-nums;font-weight:700;color:var(--accent)}
+  .stat-table a{color:var(--text);text-decoration:none;font-size:12.5px;word-break:break-all}
+  .stat-table a:hover{color:var(--accent)}
+  .stat-total{display:flex;gap:26px;flex-wrap:wrap;margin:18px 0 6px}
+  .stat-total div{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:14px;padding:12px 16px;min-width:150px}
+  .stat-total span{display:block;font-size:12px;color:var(--dim);margin-bottom:4px}
+  .stat-total b{font-size:20px;font-variant-numeric:tabular-nums}
+  .ref-form{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+  .ref-form input{flex:1;min-width:180px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--text);font:inherit;font-size:14px}
+  .ref-form button{background:linear-gradient(180deg,#FFCF7E,var(--accent-2));color:#161008;border:0;border-radius:10px;padding:10px 18px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+  @media (max-width:620px){
+    .stat-table{font-size:13px}
+    .stat-table th,.stat-table td{padding:8px 6px}
+    .stat-table th:nth-child(4),.stat-table td:nth-child(4){display:none}
+    .stat-total div{min-width:120px}
+  }
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
+<main class="page">
+  <div class="wrap">
+    <h1 class="page-title">إحصاءات المصادر</h1>
+    <p class="page-lede">صفحة داخلية مش مربوطة بالموقع ولا في الـsitemap، وممنوعة من الفهرسة. بتعدّ <b>مرات فتح الصفحة</b> لكل مصدر، مش زوار ولا أشخاص. مفيش كوكيز ولا تتبع شخصي، وبيتسجل بس كود المصدر اللي في اللينك.</p>
+
+    <div class="stat-total">
+      <div><span>كل الزيارات</span><b id="totalAll">—</b></div>
+      <div><span>زيارات بمصدر</span><b id="totalRef">—</b></div>
+      <div><span>مصادر جابت زيارات</span><b id="activeRefs">—</b></div>
+    </div>
+
+    <div class="ref-form">
+      <input id="refInput" type="text" placeholder="اكتب كود مصدر تشوفه، مثال: fb1" aria-label="كود المصدر">
+      <button id="addRef" type="button">اعرض</button>
+    </div>
+
+    <table class="stat-table">
+      <thead><tr><th>المصدر</th><th>الكود</th><th>الفتحات</th><th>اللينك</th></tr></thead>
+      <tbody id="rows"><tr><td colspan="4">بيتم التحميل…</td></tr></tbody>
+    </table>
+
+    <div class="callout" style="margin-top:22px">
+      <h2>ملاحظات</h2>
+      <ul>
+        <li>الرقم بيتزود مرة كل ما حد يفتح الصفحة باللينك اللي فيه <code>?ref=</code>.</li>
+        <li>العدّاد العام بيعدّ كل زيارة، سواء فيها مصدر أو لأ.</li>
+        <li>لو الرقم صفر، يعني مفيش حد فتح باللينك ده لسه.</li>
+        <li>الأرقام دي مش دليل على عدد الأشخاص: نفس الشخص لو فتح تاني بيتحسب تاني.</li>
+      </ul>
+    </div>
+    <div class="pager"><a class="btn-share" href="../index.html">ارجع للمكتبة</a></div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">برومبتي</span>
+    <span class="footer-note">صفحة داخلية — غير مفهرسة</span>
+  </div>
+</footer>
+<script>
+(function () {
+  "use strict";
+  var API = "https://abacus.jasoncameron.dev/get/";
+  var BASE = "https://prompti-ar.github.io/prompti/";
+  var SOURCES = [
+    ["fb1", "جروب فيسبوك ١"], ["fb2", "جروب فيسبوك ٢"], ["fb3", "جروب فيسبوك ٣"],
+    ["fb4", "جروب فيسبوك ٤"], ["fb5", "جروب فيسبوك ٥"], ["fb6", "جروب فيسبوك ٦"],
+    ["fb7", "جروب فيسبوك ٧"], ["fb8", "جروب فيسبوك ٨"], ["fb9", "جروب فيسبوك ٩"],
+    ["fb10", "جروب فيسبوك ١٠"],
+    ["wa", "واتساب"], ["tg", "تيليجرام"], ["ig", "إنستجرام"], ["x", "إكس"],
+    ["th", "ثريدز"], ["bio", "لينك البايو"], ["story", "ستوري"], ["comment", "كومنت"],
+    ["msg", "رسالة خاصة"], ["qr", "QR"]
+  ];
+  var rowsEl = document.getElementById("rows");
+  var totalAll = document.getElementById("totalAll");
+  var totalRef = document.getElementById("totalRef");
+  var activeRefs = document.getElementById("activeRefs");
+  var cache = {};
+  function get(ref) {
+    if (cache[ref]) return cache[ref];
+    cache[ref] = fetch(API + "prompti-" + ref + "/visits?cb=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { return (d && typeof d.value === "number") ? d.value : 0; })
+      .catch(function () { return null; });
+    return cache[ref];
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]; }); }
+  function render(list) {
+    rowsEl.innerHTML = "";
+    var sum = 0, active = 0;
+    list.forEach(function (item) {
+      var code = item[0], label = item[1] || item[0];
+      var tr = document.createElement("tr");
+      tr.innerHTML = '<td>' + esc(label) + '</td><td dir="ltr">' + esc(code) + '</td><td class="num">…</td>' +
+        '<td><a dir="ltr" href="' + BASE + '?ref=' + encodeURIComponent(code) + '" target="_blank" rel="noopener">' + BASE + '?ref=' + esc(code) + '</a></td>';
+      rowsEl.appendChild(tr);
+      get(code).then(function (v) {
+        var cell = tr.querySelector("td.num");
+        if (v === null) { cell.textContent = "—"; return; }
+        cell.textContent = v;
+        sum += v;
+        if (v > 0) active++;
+        totalRef.textContent = sum;
+        activeRefs.textContent = active;
+      });
+    });
+  }
+  get("ahmad").then(function (v) { totalAll.textContent = (v === null ? "—" : v); });
+  render(SOURCES);
+  document.getElementById("addRef").addEventListener("click", function () {
+    var raw = document.getElementById("refInput").value.toLowerCase().replace(/[^a-z0-9-]/g, "").slice(0, 20);
+    if (!raw) return;
+    if (!SOURCES.some(function (s) { return s[0] === raw; })) { SOURCES.unshift([raw, "مصدر مضاف يدويًا"]); render(SOURCES); }
+    document.getElementById("refInput").value = "";
+  });
+})();
+</script>
+</body>
+</html>

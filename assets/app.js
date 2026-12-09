@@ -530,6 +530,20 @@
         }
       })
       .catch(function () {});
+
+    /* ---------- عدّاد المصدر: ?ref=xxx ---------- */
+    if (!readOnly) {
+      var refMatch = location.search.match(/[?&]ref=([^&#]*)/);
+      if (refMatch) {
+        var ref = "";
+        try { ref = decodeURIComponent(refMatch[1]); } catch (e) { ref = refMatch[1]; }
+        ref = ref.toLowerCase().replace(/[^a-z0-9-]/g, "").slice(0, 20);
+        if (ref) {
+          fetch("https://abacus.jasoncameron.dev/hit/prompti-" + ref + "/visits", { cache: "no-store" })
+            .catch(function () {});
+        }
+      }
+    }
   })();
 
   /* ---------- أرقام الهيرو ---------- */
