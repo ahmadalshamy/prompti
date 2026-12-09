@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://prompti-ar.github.io/prompti/sitemap.xml
