@@ -257,9 +257,9 @@
     var live = location.protocol === "http:" || location.protocol === "https:";
     var pageUrl = live ? (location.origin + location.pathname)
       : (canonical && canonical.href ? canonical.href : "");
-    if (!pageUrl) pageUrl = "https://prompti-ar.github.io/prompti/";
+    if (!pageUrl) pageUrl = "https://prompti.pages.dev/";
 
-    var shareText = "٤٤٤ برومبت عربي جاهز للنسخ، مجاني وبدون تسجيل:";
+    var shareText = "٤٤٥ برومبت عربي جاهز للنسخ، مجاني وبدون تسجيل:";
     var shareMsg = shareText + " " + pageUrl;
 
     var wa = document.getElementById("shareWa");
