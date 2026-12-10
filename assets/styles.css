@@ -417,3 +417,12 @@ body.modal-open{overflow:hidden}
   .share-menu{position:fixed;top:66px;inset-inline:12px;min-width:0;animation:none}
   .share-item{font-size:14.5px;padding:11px 12px}
 }
+
+/* ---------- حقوق النشر ولينكات السياسات ---------- */
+.footer-link{font-size:12.5px;color:var(--muted);text-decoration:none;border-bottom:1px solid transparent;transition:color .15s ease,border-color .15s ease}
+.footer-link:hover,.footer-link:focus-visible{color:var(--accent);border-bottom-color:var(--accent)}
+.footer-legal{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.footer-copy{margin:0;font-size:12px;line-height:1.75;color:var(--dim)}
+.field select{width:100%;background:rgba(255,255,255,.045);border:1px solid var(--line-strong);border-radius:12px;color:var(--text);font:inherit;font-size:14px;padding:11px 13px;outline:0;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(0% + 18px) calc(50% - 2px),calc(0% + 23px) calc(50% - 2px);background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+.field select:focus{border-color:rgba(255,193,94,.55);box-shadow:0 0 0 3px rgba(255,193,94,.1)}
+.plan-price{margin:6px 0 0;font-size:22px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}

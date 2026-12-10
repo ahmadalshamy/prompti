@@ -157,7 +157,10 @@
     <span class="footer-brand" data-site-name>برومبتي</span>
     <span class="footer-note">برومبتات عربية مجانية للنسخ</span>
     <span class="visits" id="visits" hidden>زيارات الصفحة <b id="visitCount">0</b></span>
+    <a class="footer-link" href="privacy/">سياسة الخصوصية</a>
+    <a class="footer-link" href="terms/">شروط الاستخدام</a>
   </div>
+  <div class="wrap footer-legal"><p class="footer-copy">© ٢٠٢٦ برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
 </footer>
 
 <div class="modal" id="requestModal" hidden>
@@ -167,9 +170,16 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
     </button>
     <h2 id="requestTitle">اطلب برومبت</h2>
-    <p class="modal-sub">مش لاقي اللي بتدور عليه؟ اكتب اللي محتاجه، وأنا أضيفه للمكتبة.</p>
+    <p class="modal-sub">مش لاقي اللي بتدور عليه؟ اطلب برومبت للمكتبة <b>مجانًا</b> وبيتنشر للكل، أو اطلب برومبت مخصوص ليك <b>مدفوع</b> ومش بيتنشر. <a href="pricing/">الأسعار ومدة التسليم</a></p>
 
     <form id="requestForm" novalidate>
+      <label class="field">
+        <span>نوع الطلب</span>
+        <select id="reqType" name="request_type">
+          <option value="library">اطلب برومبت للمكتبة (مجاني)</option>
+          <option value="custom">اطلب برومبت مخصوص ليك (مدفوع)</option>
+        </select>
+      </label>
       <label class="field">
         <span>البرومبت المطلوب</span>
         <textarea id="reqPrompt" name="prompt_requested" rows="4" required placeholder="مثال: برومبت لكتابة وصف منتج لمتجر ملابس على إنستجرام"></textarea>
@@ -179,7 +189,7 @@
         <textarea id="reqDetails" name="extra_details" rows="3" placeholder="اللغة، الأسلوب، أمثلة، أي حاجة تساعد"></textarea>
       </label>
       <label class="field">
-        <span>إيميلك <em>(اختياري، لو عايز رد)</em></span>
+        <span>إيميلك <em>(اختياري في الطلب المجاني، ومطلوب في المدفوع)</em></span>
         <input id="reqEmail" name="reply_email" type="email" inputmode="email" autocomplete="email" dir="ltr" placeholder="name@example.com">
       </label>
       <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -192,7 +202,7 @@
       <span class="ok" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4.5 4.5L19 7"/></svg>
       </span>
-      <p>وصل طلبك، شكراً!<br>هنضيفه للمكتبة في أقرب وقت.</p>
+      <p id="reqDoneMsg">وصل طلبك، شكراً!<br>هنضيفه للمكتبة في أقرب وقت.</p>
       <button class="btn-ghost" type="button" data-close-request>تمام</button>
     </div>
   </div>

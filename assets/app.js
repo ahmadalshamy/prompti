@@ -320,6 +320,8 @@
     var promptField = document.getElementById("reqPrompt");
     var detailsField = document.getElementById("reqDetails");
     var emailField = document.getElementById("reqEmail");
+    var typeField = document.getElementById("reqType");
+    var doneMsg = document.getElementById("reqDoneMsg");
     var reqCfg = cfg.requestForm || {};
     if (!modal || !openBtn || !form) return;
 
@@ -350,6 +352,12 @@
 
     openBtn.addEventListener("click", openModal);
 
+    try {
+      var qp = new URLSearchParams(window.location.search);
+      if (qp.get("type") === "custom" && typeField) typeField.value = "custom";
+    } catch (e) {}
+    if (window.location.hash === "#request") { setTimeout(openModal, 80); }
+
     Array.prototype.forEach.call(modal.querySelectorAll("[data-close-request]"), function (el) {
       el.addEventListener("click", closeModal);
     });
@@ -366,6 +374,7 @@
       var prompt = (promptField.value || "").trim();
       var details = (detailsField.value || "").trim();
       var email = (emailField.value || "").trim();
+      var reqType = (typeField && typeField.value === "custom") ? "custom" : "library";
 
       if (prompt.length < 4) {
         showError("اكتب البرومبت اللي محتاجه الأول.");
@@ -377,6 +386,11 @@
         emailField.focus();
         return;
       }
+      if (reqType === "custom" && !email) {
+        showError("الإيميل مطلوب في الطلب المدفوع، عشان نقدر نرد عليك بتأكيد السعر وطريقة الدفع.");
+        emailField.focus();
+        return;
+      }
       if (!reqCfg.accessKey) {
         showError("الفورم لسه مش متظبط. جرّب تاني بعد شوية.");
         return;
@@ -384,10 +398,11 @@
 
       var payload = {
         access_key: reqCfg.accessKey,
-        subject: "طلب برومبت جديد من الموقع",
+        subject: reqType === "custom" ? "طلب برومبت مخصوص (مدفوع) من الموقع" : "طلب برومبت للمكتبة (مجاني) من الموقع",
         from_name: "مكتبة برومبتات",
         "البرومبت المطلوب": prompt,
         "تفاصيل إضافية": details || "-",
+        "نوع الطلب": reqType === "custom" ? "مدفوع (رد خلال ٢٤–٤٨ ساعة)" : "مجاني (للمكتبة)",
         "إيميل للرد": email || "مش متاح"
       };
       if (email) payload.replyto = email;
@@ -407,6 +422,11 @@
         .then(function (res) {
           if (!res.ok || !res.data || res.data.success !== true) {
             throw new Error((res.data && res.data.message) || "send failed");
+          }
+          if (doneMsg) {
+            doneMsg.innerHTML = reqType === "custom"
+              ? "وصل طلبك، شكراً!<br>هنرد عليك على إيميلك بتأكيد السعر وطريقة الدفع في أقرب وقت."
+              : "وصل طلبك، شكراً!<br>هنضيفه للمكتبة في أقرب وقت.";
           }
           form.reset();
           form.hidden = true;
