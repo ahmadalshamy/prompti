@@ -99,3 +99,13 @@
 @media (max-width:620px){.pitem h2{font-size:17px}.pitem{padding:18px 0 20px}}
 .step a,.callout a{color:var(--accent);text-decoration:none}
 .step a:hover,.callout a:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* صفحة برومبت مستقلة */
+.hstep{margin-bottom:16px}
+.hstep:last-child{margin-bottom:0}
+.hstep h3{margin:0;font-size:15.5px;font-weight:600;letter-spacing:-.2px}
+.faq{margin:0;padding:0}
+.faq dt{font-weight:600;font-size:15px;color:var(--text);margin:16px 0 6px}
+.faq dt:first-child{margin-top:0}
+.faq dd{margin:0;color:var(--muted);font-size:14px;line-height:1.9}
+.updated{margin:24px 0 0;font-size:12.5px;color:var(--dim)}
